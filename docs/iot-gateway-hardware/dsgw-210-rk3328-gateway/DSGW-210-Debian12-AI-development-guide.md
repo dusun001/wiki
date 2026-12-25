@@ -1,4 +1,4 @@
-# AGENTS.md — Dusun DSGW-210 (Debian 12) Secondary Development Guide
+# DSGW-210 Debian12 AI development guide
 
 ## 1. Target Baseline (Verified on Hardware & SDK)
 - **Product**: Dusun DSGW-210 IoT Edge Gateway (RK3328 Quad-core ARM64 Cortex-A53, no NPU, 2 GB RAM, 8/16/32 GB eMMC, DC 5V/2A).
