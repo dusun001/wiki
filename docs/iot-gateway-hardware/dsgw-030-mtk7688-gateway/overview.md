@@ -9,7 +9,7 @@ tags:
 - DSGW-030 MTK7688 WiFi Gateway
 ---
 
-# DSGW-030 MTK7688 Gateway Intro  
+## DSGW-030 MTK7688 Gateway Intro  
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-030-front.png.webp" alt="DSGW-030 MTK7688 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
 </div>
@@ -21,17 +21,17 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
 </div>
 
 ***
-## Board of DSGW-030 MTK7688 Gateway
+### Board of DSGW-030 MTK7688 Gateway
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-front-option-1024x713.jpg" alt="Top of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-behind-new-1024x713.jpg" alt="Bottom of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-030 MTK7688 gateway board](https://www.dusuniot.com/wp-content/uploads/2022/07/dsgw-030-Hardware-block-diagram.png) 
 
-## Resources of DSGW-030 MT7688 Gateway
-### Basic Documents  
+### Resources of DSGW-030 MT7688 Gateway
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-030-mtk7688-gateway/specification">Specification</a>
@@ -40,7 +40,7 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-030-mtk7688-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Firmware | Resources |
 |-----|-----|
@@ -50,13 +50,13 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
 | Blufi BLE Beacon | [Download](https://drive.google.com/file/d/1hsI4kKU-JlkuX17M8tJWvgcb-M8j_ECv/view) |
 | Bluetooth Broadcast Packet Reference | [Download](https://drive.google.com/file/d/14kIdyTKeLQy53pQLIrAaljnpVmAFj5vK/view) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -79,7 +79,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

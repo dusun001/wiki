@@ -6,15 +6,15 @@
 
 </div>
 
-## **Model List**
+### **Model List**
 
 |   **Model**   | **Wifi 2.4G/5G**  | **Bluetooth5.2** | **Zigbee3.0** | LTE CatM1 | LTE Cat1 | Li Battery | LTE CatM4 |
 | :-----------: | :---------------: | :--------------: | :-----------: | :-------: | :------: |:---------: |:--------: |
 | DSGW-210-F-1  |       ●           |           ●      |       ●       |     ●     |          |      ●     |           |
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1. Purpose and Description**
+### **1.1. Purpose and Description**
 
 The DSGW-210-HA, powered by Roombanker, is an advanced smart device that extends the capabilities of the DSGW-210 Edge Computer Gateway. It is a highly efficient, out-of-the-box device that allows users to run Home Assistant and experience the world's best home automation in the easiest way possible.
 
@@ -22,7 +22,7 @@ Integrating over 1000 different devices and services, the DSGW-210-HA enables us
 
 By keeping everything local, the DSGW-210-HA offers better security, greater reliability and more flexibility than many cloud-connected devices.
 
-## **1.2. What is the Home Assistant**
+### **1.2. What is the Home Assistant**
 
 Home Assistant is a free and open-source home automation software that acts as a central control system for smart home devices, focusing on local control and privacy. It can be accessed via a web- based user interface, companion apps for Android and iOS, or voice commands through supported virtual assistants such as Google Assistant or Amazon Alexa.
 
@@ -30,7 +30,7 @@ The software supports IoT technologies, devices, software, applications, and ser
 
 Once installed as a computing device, the Home Assistant acts as a central control system for home automation, commonly referred to as an intelligent home 'hub,' 'bridge,' 'gateway,' 'controller,' or 'coordinator.’ With an emphasis on local control and privacy, Home Assistant provides users a flexible and secure way to manage their smart home devices.
 
-## **1.3. Home Assistant Features**
+### **1.3. Home Assistant Features**
 
 **Works with over 1000+ Integrations**
 
@@ -80,7 +80,7 @@ DSGW-210-HA contains a TF Card extension port. As you install more third-party a
 
 DSGW-210-HA is not just limited to local control. It also supports remote control. Using the official Home Assistant App, you can quickly access your Home Assistant instance from anywhere. At the same time, all data between your phone and your Home Assistant instance is fully encrypted.
 
-## **1.4. The official ways to install Home Assistant**
+### **1.4. The official ways to install Home Assistant**
 
 Now the user can install the Home Assistant in four official and supported ways:
 
@@ -105,27 +105,27 @@ Home Assistant Supervised is no longer pre-installed on the DSGW-210-F-1-HA. The
 | Managed Restore | ●    |           |      | ●          |
 | Managed OS      | ●    |           |      |            |
 
-## **1.5. Hardware Block Diagram**
+### **1.5. Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210HA/block.jpg)
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1.  Drawings**
+### **2.1.  Drawings**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210HA/draw1.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210HA/draw2.png)
 
-## **2.2.  Interface and Dimension**
+### **2.2.  Interface and Dimension**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210HA/inter.jpg)
 
 
 
-# **3.  Specification**
+## **3.  Specification**
 
-## **3.1.  Technical Specification**
+### **3.1.  Technical Specification**
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -153,9 +153,9 @@ Home Assistant Supervised is no longer pre-installed on the DSGW-210-F-1-HA. The
 | Cooling               | Heat dissipation silicone/aluminum                           |
 | Current               | 500mA@5V                                                     |
 
-# **3.2 Communication Performance**
+## **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -214,7 +214,7 @@ Home Assistant Supervised is no longer pre-installed on the DSGW-210-F-1-HA. The
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-### **3.2.2 ZigBee Performance**
+#### **3.2.2 ZigBee Performance**
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -227,20 +227,20 @@ Home Assistant Supervised is no longer pre-installed on the DSGW-210-F-1-HA. The
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-### **3.2.3 Z-Wave Performance**
+#### **3.2.3 Z-Wave Performance**
 
 - TX power up to13dBm(20mW)
 - RX sensitivity: @100kbps-97.5dBm
 - Range: 100 meters maximum, open filed
 - Default Frequency: 916MHz(Different country with different frequency)
 
-### **3.2.4 WAN/LAN**
+#### **3.2.4 WAN/LAN**
 
 - 10/100Mbps
 
 
 
-# **4. QA Requirement**
+## **4. QA Requirement**
 
 | Information Description |          Standard(Yes) Custom(No)           |
 | :---------------------: | :-----------------------------------------: |

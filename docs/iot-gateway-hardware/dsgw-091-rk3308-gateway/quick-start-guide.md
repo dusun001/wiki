@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-# 1. Introduction
+## 1. Introduction
 
 This Quick Start Guide explains the basics: 
 - how to connect and set up your target on the network; 
@@ -10,9 +10,9 @@ This Quick Start Guide explains the basics:
 The Linux Software Developer’s Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on Dusun’s DSGW-091 gateway.<br />
 Base on the 4.4 Linux kernel, and leveraging existing open source software, the SDK simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre-defined configuration profiles, and sample applications are all in included.
 
-# 2. Gateway Information
+## 2. Gateway Information
 
-## 2.1 Basic information
+### 2.1 Basic information
 
 - OS: Linux
 - USB 5V type C Power supply and PoE Power supply
@@ -28,7 +28,7 @@ Base on the 4.4 Linux kernel, and leveraging existing open source software, the 
 - One WAN/LAN variable network portSDRAM: 2GB
 
 
-# 3. Debug Setup
+## 3. Debug Setup
 
 This section describes how to connect the gateway into your host computer and network.
 - Connecting a gateway (Power)<br />
@@ -47,23 +47,23 @@ If you want to debug the gateway, you can open the shell, Connect the PC to the 
 ![qsg-2](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-2.png)
 
 
-# 4. Compile the Environment to Build
+## 4. Compile the Environment to Build
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-## 4.1Virtual Machine
+### 4.1Virtual Machine
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine.
 <br />
 
-## 4.2Ubuntu PC Compile the Environment to Build
+### 4.2Ubuntu PC Compile the Environment to Build
 The use of physical machine compilation users can use a ubuntu PC.
 <br />
 
-# 5.SDK Acquisition and Preparation
-## 5.1Download the source code from the Dusun FTP
+## 5.SDK Acquisition and Preparation
+### 5.1Download the source code from the Dusun FTP
 
 The source package name will be DSGW_091_SDK.tar.gz, get it from Dusun FTP.
 
-## 5.2Code Compression Package Check
+### 5.2Code Compression Package Check
 
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
@@ -71,7 +71,7 @@ The next step can be taken only after generating the MD5 value of the source com
 $ md5sum DSGW_091_SDK*.tar.gz
 ```
 
-## 5.3The Source Compression Package is Unzipped
+### 5.3The Source Compression Package is Unzipped
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
 ```
@@ -81,9 +81,9 @@ $ cd workdir
 $ tar -zxvf  /path/to/DSGW_091_SDK*.tar.gz
 ```
 
-# 6. Code Compilation
-## 6.1 Getting started, global Compilation
-### 6.1.1 Initialize Compilation Environment Variables (select file system)
+## 6. Code Compilation
+### 6.1 Getting started, global Compilation
+#### 6.1.1 Initialize Compilation Environment Variables (select file system)
 You can build Different configs. Select it in "./device/rockchip/rk3308/ ".
 ```
 $ ls device/rockchip/rk3308/*.mk
@@ -98,7 +98,7 @@ device/rockchip/rk3308/BoardConfig_robot64.mk
 ```
 We can compile programs through different configuration files.
 
-### 6.1.2 Start Compiling
+#### 6.1.2 Start Compiling
 Build a complete directory of firmware files: rockdev/update.img and other separate images, update.img includes all firmware for full upgrade.The build will take a long time, please wait patiently.
 ```
 $./build.sh BoardConfig_RK3308B_dusun.mk
@@ -106,7 +106,7 @@ $ ./build.sh
 ```
 After update.img is built, burn it to the board according to chapter 7.
 
-### 6.1.3 Run The Image on the board
+#### 6.1.3 Run The Image on the board
 
 Connect the RK3308 board serial port to the PC via a USB to UART Bridge. Use Putty or other Terminal software as your console tool.<br />
 SERIAL CONSOLE SETTINGS:<br />
@@ -120,8 +120,8 @@ Power UP the board, you can see the boot log on console:
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-3.png)
 There is no default password for system login.
 
-## 6.2 Compiled Each Image Part Separately
-### 6.2.1 The build system and the image structure
+### 6.2 Compiled Each Image Part Separately
+#### 6.2.1 The build system and the image structure
 The update.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.<br />
 uboot.img contains bootloader uboot<br />
 boot.img contains the device tree .dtb image, Linux kernel image recovery.img: The system can boot up to recovery mode, recovery.img is the rootfs used in recovery mode.<br />
@@ -129,35 +129,35 @@ rootfs.img: The normal rootfs image. In normal mode, system boot and mount this 
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
 
-## 6.2.2 Build Uboot only
+### 6.2.2 Build Uboot only
 ```
 $ ./build.sh uboot
 ```
 
-### 6.2.3 Build Linux Kernel Only
+#### 6.2.3 Build Linux Kernel Only
 ```
 $ ./build.sh kernel
 ```
 
-### 6.2.4 Build Recovery File System Only
+#### 6.2.4 Build Recovery File System Only
 ```
 $ ./build.sh recovery
 ```
 
-### 6.2.5 Final Image Packaging
+#### 6.2.5 Final Image Packaging
 ```
 $ ./build.sh updateimg
 ```
 This command making rockdev/*.img scatter firmware packaging builds in the directory update.img
 
 
-# 7. More about buildroot system
+## 7. More about buildroot system
 If you use buildroot rootfs, some Dusun test scripts/tools are already installed in the final buildroot rootfs. You can refer to buildroot/dusun_rootfs/add_ds_rootfs.sh
 
-## 7.1 Test hardware components
+### 7.1 Test hardware components
 The following testing are done under the buildroot system.
 
-### 7.1.1 Test Wi-Fi as AP
+#### 7.1.1 Test Wi-Fi as AP
 The "ds_conf_ap.sh" script is for setting up Wi-Fi AP, SSID is "dsap", password is "12345678".
 ```
 # ds_conf_ap.sh
@@ -191,8 +191,12 @@ inet addr:127.0.0.1  Mask:255.0.0.0 inet6 addr: ::1/128 Scope:Host
 UP LOOPBACK RUNNING  MTU:65536  Metric:1
 ```
 
-### 7.1.2 Test BG96
+#### 7.1.2 Test BG96
 bg96_dial.sh is used for BG96 dial.
+
+<details>
+<summary>Click to expand full log / output (45 lines)</summary>
+
 ```
 # ifconfig eth0 down
 #
@@ -240,8 +244,15 @@ PING www.baidu.com (36.152.44.96): 56 data bytes
 64 bytes from 36.152.44.96: seq=0 ttl=56 time=317.025 ms
 
 ```
+
+</details>
+
 You need to configure APN, username/password for BG96, in quectel-chat-
 connect and quectel-ppp file. Before you run the test.
+
+<details>
+<summary>Click to expand full log / output (40 lines)</summary>
+
 ```
 # cat /etc/ppp/peers/quectel-chat-connect
 ABORT "BUSY"
@@ -284,7 +295,10 @@ ipcp-max-failure 30
 #
 #
 ```
-### 7.1.3 Test LED
+
+</details>
+
+#### 7.1.3 Test LED
 ```
 # dsled
 Usage: dsled [r|g|b] [on/off]
@@ -295,7 +309,7 @@ dsled [r|g|b] [blink_slow|blink_fast] dsled [r|g|b] breathe
 # dsled b blink_fast
 ```
 
-### 7.1.4 Test I2C
+#### 7.1.4 Test I2C
 ```
 # i2cdetect -y 0
 0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f 00:	-- -- -- -- -- -- -- -- -- -- -- -- --
@@ -310,7 +324,7 @@ dsled [r|g|b] [blink_slow|blink_fast] dsled [r|g|b] breathe
 ```
 Actually LED controlled is I2C interface.
 
-## 7.2 How to make menuconfig in buildroot 
+### 7.2 How to make menuconfig in buildroot 
 
 Normal mode buildroot rootfs config file:<br /> 
 buildroot/configs/rockchip_RK3308_defconfig <br />
@@ -325,7 +339,7 @@ buildroot/configs/rockchip_RK3308_recovery_defconfig<br />
 If you want to change buildroot configure, here are the steps:
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-4.png)
 
-## 7.3 How to add an application in buildroot source tree
+### 7.3 How to add an application in buildroot source tree
 
 1.Make directory buildroot/dusun_package/<your_app><br />
 2.Put APP source code files and Makefile to buildroot/dusun_package/<your_app > your_app.h your_app.c Makefile<br />
@@ -340,7 +354,7 @@ source "package/dsled/Config.in"
 6."./build.sh rootfs" to rebuild rootfs<br />
 Please refer to buildroot/dusun_package/dsled/, it's a useful example.
 
-## 7.4 Switch to ubuntu or debian system
+### 7.4 Switch to ubuntu or debian system
 If you have built a buildroot system image, and want to switch to ubuntu or debian image. You don't need to clean the make and do a clean rebuild. Just do the following steps:<br />
 
 1."./build.sh init" to select ubuntu or debian<br />
@@ -350,7 +364,7 @@ If you have built a buildroot system image, and want to switch to ubuntu or debi
 Be careful, the dusun tools and scripts are default copied to buildroot rootfs, not to ubuntu or debian rootfs.<br />
 If you want to copy them to ubuntu or debian rootfs, you can modify the buildroot/dusun_rootfs/add_ds_rootfs.sh. For the APPs, you can copy the code to the board and build it on the target board ubuntu or debian system, since it has gcc and other toolchains.
 
-## 8. Wireless development (Zigbee, Z-Wave, BLE, LoRaWAN)
+### 8. Wireless development (Zigbee, Z-Wave, BLE, LoRaWAN)
 
 Please build a debian system to do the following steps. The code will be compiled on the board, not on host.
 ```
@@ -368,7 +382,7 @@ root@linaro-alip:~#
 ```
 3.Power on wireless modules on board.<br />
 
-## 8.1 Zigbee
+### 8.1 Zigbee
 Zigbee interface is /dev/ttyUSB0.<br />
 Download "Z3GatewayHost_EFR32MG12P433F1024GM48.tar.gz" from Dusun FTP, and copy it to board, under /root.<br />
 ```
@@ -387,7 +401,7 @@ Z3GatewayHost_EFR3
 Then build Z3Gateway and run.<br />
 For more information about Z3Gateway, please visit https://docs.silabs.com/ for more information.
 
-## 8.2 Z-Wave
+### 8.2 Z-Wave
 Z-Wave interface is /dev/ttyS1.<br />
 Download " RK3308_zwave_test.tar.gz " from Dusun FTP, and copy it to board, under /root.
 ```
@@ -448,7 +462,7 @@ Default is 0x00: EU <br />
 0x20 – Japan <br />	
 0x21 - Korea <br />		
 
-## 8.3 BLE
+### 8.3 BLE
 BLE interface is /dev/ttyUSB1.<br />
 Download "RK3308_ble_test.tar.gz" from Dusun FTP, and copy it to board, under /root.
 ```
@@ -463,7 +477,7 @@ root@linaro-alip:~/bletest/test# make
 root@linaro-alip:~/bletest/test# ./build/test /dev/ttyUSB1 115200 -C
 ```
 
-## 8.4 LoRaWAN
+### 8.4 LoRaWAN
 Choose the correct interface for LoRaWAN, for example /dev/spidev32766.0.<br />
 The configuration file for it is in . sx1302_hal/packet_forwarder/global_conf.json.<br />
 Download "sx1302_hal_0210.tar.gz" from Dusun FTP, and copy it to board, under /root.<br />
@@ -479,11 +493,11 @@ root@linaro-alip:~/sx1302_hal# make all
 <==========  wait for build OK, and you get ./packet_forwarder/ 
 root@linaro-alip:~/sx1302_hal/packet_forwarder# ./lora_pkt_fwd
 ```
-# 9. Image Upgrade
-## 9.1 Upgrade Tool
+## 9. Image Upgrade
+### 9.1 Upgrade Tool
 Upgrade tool：AndroidTool_Release_v2.69
 
-## 9.2 Go into Upgrade Mode
+### 9.2 Go into Upgrade Mode
 1.Connect the OTG port to the burning computer USB port, it's also act as 5V power supply <br />
 2.Press "Ctrl+C" when uboot is booting up, to enter uboot:<br />
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-5.png)
@@ -493,11 +507,11 @@ Upgrade tool：AndroidTool_Release_v2.69
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-7.png)
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-8.png)
 
-## 9.3 The Entire Package of Firmware "update.img" Upgrade
+### 9.3 The Entire Package of Firmware "update.img" Upgrade
 Upgrade the Firmware Separately
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/qsg-9.png)
 
-# 10. Power management configuration
+## 10. Power management configuration
 The battery management chip Dusun used is BQ25895 Methods to optimize CPU power consumption is listed.
 
 - Adjust cpufreq parameter.

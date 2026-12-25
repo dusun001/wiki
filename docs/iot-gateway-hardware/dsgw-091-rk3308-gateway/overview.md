@@ -9,19 +9,19 @@ keywords:
 tags:
 - DSGW-091 IoT Gateway
 ---
-# DSGW-091 RK3308 Linux Gateway
+## DSGW-091 RK3308 Linux Gateway
 
-## Mechanical Design
+### Mechanical Design
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-2.png)
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-3.png)
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-1.png)
 
 
-# Resources of DSGW-091 RK3308 Gateway
-### Basic Documents 
+## Resources of DSGW-091 RK3308 Gateway
+#### Basic Documents 
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-091-rk3308-gateway/specification">Specification</a>
@@ -29,7 +29,7 @@ tags:
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-091-rk3308-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Core Development | Resources |
 |-----|-----|
@@ -37,6 +37,6 @@ tags:
 | RK3308 Firmware Packaging | [Download](https://drive.google.com/drive/folders/10Bjf1ho-i-yPhn0VQQc0d6jO2LCF9qMA?usp=drive_link) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view?usp=share_link) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   

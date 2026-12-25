@@ -1,12 +1,12 @@
 # Quick Start Guide
 
-# 1.  **Introduction**
+## 1.  **Introduction**
 
 This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; and how to build the firmware images. The Linux Software Developer’s Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on Dusun’s DSOM-090M gateway. and leveraging existing open source software, the SDK simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre- defined configuration profiles, and sample applications are all in included.
 
-# **2.** Gateway Information
+## **2.** Gateway Information
 
-## 2.1  Basic information
+### 2.1  Basic information
 
 - Embedded MIPS1004Kc(880 MHz) with 32 KB I-Cache and 32 KB D-Cache for each core 16-bit DDR2/3 up to 256/512 Mbytes
 
@@ -21,7 +21,7 @@ This Quick Start Guide explains the basics: how to connect and set up your targe
 - Firmware: Linux 2.6 SDK, eCOS with IPv6
 - RGMll iNIC Driver: Linux 2.4/2.6
 
-# **3.** **Target Setup**
+## **3.** **Target Setup**
 
   This section describes how to connect the gateway into your host computer and network. 
 
@@ -39,26 +39,26 @@ This Quick Start Guide explains the basics: how to connect and set up your targe
 2. Connect the other end of network cable to the network port on the gateway. 
 3. SSH login gateway  ip address，username is root passwd is admin.
 
-# 4.Compile the Environment to Build
+## 4.Compile the Environment to Build
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-## 4.1 Virtual Machine
+### 4.1 Virtual Machine
 
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine. 
 
-## 4.2 Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 
 The use of physical machine compilation users can use a ubuntu PC.
 
-# 5.SDK Acquisition and Preparation
+## 5.SDK Acquisition and Preparation
 
-## 5.1 Download the source code from the Dusun FTP
+### 5.1 Download the source code from the Dusun FTP
 
 The source package name will be openwrt_MT7621.tar.gz, get it from Dusun FTP.
 openwrt_MT7621.tar.gz
 
-## 5.2 Code Compression Package Check
+### 5.2 Code Compression Package Check
 
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
@@ -66,7 +66,7 @@ The next step can be taken only after generating the MD5 value of the source com
  $ md5sum openwrt_MT7621.tar.gz
  ```
 
-## 5.3 The Source Compression Package is Unzipped
+### 5.3 The Source Compression Package is Unzipped
 
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
@@ -77,9 +77,9 @@ $ tar -zxf openwrt_MT7621.tar.gz -C ./7621_test/
 $ cd 7621_test/
 ```
 
-# **6. Code Compilation**
+## **6. Code Compilation**
 
-## 6.1 Getting started
+### 6.1 Getting started
 
 We have improved the compilation script so that you only need to execute the command ". /all_files/shell/release_all.sh"
 The first time you run the script ". /all_files/shell/release_all.sh", which will create the environment needed to compile
@@ -201,9 +201,9 @@ Gateway upgrades can be performed under this option.
 
  ![image-20240108195137748](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108195137748.png)
 
-# 7. Simple test
+## 7. Simple test
 
-## 7.1 Eth_test
+### 7.1 Eth_test
 
 ```
 ifconfig eth1 2>/dev/null | grep UP | wc -l
@@ -213,13 +213,13 @@ ifconfig eth1 2>/dev/null | grep RUNNING | wc -l
 ifconfig eth1 2>/dev/null | grep inet | grep -v inet6 | wc -l
 ```
 
-## 7.2 Emmc_test                           
+### 7.2 Emmc_test                           
 
 ```
 df -h | grep mmcblk | awk '{print $2}' | head -n1
 ```
 
-## 7.3 wifi24_test
+### 7.3 wifi24_test
 
   ```      
   ifconfig ra0 2>/dev/null |grep UP |wc -l
@@ -227,7 +227,7 @@ df -h | grep mmcblk | awk '{print $2}' | head -n1
   ifconfig ra0 2>/dev/null |grep RUNNING |wc -l
   ```
 
-## 7.4 wifi50_test
+### 7.4 wifi50_test
 
  ```
  &
@@ -237,7 +237,7 @@ df -h | grep mmcblk | awk '{print $2}' | head -n1
  ifconfig rai0 2>/dev/null |grep RUNNING |wc -l
  ```
 
-## 7.5 network
+### 7.5 network
 
 Run the command "cat /etc/config/network" to view the network configuration
 

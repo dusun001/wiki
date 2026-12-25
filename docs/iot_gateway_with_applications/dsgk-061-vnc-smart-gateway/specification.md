@@ -1,8 +1,8 @@
 # **DSGK-061  VNC Smart Gateway**
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1 Purpose and Description**
+### **1.1 Purpose and Description**
 
 This gateway is an industrial control gateway, and its application is intelligent control of core
 
@@ -14,7 +14,7 @@ through wired network ports, and screen projection interaction through HDMI or V
 
 the overall business functions.
 
-## **1.2 Product Feature Summary**
+### **1.2 Product Feature Summary**
 
 * Quad-core ARM Cortex-A55 CPU
 * Equipped with Android 11
@@ -23,23 +23,23 @@ the overall business functions.
 * Support BT4.2
 * Including dual Ethernet ports, RS-232, USB3.0, HDMI interfaces, and reserved GPIO expansion
 
-## **1.3 Hardware Block Diagram**
+### **1.3 Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/202407081049189.png)
 
-# **2. Product Detail**
+## **2. Product Detail**
 
-## **2.1 Drawings**
+### **2.1 Drawings**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/202407081050367.png)
 
-## **2.1 Interface**
+### **2.1 Interface**
 
 ![image-20240708105114510](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/image-20240708105114510.png)
 
-# **3. Specification**
+## **3. Specification**
 
-## **3.1 Technical Specification**
+### **3.1 Technical Specification**
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -66,21 +66,21 @@ the overall business functions.
 | Storage Humidity      | 5% ~ 95% (no condensation)                                   |
 | Installation method   | Bracket                                                      |
 
-# 4.Accessories
+## 4.Accessories
 
-## 4.1. Power cable
+### 4.1. Power cable
 
 The product is equipped with a 150mm long power cord with the following specifications:
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/202407081121043.png)
 
-## 4.2. Antenna
+### 4.2. Antenna
 
 This product is equipped with 1 external antenna, as shown below:
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/202407081122933.png)
 
-### 4.2.1. Technical Specification
+#### 4.2.1. Technical Specification
 
 | Category               | Specifications                          |
 | ---------------------- | --------------------------------------- |

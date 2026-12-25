@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-# 1. Introduction  
+## 1. Introduction  
 
 This Quick Start Guide explains the basics:  
 
@@ -12,7 +12,7 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 
 
 
-# 2 Basic Information  
+## 2 Basic Information  
 
 - Processor: PX30  
 -  Core：ARM Cortex-A35 quad-core
@@ -43,16 +43,16 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 -  Supports USB mouse and keyboard.  
 -  Supports infrared integrated receiver head. 
 
-# 3 target Setup  
+## 3 target Setup  
 
 This section describes how to connect the gateway into your host computer and network.  
 
-## 3.1 Connecting a gateway - Power  
+### 3.1 Connecting a gateway - Power  
 
 1. Make sure that the power adapter is 12V/3A.  
 2. Select the appropriate power plug adaptor for your geographical location. Insert it into  the slot on the Universal Power Supply; then plug the power supply into an outlet.  
 
-## 3.2 Connecting a gateway – Network interface 
+### 3.2 Connecting a gateway – Network interface 
 
 ![image-20240108153736958](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-1.png)
 
@@ -60,9 +60,9 @@ This section describes how to connect the gateway into your host computer and ne
 2. Connect the other end of network cable to the network port on the gateway. 
 3. SSH login gateway ip address，username is root passwd is root.  
 
-# 4. Compile the Environment to Build  
+## 4. Compile the Environment to Build  
 
-## 4.1 Yocto Compile the Environment to Build
+### 4.1 Yocto Compile the Environment to Build
 
 Build a local environment for RK LINUX development, either on Linux or Mac OS, we  recommend using It is recommended to use ubuntu16.04 64bit, etc. to avoid environmental  problems; if your computer is a Windows environment, you can install the virtual machine  software VMware and install ubuntu16.04 64bit in the virtual machine.  
 
@@ -85,7 +85,7 @@ sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zl
 
 If the compiler encounters an error, you can install the corresponding package depending on  the error message. 
 
-### 4.1.1 SDK Download
+#### 4.1.1 SDK Download
 
 Get the source code from Dusun and extract it to your working directory.  For example 
 
@@ -95,7 +95,7 @@ tar -zxvf DSOM-020R-Yocto.tar.gz -C /workdir/yocto020
 cd ~/workdir/yocto020 
 ```
 
-### 4.1.2 Compile the whole SDK
+#### 4.1.2 Compile the whole SDK
 
 ```
 cd ~/workdir/yocto020 
@@ -105,7 +105,7 @@ bitbake core-image-full-cmdline
 
 ![image-20240108154044691](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-2.png)
 
-## 4.2 Ubuntu Compile the Environment to Build
+### 4.2 Ubuntu Compile the Environment to Build
 
 Build a local environment for RK LINUX development, either on Linux or Mac OS, we recommend using It is recommended to use ubuntu16.04 64bit, etc. to avoid environmental problems; if your computer is a Windows environment, you can install the virtual machine software VMware and install ubuntu16.04 64bit in the virtual machine.
 
@@ -141,7 +141,7 @@ xsltproc unzip device-tree-compiler
 
 If the compiler encounters an error, you can install the corresponding package depending on the error message.
 
-### 4.2.1 Compilation Help Instructions
+#### 4.2.1 Compilation Help Instructions
 
 For mk.sh, the following command can be executed to view the compilation help options
 
@@ -155,7 +155,7 @@ For build.sh, execute the following command to see the compile help options:
 ./build.sh -h
 ```
 
-### 4.2.2 Compile the whole SDK
+#### 4.2.2 Compile the whole SDK
 
 After obtaining the source code, if you do not know how to compile it, you can check the help options and if you need to compile it as a whole, perform the following:
 
@@ -168,7 +168,7 @@ If you just use build.sh to compile, you will get the directory rockdev, which c
 
 If you use mk.sh to compile, it will output all images to the output directory, roughly the same as above.
 
-### 4.2.3 Compiling u-boot
+#### 4.2.3 Compiling u-boot
 
 The compilation method for px30/x3288/x3399 and other platforms is similar, but in general it is based on the prompt information obtained from -h above to operate:
 
@@ -177,14 +177,14 @@ The compilation method for px30/x3288/x3399 and other platforms is similar, but 
 ./build.sh uboot
 ```
 
-### 4.2.4 Compiling the kernel
+#### 4.2.4 Compiling the kernel
 
 ```
 ./mk.sh -k 
 ./build.sh kernel
 ```
 
-### 4.2.5 Compiling recovery
+#### 4.2.5 Compiling recovery
 
 The Linux recovery is built on buildroot and is compiled by executing the following command:
 
@@ -193,7 +193,7 @@ The Linux recovery is built on buildroot and is compiled by executing the follow
 ./build.sh recovery
 ```
 
-### 4.2.6 Compiling rootfs
+#### 4.2.6 Compiling rootfs
 
 The Linux file system is built on buildroot and is compiled by executing the following command:
 
@@ -202,14 +202,14 @@ The Linux file system is built on buildroot and is compiled by executing the fol
 ./build.sh buildroot
 ```
 
-### 4.2.7 Package the firmware
+#### 4.2.7 Package the firmware
 
 ```
 ./mk.sh -U 
 ./build.sh updateimg
 ```
 
-### 4.2.8 Image file description
+#### 4.2.8 Image file description
 
 The images obtained after compilation script compilation include: MiniLoaderAll.bin, parameter.txt, uboot.img,
 
@@ -258,17 +258,17 @@ uuid:rootfs=614e0000-0000-4b53-8000-1d28000054a9
 
 - userdata.img: stores user data, user can place the required files in device/rockchip/userdata/ directory and then package it for burning. This partition takes up the remaining space in the system where the board is booted
 
-# 5.SDK image burning  
+## 5.SDK image burning  
 
-## 5.1 Overview  
+### 5.1 Overview  
 
 This chapter introduces the commonly used burning tools, as well as the introduction of  each image of the Linux system and the packaging process and other processes. It is a  platform AndroidTool tool under Windows.   
 
-## 5.2 rockchip USB driver installation for Windows  
+### 5.2 rockchip USB driver installation for Windows  
 
 You need to install the latest USB driver before using the burn-in tool under Windows  platform. During the development andThe Rockchip platform hardware operates in several  modes, and the firmware can only be burned or updated on the board when the device is in  Maskrom, and Loader modes.  
 
-## 5.3 Introduction to burn-in mode  
+### 5.3 Introduction to burn-in mode  
 
 The Rockchip platform hardware operates in several modes, and the firmware can only  be burned or updated on the board when the device is in Maskrom, and Loader modes  Enter the burn-in mode in the following ways
 
@@ -277,7 +277,7 @@ The Rockchip platform hardware operates in several modes, and the firmware can o
 3. After burning the firmware, power on or reset the development board to enter the  system normally, the Rexchip development tool will show "Found an  ADB device" or "MSC device found", then click the button "Switch" on the tool to enter  Loader mode.  
 4. After burning the firmware, you can enter the Loader mode by entering the reboot  loader command in the serial port or adb command line mode. 
 
-## 5.4  RK development tool burn-in (AndroidTool)
+### 5.4  RK development tool burn-in (AndroidTool)
 
 ![image-20240108154209035](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-3.png)
 
@@ -291,25 +291,29 @@ The second tab "upgrade firmware" is used to burn the packaged update image, cli
 
 For example, update_px30.img, then click Execute. 
 
-# 6.Sample Configuration  
+## 6.Sample Configuration  
 
-## 6.1 Get Tools  
+### 6.1 Get Tools  
 
 Download AndroidTool  
 
 Download AndroidTool Driver install package  
 
-## 6.2 Get SDK  
+### 6.2 Get SDK  
 
 Download SDK DSOM-020R-XXX.tar.gz  First download the image that we provide. 
 
-# 7.Development Examples
+## 7.Development Examples
 
-## 7.1 RTC TEST
+### 7.1 RTC TEST
 
 ![image-20240108154337186](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-6.png)
 
-## 7.2 Key TEST
+### 7.2 Key TEST
+
+
+<details>
+<summary>Click to expand full log / output (45 lines)</summary>
 
 ```
 #include <unistd.h> 
@@ -359,11 +363,14 @@ int main() {
 }         
 ```
 
+</details>
+
+
 Compile key test command: gcc key.c -o key -lpthread
 
 ![image-20240108154613608](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-7.png)
 
-## 7.3 UART
+### 7.3 UART
 
 UART0 This serial port is used as a debug serial port  
 
@@ -377,7 +384,7 @@ minicom-s
 
 ![image-20240108154654457](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-8.png)
 
-## 7.4 Mounted TF card
+### 7.4 Mounted TF card
 
 Insert the TF card into any card slot on the development board and a block device file named mmcblk1p1 will be automatically generated in the /dev directory of the file system. It is the 
 
@@ -393,7 +400,7 @@ Check the contents of the /scard directory, which is the contents of our TF card
 
 ![image-20240108154755509](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-9.png)
 
-## 7.5 Mounting a USB drive
+### 7.5 Mounting a USB drive
 
 The contents of the file system can be viewed through the console. After inserting the 
 
@@ -411,7 +418,7 @@ mount /dev/sda4 /udisk
 
 View the contents of the /udisk directory, which is the contents of our USB drive
 
-## 7.6 Aborting the program
+### 7.6 Aborting the program
 
 There are many ways to stop a program, the most direct way is to just press ctrl+c. For 
 
@@ -425,7 +432,7 @@ kill+PID
 kill+filename
 ```
 
-## 7.7 Save system clock 
+### 7.7 Save system clock 
 
 Linux can change the time and date using the date command. For example: 
 
@@ -439,7 +446,7 @@ hwclock -s
 
 ![clip_image-hwclock-h](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-10.png)
 
-## 7.8 Power down to save data to flash
+### 7.8 Power down to save data to flash
 
 Since the system uses ext4 file system, it is easy to save data and ensure no data loss after power failure. The If we copy a song from a USB stick to the /root directory
 
@@ -449,7 +456,7 @@ cp /udisk/muyangqu.mp3 /
 
 Rebooting the board, we find that the song we just copied still exists in the root directory, which means that the data was not lost after the power failure. data was not lost after power down.
 
-## 7.9 View development board memory information
+### 7.9 View development board memory information
 
 After entering the file system, you can query the size of SDRAM allocated to the Linux system with the cat command. Execute the The following command:
 
@@ -457,7 +464,7 @@ After entering the file system, you can query the size of SDRAM allocated to the
 cat /proc/meminfo 
 ```
 
-## 7.10 BEEP TEST
+### 7.10 BEEP TEST
 
 According to the schematic of the board, we can see that the port of the buzzer is IO13, and the buzzer can be operated by operating the IO port.
 
@@ -468,7 +475,7 @@ echo 1 > /sys/class/gpio/gpio13/value
 echo 0 > /sys/class/gpio/gpio13/value
 ```
 
-## 7.11 ETH TEST
+### 7.11 ETH TEST
 
 ```
 ifconfig eth0
@@ -480,12 +487,12 @@ ifconfig eth0
 
  
 
-## 7.12 LED TEST
+### 7.12 LED TEST
 
 Presence of three programmable LEDs that can be operated according to IO ports
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-12.png)
 
-# 8.Others
+## 8.Others
 
 For more information, please visit official website.

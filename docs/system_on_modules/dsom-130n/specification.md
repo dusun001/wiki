@@ -4,7 +4,7 @@
   <a href="javascript:window.print()" style={{ display: 'inline-block', backgroundColor: 'orange', color: 'black', padding: '10px 40px', textDecoration: 'none', border: 'none', fontsize: '16px', cursor: 'pointer' }}>Print</a>
 </div>
 
-## **1.1. Purpose and Description**
+### **1.1. Purpose and Description**
 
 The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring either a quad-core or dual-core Cortex-A53 CPU with a high-performance frequency of 1.6 GHz, along with a Cortex- M7 CPU operating at up to 800 MHz.
 
@@ -12,7 +12,7 @@ The i.MX 8M Plus series is designed for machine learning and vision, advanced mu
 
 The DSOM-130N Core Board offers a wide range of development documents and software resources that are both free and open-source. This convenience enables developers to enhance their efficiency and shorten the development cycle.
 
-## **1.2. Product Feature Summary**
+### **1.2. Product Feature Summary**
 
 - Compact form factor with numerous GPIO interfaces
 
@@ -36,16 +36,16 @@ The DSOM-130N Core Board offers a wide range of development documents and softwa
 
 - RoHS certified
 
-## **1.3.Application**
+### **1.3.Application**
 
 * Industrial Control: Machine vision and robot controllers, building safety, power grid and distribution, industrial computers
 * Smart City: Traffic detectors and traffic optimization, targeted advertising, visual payment systems
 * Smart Home: Intelligent robots, appliances, AI home servers, and alarm centers 
 * Communication Infrastructure: Teleconferencing systems
 
-# **2. System Block Diagram**
+## **2. System Block Diagram**
 
-## **2.1.Main Chip Block Diagram**
+### **2.1.Main Chip Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/20240817105759.png)
 
@@ -64,7 +64,7 @@ For more information on i.MX8M Plus, please visit the NXP official website: http
 | MIMX8ML4DVNLZAB | i.MX 8M Plus QuadLite  | CAN                             | 4                       | 1.8 GHz       | Consumer       |
 | MIMX8ML3DVNLZAB | i.MX 8M Plus Dual      | NPU,ISP,VPU,HiFi4， CAN         | 2                       | 1.8 GHz       | Consumer       |
 
-# **3.  Basic Parameters and Interfaces**
+## **3.  Basic Parameters and Interfaces**
 
 | Item                | Parameter                                                    |
 | ------------------- | ------------------------------------------------------------ |
@@ -103,13 +103,13 @@ For more information on i.MX8M Plus, please visit the NXP official website: http
 | JTAG     | 1 X JTAG，For debugging                                      |
 | Upgrade  | supports local firmware upgrades via USB interface           |
 
-# **4. Pin Definition**
+## **4. Pin Definition**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/202408171446757.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/202408171447197.png)
 
-# **5. Product Dimensions**
+## **5. Product Dimensions**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/202408171454038.png)
 
@@ -124,9 +124,9 @@ For more information on i.MX8M Plus, please visit the NXP official website: http
 | Number of Layers    | 8 floors                  |
 | Warpage             | less than 0.5 %           |
 
-# **5.The Methods of Coreboard Thermal Control**
+## **5.The Methods of Coreboard Thermal Control**
 
-## **5.1. Thermal Control Strategy**
+### **5.1. Thermal Control Strategy**
 
 There is a generic thermal system driver framework in the Linux kernel that defines a number of temperature control strategies. The following three strategies are currently in common use:
 
@@ -150,9 +150,9 @@ There is a generic thermal system driver framework in the Linux kernel that defi
 
 Note: The temperature trend is determined by comparing the previous and current temperatures. If the device temperature is below the threshold, the temperature is sampled every l seconds; if the device temperature exceeds the threshold, the temperature is sampled every 20ms, and the Frequency is limited.
 
-# **6.Production Guide**
+## **6.Production Guide**
 
-## **6.1. SMT process**
+### **6.1. SMT process**
 
 Select modules that can be SMT or in-line packaged according to the customer's PCB design scheme. If the board is designed for SMT packaging, use SMT-packaged modules. If the board is designed for in-line assembly, use in-line assembly. Modules must be soldered within 24 hours of unpacking. If not, place them in a dry cabinet with a relative humidity of no more than 10% or re- pack them in a vacuum and record the exposure time (total exposure time must not exceed 168 hours).
 
@@ -170,13 +170,13 @@ Instruments or equipment required for baking:
 * Antistatic high-temperature trays
 * Antistatic and high-temperature gloves
 
-## **6.2. Module storage conditions**
+### **6.2. Module storage conditions**
 
 Moisture-proof bags must be stored at a temperature <40°C and humidity <90% RH. Dry-packed products have a shelf life of 12 months from the date of sealing of the package—sealed packaging with a humidity indicator card.
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/202408171534638.png)
 
-## **6.3. Baking is required when**
+### **6.3. Baking is required when**
 
 The vacuum bag is found to be broken before unpacking.
 After unpacking, the bag is found to be without a humidity indicator card.
@@ -196,15 +196,15 @@ After cooling to below 36°C under natural conditions, production can be carried
 If the exposure time after baking is greater than 168 hours and not used up, bake again.
 If the exposure time is more than 168 hours without baking, it is not recommended to use the reflow soldering process to solder this batch of modules. The modules are class 3 moisture-sensitive devices and may become damp when the exposure time is exceeded. This may lead to device failure or poor soldering when high-temperature soldering is carried out.
 
-## **6.4. ESD**
+### **6.4. ESD**
 
 Please protect the module from electrostatic discharge (ESD) during the entire production process.
 
-## **6.5.Conformity**
+### **6.5.Conformity**
 
 To ensure product qualification rates, it is recommended to use SPI and AOI test equipment to monitor solder paste printing and placement quality.
 
-## **6.6.Recommended Furnace Temperature Profile**
+### **6.6.Recommended Furnace Temperature Profile**
 
 Please follow the reflow profile for SMT placement with a peak temperature of 245°C. The reflow temperature profile is shown below using the SAC305 alloy solder paste.
 
@@ -222,11 +222,11 @@ G: Peak temperature: 235-245°C
 H: the slope of temperature reduction: 1-4°C/s
 Note: above-recommended curves are based on SAC305 alloy solder paste as an example. Please set the recommended oven temperature curve for other alloy solder pastes according to the solder paste specification.
 
-## **6.7.Storage**
+### **6.7.Storage**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/202408171623898.png)
 
-## **6.8.Order Information**
+### **6.8.Order Information**
 
 | Model       | RAM  | eMMC |
 | ----------- | ---- | ---- |

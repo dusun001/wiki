@@ -50,7 +50,7 @@ DSGW-040 MT7620 Router Gateway is a versatile network router widely used to conn
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1JiRo2E_f69qSJYt5pVg2wmm3R0pCgBEp/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
   

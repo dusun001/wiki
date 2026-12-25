@@ -12,7 +12,7 @@ tags:
 ---
 
 
-# DSGW-092 ESP32 Gateway Intro  
+## DSGW-092 ESP32 Gateway Intro  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSGW-092-front.jpg.webp" alt="DSGW-092 ESP32 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,19 +25,19 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
 </div>
 
 ***  
-## Mechanical Design and Packaging List
+### Mechanical Design and Packaging List
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions-1024x557.png.webp" alt="Mechanical Design of DSGW-092 ESP32 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-090-package-list.jpg.webp" alt="Packaging List of DSGW-092 ESP32 Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-092 ESP32 Gateway board](https://www.dusuniot.com/wp-content/uploads/2022/08/DSGW-092-1-1024x512.png.webp) 
 
 
-## Resources of DSGW-092 ESP32 Gateway
-### Basic Documents  
+### Resources of DSGW-092 ESP32 Gateway
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-092-esp32-gateway/specification">Specification</a>
@@ -46,7 +46,7 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-092-esp32-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Core Development | Resources |
 |-----|-----|
@@ -54,7 +54,7 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
 | ESP32 Firmware Packaging | [Download](https://drive.google.com/file/d/1TzmIk1sC5QvzwAHBlRYzKDigG7_Om6NU/view) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -77,7 +77,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

@@ -1,8 +1,8 @@
 # Quick Start Guide
 
-# 1 Introduction 
+## 1 Introduction 
 
-## 1.1 Purpose & Description 
+### 1.1 Purpose & Description 
 
 The Bluetooth gateway solution based on ESP32 and Nordic nRF52840 chips is a cost-effective and reliable solution for connecting Bluetooth-enabled devices to the cloud. The ESP32 chip is a low-power, high-performance microcontroller with integrated Wi-Fi and Bluetooth. It supports multiple low-power operating modes and has a rich peripheral interface. The Nordic nRF52840 chip is a multi-protocol Bluetooth 5.2 and 802.15.4 wireless system-on-chip with a high performance and ultra-low power consumption. It supports a wide range of Bluetooth Low Energy applications and is compatible with multiple wireless protocols. 
 
@@ -16,19 +16,19 @@ The solution is ideal for a variety of applications, such as home automation, he
 
 
 
-## 1.2 SDK 
+### 1.2 SDK 
 
 Espressif SDK can be obtained from the following URL: https://github.com/espressif/esp-idf.git. This SDK contains the necessary components for developing applications for Espressif's range of ESP32 and ESP8266 microcontrollers. 
 
 Nordic SDK can be obtained from the following URL: https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v17.x.x/nRF5_SDK_17.1.0_ddde560.zip. This SDK contains the necessary components for developing applications for Nordic's range of nRF51 and nRF52 microcontrollers.
 
-## 1.3 Hardware block diagram
+### 1.3 Hardware block diagram
 
 ![image-20240106143159331](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106143159331.png)
 
-# 2 Examples
+## 2 Examples
 
-# 2.1 WiFi iperf example (for esp32)
+## 2.1 WiFi iperf example (for esp32)
 
 The iperf example doesn't support all features in standard iperf. It's compitable with iperf version 2.x. You can find the source code and the project file of the example in the following folder: esp-idf/examples/wifi/iperf 
 
@@ -61,7 +61,7 @@ The console output, which is printed by station UDP RX throughput test, looks li
 
 
 
-## 2.2 Ethernet iperf example (for esp32) 
+### 2.2 Ethernet iperf example (for esp32) 
 
 The iperf example doesn't support all features in standard iperf. It's compitable with iperf version 2.x. You can find the source code and the project file of the example in the following folder: esp-idf/examples/ethernet/iperf 
 
@@ -90,7 +90,7 @@ The console output, which is printed by station UDP TX throughput test, looks li
 
 
 
-## 2.3 BLE Interactive Command Line Interface Example (for nrf52840) 
+### 2.3 BLE Interactive Command Line Interface Example (for nrf52840) 
 
 The BLE Interactive Command Line Interface Example demonstrates how to control a BLE application using a command line interface. A set of generic BLE commands is provided. The application can be connected to several peripheral and central devices and interact with them. Dynamic subcommands are used to select a peer to interact with based on its BLE device address. 
 
@@ -138,6 +138,10 @@ scan                - Turn scanning on or off.
 ```
 
 - Subcommands tree
+
+
+<details>
+<summary>Click to expand full log / output (60 lines)</summary>
 
 ```
 ├── advertise
@@ -202,6 +206,9 @@ scan                - Turn scanning on or off.
 	└── off Stop scanning.
 ```
 
+</details>
+
+
 Test the BLE Interactive Command Line Interface Example application, for example by performing thefollowing steps:
 
 1. If you are using the software backend of the Cryptography library - nrf_crypto, ensure that you have
@@ -242,7 +249,7 @@ directed to any connected device using its BLE device address.
 11. Type disconnect  to disconnect from a device.
 12. These steps can be repeated using two boards with the same application. Then, both boards work in differentconfigurations, for example as a scanner or an advertiser, a central or a peripheral device etc.
 
-# 3．Download interface description
+## 3．Download interface description
 
 The interface for downloading ESP32 chip is UART, and the interface for downloading nRF52840 is SWD.
 

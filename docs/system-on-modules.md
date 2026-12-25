@@ -12,12 +12,12 @@ tags:
 ---
 
 
-# System on Modules  
+## System on Modules  
 Dusun IoT's SoM (System on Modules) leverages high-performance processors based on ARM architecture, offering a reliable and cost-effective solution for embedded system development. By extending the functionality of the baseboard, users can swiftly implement research and production projects with ease.  
 
 ![Dusun IoT SoM Development Resources](https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-som-development-resources.jpg)
 
-## Choose Your SoMs for Development  
+### Choose Your SoMs for Development  
 Our SoM features a ready-to-use, plug-and-play platform that empowers developers to concentrate on their core applications. With this streamlined approach, they can drive innovation and accelerate time-to-market for their groundbreaking products. By eliminating the complexities of hardware development, our SoM enables developers to focus on their areas of expertise and deliver cutting-edge solutions faster than ever before. Start exploring now!  
 
 <div class="iot-list">
@@ -139,7 +139,7 @@ Our SoM features a ready-to-use, plug-and-play platform that empowers developers
 </div>
 
 
-## Features of Dusun IoT SoM System on Modules
+### Features of Dusun IoT SoM System on Modules
 - **Accelerated Time-to-Market**: Our SoM eliminates the need for custom board development, resulting in significant time and cost savings of over 30% throughout the production cycle.  
 - **Flexibility and Cost Efficiency**: Powered by high-performance processors, our SoM offers a wide range of RAM/ROM options, allowing developers to choose the optimal configuration that best suits their needs at a highly competitive price.
 - **Long-term Stability**: Designed with industrial-grade components, our SoM undergoes rigorous testing to ensure reliable operation in harsh environments and extreme temperatures. It boasts a mean time between failures (MTBF) of ≥ 100,000 hours, ensuring long-term stability.  
@@ -147,7 +147,7 @@ Our SoM features a ready-to-use, plug-and-play platform that empowers developers
 
 ![features of dusun iot system on modules](https://www.dusuniot.com/wp-content/uploads/2023/10/features-of-dusun-iot-soms.jpg)
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -170,7 +170,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

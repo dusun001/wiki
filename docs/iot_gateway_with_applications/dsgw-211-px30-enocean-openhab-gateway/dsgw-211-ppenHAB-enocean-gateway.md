@@ -6,7 +6,7 @@
 </div>
 
 
-## **Model List**
+### **Model List**
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -20,13 +20,13 @@
 | ---------- | ------------- | -------------- | ---------- | ---- | ---------- | ------- |
 | DSGW-211-2 |               | ●              | ●          | ●    | ●          | ●       |
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1 Purpose and Description**
+### **1.1 Purpose and Description**
 
 The DSGW-211 is a versatile smart gateway designed for building automation, home automation, and IoT applications, featuring compatibility with OpenHAB and support for multiple protocols such as Zigbee, Z-Wave, and Bluetooth 5.2. Its distinguishing feature is the support for the Enocean protocol, enabling integration with corresponding sub-devices and enhancing connectivity range. 
 
-## **1.2.  Product Feature Summary**
+### **1.2.  Product Feature Summary**
 
 * Support 5V USB type-c power supply
 
@@ -41,23 +41,23 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 * Support Bluetooth 5.2, Zigbee3.0（Matter）, and EnOcean
 
-## **1.3. Hardware Block Diagram**
+### **1.3. Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311271357165.png)
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1 Drawing**
+### **2.1 Drawing**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311271359292.png)
 
-## **2.2. Interface and Dimensions**
+### **2.2. Interface and Dimensions**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311271400938.png)
 
-# **3. Specification**
+## **3. Specification**
 
-## **3.1 Technical Specification**
+### **3.1 Technical Specification**
 
 | **Category**             | **Specifications**                                           |
 | :----------------------- | :----------------------------------------------------------- |
@@ -83,9 +83,9 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 | Operating humidity       | 10%~90%                                                      |
 | IP rating                | IP22                                                         |
 
-## **3.2 Communication Performance**
+### **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -142,7 +142,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-### **3.2.2 Bluetooth Performance**
+#### **3.2.2 Bluetooth Performance**
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -155,7 +155,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 - Bandwidth (MHz):2MHz 
 - Modulation: GFSK
 
-### **3.2.3 ZigBee（Thread） Performance**
+#### **3.2.3 ZigBee（Thread） Performance**
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -168,7 +168,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-### **3.2.4 Enocean Performance**
+#### **3.2.4 Enocean Performance**
 
 * Radio frequency:
 
@@ -182,7 +182,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 * Receive sensitivity: -97 dBm
 
-### **3.2.5 LTE Cat1**
+#### **3.2.5 LTE Cat1**
 
 * LTE FDD: B2/B4/B5/B12/B13
 
@@ -190,11 +190,11 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 * LTE FDD Data rate:10(DL)/5(DL)
 
-### **3.2.6 WAN/LAN**
+#### **3.2.6 WAN/LAN**
 
 10/100M bps
 
-# **4. QA Requirement**
+## **4. QA Requirement**
 
 | **Information  Description** | **Standard(Yes)  Custom(No)** |
 | ---------------------------- | ----------------------------- |

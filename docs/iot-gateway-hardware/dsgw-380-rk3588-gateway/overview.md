@@ -12,7 +12,7 @@ tags:
 
 
 
-# DSGW-380 RK3588 Gateway  
+## DSGW-380 RK3588 Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-planform.jpg" alt="DSGW-380 RK3588 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -26,20 +26,20 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 
 
 ***
-## Features of DSGW-380 RK3588 Gateway  
+### Features of DSGW-380 RK3588 Gateway  
 ![DSGW-380 RK3588 Gateway](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-ai-edge-gateway-computer.jpg)  
 - **AI Computing Power**: DSGW-380 boasts 6 TOPS of AI computing capability, enabling the software development of various deep learning frameworks. The built-in NPU supports INT4/INT8/INT16/FP16 hybrid operations, ensuring versatile and efficient AI processing. The gateway also offers strong compatibility with network models based on popular frameworks such as TensorFlow, MXNet, PyTorch, and Caffe.  
 - **5G LTE & Wi-Fi6 & Gigabit Ethernet**: As a typical industrial edge computer device, DSGW-380 provides support for 5G LTE, Wi-Fi 6, and two Gigabit port for uninterrupted operation and high-speed data transfer. This also allows for redundancy and load balancing, minimizing the downtime and optimizing the performance.  
 - **Industrial-grade Design**: DSGW-380 also features a rugged aluminum alloy design and a fan active cooling system, ensuring durability and reliable operation in demanding industrial environments. It offers a range of interfaces, including two I/Os, two HDMI ports, one RS485 port, one RS232 port, and two USB3.0 ports, allowing for versatile device connectivity.  
 
-## Board of DSGW-380 RK3588 Gateway  
+### Board of DSGW-380 RK3588 Gateway  
 ![DSGW-380 RK3588 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-inner-board-1024x461.jpg)     
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-380 RK3588 Gateway](https://www.dusuniot.com/wp-content/uploads/2023/03/image1-1-1024x673.jpeg.webp)   
  
-## Resources of DSGW-380 RK3588 Gateway
-### Basic Documents  
+### Resources of DSGW-380 RK3588 Gateway
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-380-rk3588-gateway/specification">Specification</a>
@@ -49,7 +49,7 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 </div>
 
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Firmware | Resources |
 |-----|-----|
@@ -62,7 +62,7 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 | Burning Tool | [Download](https://drive.google.com/file/d/1CYM9ey8GB-ZnZ-rpbUxq7TCjShNKgawO/view) |
 | Driver Assistant Update Tool | [Download](https://drive.google.com/file/d/1CH0o4f-HvvJwYiH-Ub2Da42_sEMWCasm/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
@@ -72,7 +72,7 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 | OpenThread Border Router | [Download](https://drive.google.com/file/d/1roK7tqAJO1-1PvFuKcUTJpnwSYSPF6cu/view) |
 | Matter | [Download](https://drive.google.com/file/d/16uOJNLMCvWY36V27KdKxZgQW8jWwG0l4/view?usp=share_lin) |  
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -95,7 +95,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

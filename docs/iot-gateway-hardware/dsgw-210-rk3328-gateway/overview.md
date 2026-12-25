@@ -83,7 +83,7 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 |-----|-----|
 | Quick Start Guide | [Download](https://drive.google.com/file/d/1-Eb8vysihFd4Vq7PoG1w-WhNfGnEShmB/view) |
 | Yocto SDK | [Download](https://drive.google.com/drive/folders/1TymEF829YSkei4qF8vgwncKAfOEmGXqp?usp=drive_link) |
-| Yocto Imgae Firmware Packaging | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
+| Yocto Image Firmware Packaging | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |
  
@@ -101,7 +101,7 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 | Android Tool | [Download](https://drive.google.com/file/d/1CYM9ey8GB-ZnZ-rpbUxq7TCjShNKgawO/view) |
 | Driver Assistant Update Tool | [Download](https://drive.google.com/file/d/1CH0o4f-HvvJwYiH-Ub2Da42_sEMWCasm/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |

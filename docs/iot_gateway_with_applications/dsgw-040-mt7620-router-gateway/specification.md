@@ -6,7 +6,7 @@
 
 </div>
 
-## **Model List**
+### **Model List**
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -40,15 +40,15 @@
 | DSGW-040-16 | ●          |               | ●         |        |            | ●        | ●          |
 | DSGW-040-17 | ●          | ●             | ●         |        | ●          |          | ●          |
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1 Purpose and Description**
+### **1.1 Purpose and Description**
 
 The DSGW-040 Smart Gateway L Series, developed specifically for IoT Gateway developers, is tailored to serve a variety of industries, such as smart homes, intelligent security, and pension services. As a central device, it incorporates multiple wireless protocols like Wi-Fi2.4G, Zigbee 3.0, BLE5.2, and LTE Cat M1.
 
 DSGW-040 is specifically designed for the IoT gateway developer to customize the firmware logic. The IoT gateway developer can build custom firmware from the bottom layer of the hardware. It aims to accelerate IoT Gateway development with pre-integrated, comprehensive, and fully documented out-of-the-box guidance and support.
 
-## **1.2 Purpose and Description**
+### **1.2 Purpose and Description**
 
 * CPU: MT7620A 580MHz MIPS® 24KEc™ 
 * Operating System (OS): OpenWrt
@@ -59,25 +59,25 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 * Flash: 16MB. Free Space: 8MB (Development space for users)
 * One LAN, One WAN network port
 
-##  **1.3 Hardware Block Diagram**
+###  **1.3 Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/block.png)
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1. Drawings**
+### **2.1. Drawings**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/draw.jpg)
 
-## **2.2. Dimension**
+### **2.2. Dimension**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/dimen.png)
 
-## **2.3. Interface**
+### **2.3. Interface**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/inter.png)
 
-##  **2.4 What’s in the Box**
+###  **2.4 What’s in the Box**
 
 | **Item**      | **Quantity** | **Note** |
 | ------------- | ------------ | -------- |
@@ -87,9 +87,9 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 
 
 
-# **3.  Specification**
+## **3.  Specification**
 
-## **3.1.  Technical Specification**
+### **3.1.  Technical Specification**
 
 | **Category**          | **Specifications**                                           |
 | --------------------- | ------------------------------------------------------------ |
@@ -108,9 +108,9 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 | Operating humidity    | 10%~90%                                                      |
 | IP Rating             | IP 22                                                        |
 
-## **3.2 Communication Performance**
+### **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -161,7 +161,7 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-### **3.2.2 Bluetooth Performance**
+#### **3.2.2 Bluetooth Performance**
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -173,7 +173,7 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 - E.i.r.p (Equivalent Isotopically Radiated power) (mW) < 10mW
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-### **3.2.3 Zigbee Performance**
+#### **3.2.3 Zigbee Performance**
 
 * Range: 100 meters maximum, open field
 * Transmit Power:17.5dBm
@@ -187,7 +187,7 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 * Bandwidth (MHz):5MHz
 * Modulation: OQPSK
 
-### **3.2.4 LTE CatM1**
+#### **3.2.4 LTE CatM1**
 
 * Operating Frequency Band: 850/900/1800/1900MHZ
 
@@ -197,13 +197,13 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 
 * LTE TDD: B39 (for Cat.M1 only)
 
-### **3.2.5 WAN/LAN**
+#### **3.2.5 WAN/LAN**
 
 10/100 Mbps
 
 
 
-# **4.  QA Requirements**
+## **4.  QA Requirements**
 
 | **Information Description** | **Standard(Yes) custom(No)**             |
 | --------------------------- | ---------------------------------------- |
@@ -215,21 +215,21 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 
 
 
-# **5. Software Requirements**
+## **5. Software Requirements**
 
 This software is built on the MTK platform and runs on the OpenWrt system. It supports features such as Wi-Fi, Zigbee3.0, OTA, and MQTT.
 
-## 5.1 Definition
+### 5.1 Definition
 
-### 5.1.1.   Boot Up
+#### 5.1.1.   Boot Up
 
 Upon power insertion, both the green and yellow LEDs light up. Once the yellow LED turns off and the green LED starts blinking, and then remains lit, the gateway has successfully booted up.
 
-### 5.1.2.   Reset
+#### 5.1.2.   Reset
 
 Press and hold the button for 10 seconds to perform a reset function. This will erase all matched information.
 
-### 5.1.3.   LED Indicators
+#### 5.1.3.   LED Indicators
 
 Green LED: Indicates system startup.
 
@@ -237,27 +237,27 @@ Yellow LED: Signals operation of Zigbee. When the gateway communicates with a se
 
 Red LED: Used to indicate connectivity with the cloud. If the gateway connects successfully, the Red LED turns off. If the connection fails, it remains lit.
 
-### 5.1.4.   Wi-Fi Configuration
+#### 5.1.4.   Wi-Fi Configuration
 
 The Wi-Fi supports both AP and client modes, which can be switched as needed. The name of the AP: xxxxxxx. Password: xxxxxxx.
 
-### 5.1.5.   Zigbee Configuration
+#### 5.1.5.   Zigbee Configuration
 
 The Zigbee stack, version 3.0, supports ZHA, GreenPower, ZLL, and more. It is compatible with most clusters of ZigBee devices, such as door sensors, leak sensors, motion sensors, temperature and humidity sensors, smart plugs, smart lamps, smoke sensors, curtains, and so on. Devices can be added via the web or command.
 
-### 5.1.6.   BLE Configuration
+#### 5.1.6.   BLE Configuration
 
 The gateway supports iBeacon, Eddystone, BLE sensors, and the SIG mesh function.
 
-### 5.1.7.   OTA
+#### 5.1.7.   OTA
 
 The gateway's firmware can be upgraded over the network.
 
-### 5.1.8.   MQTT
+#### 5.1.8.   MQTT
 
 The gateway supports the MQTT protocol for integration
 
-# **6. Application**
+## **6. Application**
 
 | **Application  NO.** | **Function  Introduction**              |
 | -------------------- | --------------------------------------- |
@@ -265,13 +265,13 @@ The gateway supports the MQTT protocol for integration
 | AP-03                | Smart Home IoT                          |
 | AP-04                | Bluetooth Roaming                       |
 
-## 6**.1.  AP-01 Beacons for Indoor Guidance and Location**
+### 6**.1.  AP-01 Beacons for Indoor Guidance and Location**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/AP-01.jpg)
 
 Beacons attached to the assets to be tracked emit BLE signals, which the Smart Gateway receives installed within the building. The Gateway processes this data and sends it to a server via Wi-Fi or Ethernet. The positions of the assets are then displayed on a map, and motion statistics can be retrieved.
 
-## **6.2.  AP-02 Smart Home IoT**
+### **6.2.  AP-02 Smart Home IoT**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/AP-02.jpg)
 
@@ -297,7 +297,7 @@ Key features of the Smart Gateway include:
 
 With its versatile functionality, the Smart Gateway empowers you to manage your smart home effortlessly and enjoy a more connected and comfortable living environment.
 
-##  **6.3.  AP-03 Smart Healthcare**
+###  **6.3.  AP-03 Smart Healthcare**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/AP-03.jpg)
 
@@ -305,7 +305,7 @@ Health and medical equipment can be connected to the cloud platform through the 
 
 Additionally, the gateway is equipped with Bluetooth roaming functionality. In large areas, the device can seamlessly switch its connection from gateway A to gateway B through Bluetooth roaming.
 
-# **7.   Certification List**
+## **7.   Certification List**
 
 **FCC**
 

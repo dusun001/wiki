@@ -5,7 +5,7 @@
 | 1.0           | 2024-08-17  |       | New Version Release | au |
 
 
-# 1. Introduction
+## 1. Introduction
 This Quick Start Guide explains the basics:
  - how to connect and set up your target on the network
  - how to install the SDK
@@ -14,10 +14,10 @@ This Quick Start Guide explains the basics:
 The Linux Software Developer's Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on Dusun's `DSOM-130N` Module.
 
 
-# 2. Baseboard Information
-This section describes the baseboard's basic resource infomation and interfaces.
+## 2. Baseboard Information
+This section describes the baseboard's basic resource information and interfaces.
 
-## 2.1 Basic information
+### 2.1 Basic information
 - 1 core interface，support I.MX8MP core
 - 2 1Gbps Ethernet(LAN+WAN)
 - 1 mipi lcd
@@ -37,22 +37,22 @@ This section describes the baseboard's basic resource infomation and interfaces.
 - 1 LTE (4G)
 
 
-## 2.2 Interface
+### 2.2 Interface
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/2-2-1.png)
-# 3. Debug Setup
+## 3. Debug Setup
 This section describes how to connect the board into your host computer and network to debug for development.
 
-## 3.1 Power
+### 3.1 Power
 
 - Make sure that the power adapter is `12V/2A`.
 - Select the appropriate power plug adaptor for your geographical location. Insert it into the slot on the Universal Power Supply; then plug the power supply into an outlet.
 - Connect the output plug of the power supply to the gateway
 
-## 3.2 Wire Connect
+### 3.2 Wire Connect
 Connect gateway to a router for login
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/3-2-1.png)
 
-## 3.3 Debug Uart Connect
+### 3.3 Debug Uart Connect
 - Before you set up your development test bed, please connect the PCB serial port to your develop PC via USB-to-serial bridge.
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/3-3-1.png)
@@ -68,20 +68,20 @@ Stop Bits: 1
 Hardware flow control: None
 ```
 
-# 4. SDK Download And Compile
+## 4. SDK Download And Compile
 This section describes how to download the sdk and compile it.
 
-## 4.1 SDK Envirment Prepare
+### 4.1 SDK Environment Prepare
 Compilation environment: 20.04.5 LTS (Focal Fossa)/Docker version 24.0.6
 
-## 4.2 SDK Download
+### 4.2 SDK Download
 Get the source code from Dusun FTP server uncompress it under your work directory.
 
 Downloads SDK: [DSOM-130N-DB-SDK](https://drive.google.com/drive/folders/1l3L-7sdstCYwOFC75FICaZoPVkIMOlU_?usp=drive_link
 ) 
 
 
-## 4.3 SDK Compile
+### 4.3 SDK Compile
 
 - run `build.sh`
 ```shell
@@ -95,7 +95,7 @@ cd /home/work/
 ./build.sh mkfw
 ```
 
-## 4.4 SDK Output
+### 4.4 SDK Output
 - `update.img` is  burn image
 - `fw.bin` is the update firmware
 ```shell
@@ -107,11 +107,11 @@ drwxr-xr-x 1 root root 4.0K Nov 28 04:19 ..
 -rw-r--r-- 1 root root 1.2G Nov 28 02:16 update.img
 ```
 
-# 5. Firmware Program And Program
+## 5. Firmware Program And Program
 
-## 5.1 Firmware Program
+### 5.1 Firmware Program
 
-### 5.1.1 USB OTG
+#### 5.1.1 USB OTG
 
 - download `uuu.rar`
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/5-1.png)
@@ -135,6 +135,10 @@ Hold the `BOOT` Key and click the `reset` button
 
 
 - burn success log
+
+
+<details>
+<summary>Click to expand full log / output (101 lines)</summary>
 
 ```shell
 E:\111\351\UUU>uuu.exe -b emmc_all imx-boot_2G.bin update.img
@@ -240,13 +244,16 @@ New USB Device Attached at 1:7
 
 ```
 
+</details>
+
+
 - repower the board after programering
 
 
 
-# 6. Gateway Login
+## 6. Gateway Login
 
-## 6.1 Login Through Debug Uart
+### 6.1 Login Through Debug Uart
 - connect uart serial tool to the board's debug uart port
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/6-1.png)
@@ -261,7 +268,7 @@ New USB Device Attached at 1:7
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/6-3.png)
 
 
-## 6.2 Login Through Network(SSH)
+### 6.2 Login Through Network(SSH)
 
 - config the ssh connection parameters
 
@@ -271,9 +278,9 @@ New USB Device Attached at 1:7
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/6-5.png)
 
-# 7. Application Layer Development
+## 7. Application Layer Development
 
-## 7.1 Led
+### 7.1 Led
 
 Here is three leds on the boards.
 
@@ -302,7 +309,7 @@ echo timer >/sys/class/leds/pwrled/trigger
 echo 0 >/sys/class/leds/pwrled/brightness
 ```
 
-## 7.2 Button
+### 7.2 Button
 This board has two buttons can used by software, we can use `eventd` to test it
 
 ```shell
@@ -312,7 +319,7 @@ action: battery_power_switch, code:100, value:1(Pressed)
 Wait OK
 ```
 
-## 7.3 Ethernet
+### 7.3 Ethernet
 this gateway has 2 ethernet ports
 
 - lan poer `eth0`, bridge on the `br0`
@@ -344,7 +351,7 @@ eth1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         device interrupt 47  
 ```
 
-## 7.4 Fan
+### 7.4 Fan
 
 - open fan
 
@@ -358,7 +365,7 @@ echo 1 > /sys/class/leds/fanctrl/brightness
 echo 0 > /sys/class/leds/fanctrl/brightness 
 ```
 
-## 7.5 USB
+### 7.5 USB
 
 - find use device
 
@@ -373,7 +380,7 @@ root@DSGW351:~# ls /dev/sd*
 root@DSGW351:~# mount /dev/sda4  /mnt;
 ```
 
-## 7.6 BLE
+### 7.6 BLE
 
 - ble port
 
@@ -398,7 +405,7 @@ root        8833  0.0  0.0   2900   684 pts/0    S+   09:45   0:00 grep bul
 ```
 
 
-## 7.7 SUBG
+### 7.7 SUBG
 - minicom setting
 
 
@@ -411,7 +418,7 @@ root        8833  0.0  0.0   2900   684 pts/0    S+   09:45   0:00 grep bul
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/7-2.png)
 
 
-## 7.8 CANx2
+### 7.8 CANx2
 this board hard two can devices `can0` and `can1`
 
 - can set
@@ -435,7 +442,7 @@ cansend can0 5A1#11.22.33.44.55.66.77.88 2>/dev/null
 ```
 
 
-## 7.9 Audio
+### 7.9 Audio
 
 - play
 
@@ -444,7 +451,7 @@ cansend can0 5A1#11.22.33.44.55.66.77.88 2>/dev/null
 ```
 
 
-## 7.10 TFCard
+### 7.10 TFCard
 
 - tfcard mmc device
 
@@ -461,7 +468,7 @@ mount /dev/mmcblk1p1 /mnt/
 
 
 
-## 7.11 Wifi
+### 7.11 Wifi
 
 - wifi device
 
@@ -528,7 +535,7 @@ Kind=bridge
 ```
 
 
-## 7.12 LTE
+### 7.12 LTE
 
 - plug in lte module
 
@@ -556,13 +563,13 @@ echo 0 > /sys/class/leds/ltepwr/brightness
 echo 0 > /sys/class/leds/lterst/brightness
 ```
 
-## 7.13 MIPI-CSI-1(xc7160)
+### 7.13 MIPI-CSI-1(xc7160)
 
 ```shell
 v4l2-ctl -d /dev/video1 --set-fmt-video=width=640,height=480,pixelformat=YUYV --stream-mmap=3 --stream-skip=3 --stream-count=100 --stream-to=out1.yuv
 ```
 
-## 7.14 MIPI-CSI-2(xc7160)
+### 7.14 MIPI-CSI-2(xc7160)
 
 
 ```shell

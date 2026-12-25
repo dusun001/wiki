@@ -1,8 +1,8 @@
 # User Manual
 
-# 1. Introduction
+## 1. Introduction
 
-## 1.1 Purpose& Description
+### 1.1 Purpose& Description
 
 
 
@@ -10,7 +10,7 @@ DSGW-210-HA is Home Assistant gateway with multiple protocol. It provides reliab
 
  
 
-## 1.2 Product List
+### 1.2 Product List
 
 | Product list            | Number |
 | :---------------------- | ------ |
@@ -27,7 +27,7 @@ DSGW-210-HA is Home Assistant gateway with multiple protocol. It provides reliab
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/1-2-1.jpg)
 
-## 1.3 Appearance Description
+### 1.3 Appearance Description
 
 | **Feature**       | **Description**                                      |
 | ----------------- | ---------------------------------------------------- |
@@ -45,16 +45,16 @@ DSGW-210-HA is Home Assistant gateway with multiple protocol. It provides reliab
 
  
 
-# 2.  How To Use
+## 2.  How To Use
 
-## 2.1 Preparation before start
+### 2.1 Preparation before start
 
 Open the package, find the USB data cable, USB power Adapter, network cable.According to the content of the document, ensure that the equipment is working properly.
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/2-1-1.jpg)
 
 
-## 2.2 Indicator Light Description
+### 2.2 Indicator Light Description
 
 | Light                  | Description                                          |
 | ---------------------- | ---------------------------------------------------- |
@@ -64,14 +64,14 @@ Open the package, find the USB data cable, USB power Adapter, network cable.Acco
 | Blue light turn circle | Connecting to the network                            |
 
 
-## 2.3 Installation Method
+### 2.3 Installation Method
 
 you can install the brackets with Expansion screw into wall or roof, then insert the gateway.
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/2-3-1.jpg)
  
 
-## 2.4 Home Assistant Supervisor& Core version
+### 2.4 Home Assistant Supervisor& Core version
 
 User can update the Home assistant supervisor and core version manually on their own.
 
@@ -85,11 +85,11 @@ Supervisor-2023.10.1
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/2-4-1.png)
 
 
-# 3. Operate Home Assistant
+## 3. Operate Home Assistant
 
 *Please note, the following are screenshot guides of actual operations. In different versions of Home Assistant, the UI details of the operating interface may vary, but the operational logic remains the same.*
 
-## 3.1 Access to Gateway
+### 3.1 Access to Gateway
 
 Let the gateway connect to the router at home.
 
@@ -97,7 +97,7 @@ And find the ip of gateway from your router.
 
  
 
-## 3.2 visit dashboard of home assistant
+### 3.2 visit dashboard of home assistant
 
 You can visit the following URL in a web browser.
 
@@ -105,7 +105,7 @@ http:// Gateway ip:8123
 
  
 
-## 3.3 Wi-Fi AP
+### 3.3 Wi-Fi AP
 
 You can find a Wi-Fi AP with PC, the SSID: dusunha Password:12345678
 
@@ -113,14 +113,14 @@ Then you can visit the home assistant dashboard, follow the URL: http://192.168.
 
  
 
-## 3.4 Register home assistant account
+### 3.4 Register home assistant account
 
 Enter the user’s details and click the "CREATE ACCOUNT" button
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/3-4-1.png)
 
 
-## 3.5 Configure the dashboard
+### 3.5 Configure the dashboard
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/3-5-1.png)
 
@@ -136,7 +136,7 @@ If you don’t see a specific device or integration, you can click the “+Add i
 
 
 
-## 3.6 Add-on store
+### 3.6 Add-on store
 
 Click "supervisor" to select the desired integration, if not, you can search. 
 
@@ -144,7 +144,7 @@ Click "supervisor" to select the desired integration, if not, you can search.
 
  
 
-## 3.7 Add ZHA for zigbee management 
+### 3.7 Add ZHA for zigbee management 
 
 a) Click **+ADD INTEGRATION**
 
@@ -196,7 +196,7 @@ k) The detailed inform for sensors can be checked as well
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/3-7-11.png)
 
-## 3.8 Add Z-Wave JS for zwave management 
+### 3.8 Add Z-Wave JS for zwave management 
 
 a) Select Addon in HA 
 
@@ -270,7 +270,7 @@ l) You could also configure the Z-Wave region in Z-Wave2mqtt addon
 
 
 
-## 3.9 Move files inside and outside the Home Assistant docker
+### 3.9 Move files inside and outside the Home Assistant docker
 
 User could log in the gateway using ssh and with **‘docker cp’** command to copy the file inside the HA docker,
 
@@ -284,13 +284,13 @@ In addition to command interface, user could also use the file editor addon to a
 
  
 
-## 3.10 Reset function
+### 3.10 Reset function
 
 User can long press the reset button for 10s to reset the gateway to factory setting
 
  
 
-## 3.11 Install Zigbee2MQTT
+### 3.11 Install Zigbee2MQTT
 
 Switch to Add on store and choose repository 
 

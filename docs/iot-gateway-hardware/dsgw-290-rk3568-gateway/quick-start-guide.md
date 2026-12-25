@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-# **1.** **Introduction**
+## **1.** **Introduction**
 
 This Quick Start Guide explains the basics: 
 
@@ -14,9 +14,9 @@ Base on the 4.19.232 Linux kernel, and leveraging existing open source software,
 
  
 
-# **2.** Gateway Information
+## **2.** Gateway Information
 
-## 2.1  Basic information 
+### 2.1  Basic information 
 
  SOC: RK3568
 
@@ -44,7 +44,7 @@ eMMC: 64GB
 
 SDRAM: 8GB
 
-## 2.2  Interface
+### 2.2  Interface
 
  ![image-20240125130344280](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125130344280.png)
 
@@ -52,7 +52,7 @@ SDRAM: 8GB
 
 
 
-# **3.** Target Setup
+## **3.** Target Setup
 
   This section describes how to connect the gateway into your host computer and network. 
 
@@ -76,27 +76,27 @@ SDRAM: 8GB
 
  
 
-# **4.** **Compile the Environment to Build**
+## **4.** **Compile the Environment to Build**
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-## 4.1 Virtual Machine
+### 4.1 Virtual Machine
 
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine. 
 
-## 4.2 Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 
 The use of physical machine compilation users can use a ubuntu PC.
 
  
 
-# **5.** **SDK Acquisition** **a****nd Preparation**
+## **5.** **SDK Acquisition** **a****nd Preparation**
 
-## 5.1 Download the source code from the Dusun FTP
+### 5.1 Download the source code from the Dusun FTP
 
 The source package name will be rk356x_linux-*.tar.gz, get it from Dusun FTP.
 
-## 5.2 Code Compression Package Check
+### 5.2 Code Compression Package Check
 
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
@@ -104,7 +104,7 @@ The next step can be taken only after generating the MD5 value of the source com
  $ md5sum rk356x_linux-*.tar.gz        
  ```
 
-## 5.3 The Source Compression Package is Unzipped
+### 5.3 The Source Compression Package is Unzipped
 
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
@@ -116,11 +116,11 @@ Copy the source code to the corresponding directory and unzip the source code co
    $ cd rk356x_linux_release_20211019
   ```
 
-# **6. Code Compilation**
+## **6. Code Compilation**
 
-## 6.1 Getting started, global Compilation
+### 6.1 Getting started, global Compilation
 
-### 6.1.1 Prepare the Root File System base
+#### 6.1.1 Prepare the Root File System base
 
 This section is for building ubuntu or debian file system. If you want to build the *buildroot* file system, skip this section.
 
@@ -178,7 +178,7 @@ $ vi device/rockchip/rk356x/firefly-rk3568-ubuntu.mk
 	export RK_ROOTFS_IMG=ubuntu_rootfs/linaro-rootfs.img 
 ```
 
-###  6.1.2 Start Compiling
+####  6.1.2 Start Compiling
 
 Build a complete directory of firmware files: rockdev/pack/AIO-3568J_Rk356x*.img and other separate images, AIO-3568J_Rk356x*.img includes all firmware for full upgrade.
 
@@ -190,7 +190,7 @@ The build will take a long time, please wait patiently.
 
 After AIO-3568J_Rk356x*.img is built, burn it to the board according to **chapter 7**.
 
-### 6.1.3 Run The Image on the board
+#### 6.1.3 Run The Image on the board
 
 Connect the RK3568 board serial port to the PC via a USB to UART Bridge.
 
@@ -210,9 +210,9 @@ Power UP the board, you can see the boot log on console:
 
 There is no default password for system login.
 
-## 6.2 Compiled Each Image Part Separately
+### 6.2 Compiled Each Image Part Separately
 
-### 6.2.1 The build system and the image structure
+#### 6.2.1 The build system and the image structure
 
 The AIO-3568J_Rk356x*.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.
 
@@ -228,31 +228,31 @@ rootfs.img: The normal rootfs image. In normal mode, system boot and mount this 
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
 
-### 6.2.2 Build Uboot only
+#### 6.2.2 Build Uboot only
 
  ```
  $ ./build.sh uboot 
  ```
 
-### 6.2.3 Build Linux Kernel Only
+#### 6.2.3 Build Linux Kernel Only
 
  ```
  $ ./build.sh kernel 
  ```
 
-### 6.2.4 Build Recovery File System Only
+#### 6.2.4 Build Recovery File System Only
 
  ```
  $ ./build.sh recovery
  ```
 
-### 6.2.5 Build File System Only
+#### 6.2.5 Build File System Only
 
  ```
  $ ./build.sh rootfs 
  ```
 
-### 6.2.6 Final Image Packaging
+#### 6.2.6 Final Image Packaging
 
 ```
 $ ./build.sh updateimg
@@ -262,7 +262,7 @@ This command making rockdev/*.img scatter firmware packaging builds in the direc
 
 
 
-# 7. Wireless development (Zigbee, Z-Wave, BLE, LoRaWAN, WIFI,Thread,SUB-G,LTE)
+## 7. Wireless development (Zigbee, Z-Wave, BLE, LoRaWAN, WIFI,Thread,SUB-G,LTE)
 
 Please build a debian system to do the following steps. The code will be compiled on the board, not on host.
 
@@ -283,11 +283,15 @@ root@dusun:~# apt-get install     microcom
 
 
 
-## 7.1 Zigbee
+### 7.1 Zigbee
 
 Zigbee interface is /dev/ttyS3.
 
 Exec command: AmberGwZ3 -n1 -p /dev/ttyS3 -b115200 -d
+
+
+<details>
+<summary>Click to expand full log / output (58 lines)</summary>
 
  ```
  root@dusun:~# export_zigbee_zwave_ble_gpio.sh
@@ -350,9 +354,16 @@ Exec command: AmberGwZ3 -n1 -p /dev/ttyS3 -b115200 -d
  Ezsp Config: set zll group addresses to 0x0000:Success: set
  ```
 
-## 7.2 Z-Wave
+</details>
+
+
+### 7.2 Z-Wave
 
 Z-Wave interface is /dev/ttyS4 .
+
+
+<details>
+<summary>Click to expand full log / output (39 lines)</summary>
 
 ```
 root@dusun:~# export_zigbee_zwave_ble_gpio.sh
@@ -396,6 +407,9 @@ _data[0]:01, _data[1]&02X
 2023-02-16 07:46:59.498 Info, contrlr,     Bridge Controller library, version Z-Wave 7.18
 ```
 
+</details>
+
+
 Exec command: zwdevd -b115200 -d/dev/ttyS4        
 
 **Z-Wave region** 
@@ -412,7 +426,7 @@ Default is 0x00: EU
 
 0x20 – Japan      0x21 - Korea
 
-## 7.3 BLE
+### 7.3 BLE
 
 BLE interface is /dev/ttyS7.
 
@@ -444,7 +458,7 @@ Exec command:  bul -d /dev/ttyS7 -b115200
  2023-02-16T07:57:56.512 [DBG] bul::__sl_bt_host_handle_command_noresponse()  ==[sl_bt_system_reset]==, 5
  ```
 
-## 7.4 LoRaWAN
+### 7.4 LoRaWAN
 
 Choose the correct interface for LoRaWAN, for example /dev/spidev1.0.
 
@@ -454,7 +468,7 @@ The configuration file for it is in **/root/sx1302_hal/packet_forwarder/global_c
 root@dusun:~#/root/packet_forwarder/lora_pkt_fwd -c /root/packet_forwarder/global_conf.json
 ```
 
-## 7.5 Thread
+### 7.5 Thread
 
 *Note:* 
 
@@ -462,14 +476,14 @@ root@dusun:~#/root/packet_forwarder/lora_pkt_fwd -c /root/packet_forwarder/globa
 
 2、The thread here is based on the OpenThread .
 
-### 7.5.1 What you need to prepare
+#### 7.5.1 What you need to prepare
 
 If you want to run with thread-network correctly, the following steps should be care:
 
 1) a thread module on the board which has been flashed the OT-RCP firmware;
 2) build OTBR and its operating environment;
 
-### 7.5.2 Build OT-RCP
+#### 7.5.2 Build OT-RCP
 
 The OT-RCP is a application running on the thread module, which may contain bootloader.
 
@@ -477,7 +491,7 @@ How to build OT-RCP based on the module brand and model you choose, please refer
 
 Burning the OT-RCP and ensure that it can run normally.
 
-### 7.5.3 Build OTBR
+#### 7.5.3 Build OTBR
 
 **Install dependence:**
 
@@ -541,7 +555,7 @@ You will find Executable program:
 
 **ot-ctl:** *you_thread_path/ot-br-posix/build/otbr/third_party/openthread/repo/src/posix/*
 
-### 7.5.4 Configure otbr
+#### 7.5.4 Configure otbr
 
 The default path of configure file :
 
@@ -562,7 +576,7 @@ Note:  *After modifying, reboot your gateway !!!*
 
 The otbr-agent will connect OT-RCP automatically after rebooting.
 
-### 7.5.5 Start/Stop/Status otbr
+#### 7.5.5 Start/Stop/Status otbr
 
 ```
 #sudo systemctl start otbr-agent.service    
@@ -570,13 +584,13 @@ The otbr-agent will connect OT-RCP automatically after rebooting.
 #sudo systemctl stop otbr-agent.service   
 ```
 
-### 7.5.6 Log
+#### 7.5.6 Log
 
 ```
 # tail -f /var/log/syslog | grep otbr             
 ```
 
-### 7.5.7 Debug thread-network with ot-ctl
+#### 7.5.7 Debug thread-network with ot-ctl
 
 ```
 #sudo ot-ctl
@@ -590,7 +604,7 @@ Done
 
 Other command about ot-ctl, you can input help to learn.
 
-## 7.6 WIFI
+### 7.6 WIFI
 
 WIFI is used by desktop system. wifi supports sta and ap modes.
 
@@ -602,7 +616,7 @@ WIFI is used by desktop system. wifi supports sta and ap modes.
 
  ![image-20240125132604408](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125132604408.png)
 
-## 7.7 SUB-G
+### 7.7 SUB-G
 
 SUB-G  interface is /dev/ttyS9.
 
@@ -635,7 +649,7 @@ setPrintingEnable   Control all printing in RAILtest, except CLI.
 
 ```
 
-## 7.8 LTE
+### 7.8 LTE
 
 LTE used by ModemManager.
 
@@ -691,13 +705,13 @@ root@firefly:~# mmcli --modem=0
 
 
 
-# 8. Hardware interface development 
+## 8. Hardware interface development 
 
-## 8.1 HDMI
+### 8.1 HDMI
 
 Access to HDMI can display the desktop system.
 
-## 8.2 Headphone
+### 8.2 Headphone
 
 Codec can be show by command: arecord -l 
 
@@ -716,7 +730,7 @@ Subdevice #0: subdevice #0
 #aplay test.wav
 ```
 
-## 8.3 Sata
+### 8.3 Sata
 
 If you use a SSD,the following operations are required
 
@@ -726,7 +740,7 @@ If you use a SSD,the following operations are required
 #mount /dev/nvme0n1  /mnt
 ```
 
-## 8.4 Beeper
+### 8.4 Beeper
 
 Beeper can be open and close. 
 
@@ -739,13 +753,13 @@ Close beeper: echo 1 > /sys/class/leds/firefly\:beeper/brightness
 #echo 0 >  /sys/class/leds/firefly\:beeper/brightness
 ```
 
-# 9. Image Upgrade
+## 9. Image Upgrade
 
-## 9.1 Upgrade Tool
+### 9.1 Upgrade Tool
 
 Upgrade tool：AndroidTool_Release_v2.84.
 
-## 9.2 Go into Upgrade Mode
+### 9.2 Go into Upgrade Mode
 
 1. Connect the OTG port to the burning computer USB port, it's also act as 12V power supply
 2. Press "reboot loader" when ssh login:
@@ -758,11 +772,11 @@ root@dusun:~# reboot loader
 
 ![image-20240125133936212](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125133936212.png)
 
-## 9.3 The Entire Package of Firmware "XXX*.img" Upgrade
+### 9.3 The Entire Package of Firmware "XXX*.img" Upgrade
 
  ![image-20240125133942022](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125133942022.png)
 
-## 9.4 Upgrade the Firmware Separately
+### 9.4 Upgrade the Firmware Separately
 
  ![image-20240125133947890](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125133947890.png)
 

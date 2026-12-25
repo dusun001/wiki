@@ -9,7 +9,7 @@ const config = {
   title: 'Dusun wiki',
   tagline: 'Dusun wiki',
   favicon: 'img/favicon.png',
-  noIndex: true,
+  noIndex: false,
   // Set the production url of your site here
   url: 'https://wiki.dusuniot.com',
   // Set the /<baseUrl>/ pathname under which your site is served
@@ -63,7 +63,7 @@ const config = {
       navbar: {
         title: '',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'Dusun IoT Wiki',
           src: 'img/logo.png',
         },
         items: [
@@ -143,7 +143,7 @@ const config = {
             ],
           },
           {
-            title: 'Guick Guide',
+            title: 'Quick Guide',
             items: [
               {
                 label: 'Dusun IoT Website',
