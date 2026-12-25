@@ -117,9 +117,18 @@ code {
   color: var(--ifm-color-primary);
 }
 
-/* Prevent white-box product images from looking harsh in dark mode */
+/* Keep documentation images crisp and well-proportioned to 15px typography */
 .markdown img {
+  display: block;
+  max-width: min(100%, 600px);
+  max-height: 400px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
   border-radius: 8px;
+  margin: 0.9rem 0;
+  border: 1px solid var(--ifm-toc-border-color);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
 }
 
 .header-shop-link:hover {
