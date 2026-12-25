@@ -125,6 +125,11 @@ const sidebars = {
               id: "iot-gateway-hardware/dsgw-210-rk3328-gateway/faqs",
               label: "FAQS",
             },
+            {
+              type: "doc",
+              id: "iot-gateway-hardware/dsgw-210-rk3328-gateway/AGENTS",
+              label: "AGENTS",
+            },
             // {
             //   type: "doc",
             //   id: "iot-gateway-hardware/dsgw-210-rk3328-gateway/release-note",
