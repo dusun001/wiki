@@ -127,8 +127,8 @@ const sidebars = {
             },
             {
               type: "doc",
-              id: "iot-gateway-hardware/dsgw-210-rk3328-gateway/AGENTS",
-              label: "AGENTS",
+              id: "iot-gateway-hardware/dsgw-210-rk3328-gateway/DSGW-210-Debian12-AI-development-guide",
+              label: "DSGW-210-Debian12-AI-development-guide",
             },
             // {
             //   type: "doc",
