@@ -171,13 +171,13 @@ total 11M
 
 ### 4.5 Modify Default fs.img
 
-#### 4.5.1 filesystem image
+#### 4.5 1 filesystem image
 
 ```
 ./dl/arm32-debian-11-dsgw081.img
 ```
 
-#### 4.5.2 cp a new image and mount it to a tmp directory
+#### 4.5 2 cp a new image and mount it to a tmp directory
 
 ```
 cp ./dl/arm32-debian-11-dsgw081.img ./src/arm32-debian-11-dsgw081.img
@@ -185,7 +185,7 @@ mkdir -p ./src/tmp/
 mount ./src/arm32-debian-11-dsgw081.img ./src/tmp/
 ```
 
-#### 4.5.3 chmod to the tmp directory
+#### 4.5 3 chmod to the tmp directory
 
 this need install qemu-arm-static
 
@@ -195,7 +195,7 @@ sudo LC_ALL=C LANGUAGE=C LANG=C chroot ./src/tmp/
 
 if you chroot success, you can edit the image follow by 4.5.4
 
-#### 4.5.4 add some packet or bin files to the new root environment
+#### 4.5 4 add some packet or bin files to the new root environment
 
 - install new packet
 
@@ -211,7 +211,7 @@ echo "int main(int argc ,char *argv[]) {return 0;}" > ~/main.c
 gcc ~/main.c -o ~/main
 ```
 
-#### 4.5.6 repacket a new fs.img
+#### 4.5 6 repacket a new fs.img
 
 ```
 mksquashfs ./src/tmp/ ./fs.img -b 512K -comp xz -noappend;
@@ -223,7 +223,7 @@ mksquashfs ./src/tmp/ ./fs.img -b 512K -comp xz -noappend;
 
 ### 5.1 Firmware Program
 
-#### 5.1.1 USB OTG
+#### 5.1 1 USB OTG
 
 •     download mfgtool
 
@@ -265,7 +265,7 @@ Press SW4 and ground TP21 at the same time, then power on or press the reset but
 
 ### 5.2 Firmware Upgrade
 
-#### 5.2.2 Uboot Web Upgrade
+#### 5.2 2 Uboot Web Upgrade
 
 - Press and hold the ‘user key’ to power on, wait for 3 seconds to release, wait for about 20 seconds, and you can see the device DSGW081 hostname appearing on the router  
 
@@ -295,7 +295,7 @@ Press SW4 and ground TP21 at the same time, then power on or press the reset but
 
 
 
-#### 5.2.3 System Web Upgrade
+#### 5.2 3 System Web Upgrade
 
 - Browser input gateway IP address, account root, password root  
 
@@ -313,7 +313,7 @@ the fw.bin is the fs.img
 
 ![image-20240106160219868](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106160219868.png)
 
-#### 5.2.4 System Command Upgrade
+#### 5.2 4 System Command Upgrade
 
 - use scp or winscp tool to put the fw.bin to the board’s tmp
 
@@ -650,21 +650,21 @@ This board has three leds can be controlled by software, they are pwrled, zigbee
 
 pwdled - indicate the system power on, it will blink when system startup, and hold on when running. zigbee - indicate the zigbee/zwave has rf data in. errled - indicate the mqtt diconnect or connectted to the the mqtt server. led4 - now not used.
 
-#### 9.1.1 on led
+#### 9.1 1 on led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 1 > /sys/class/leds/pwrled/brightness
 ```
 
-####  9.1.2 off led
+#### 9.1 2 off led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 0 > /sys/class/leds/pwrled/brightness
 ```
 
-####  9.1.3 blink led
+#### 9.1 3 blink led
 
 ```
 echo timer > /sys/class/leds/pwrled/trigger

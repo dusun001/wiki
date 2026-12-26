@@ -116,7 +116,7 @@ lrwxrwxrwx 1 root root   30 11月  9 11:11 userdata.img -> ../../extra-parts/use
 ### 5.1 Firmware Program
 
 
-#### 5.1.1 USB OTG Programmer
+#### 5.1 1 USB OTG Programmer
 
 - Upgrade Tool
 
@@ -404,7 +404,7 @@ Usage: dsled [r|g|b] [on/off]
        dsled [r|g|b] breathe
 ```
 
-#### 9.1 on led 
+#### 9.1 on led
 ```shell
 dsled r on
 ```

@@ -10,7 +10,7 @@ tags:
 ---
 
 
-## DSGW-201 MT7621A Gateway Intro  
+## DSGW-201 MT7621A Gateway Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/04/dsgw-200-product-4.jpg.webp" alt="DSGW-201 MT7621A Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -24,22 +24,22 @@ DSGW-201 MT7621A Gateway is built on the MT7621A processor and features 512MB DD
 
 ***
 
-### Features of DSGW-201 MT7621A Gateway  
+### Features of DSGW-201 MT7621A Gateway
 - **Easy Installation**: DSGW-201 is a ceiling-mounted IoT gateway with the support for Power over Ethernet (PoE) power supply. This enables easy deployment as the gateway can receive power and network connectivity through a single Ethernet cable, simplifying the installation process.  
 - **Multiple IoT Protocols**: DSGW-201 supports multiple wireless IoT protocols, including Bluetooth SIG mesh, Zigbee 3.0, and Z-Wave, allowing it to connect and communicate with a wide range of IoT devices in residential and small-to-medium-sized business (SMB) scenarios.   
 - **Fast Data Transfer**: DSGW-201 offers connectivity options of 4G LTE Cat4, dual-band Wi-Fi (2.4GHz and 5GHz), and a Gigabit RJ45 port. These features enable remote operation and provide flexible networking options to ensure reliable and fast data transmission. One of the notable features is that the dual-band Wi-Fi supports speeds of up to 1200Mbps.  
 
-### Board of DSGW-201 MT7621A Gateway  
+### Board of DSGW-201 MT7621A Gateway
  
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/201-positively.jpg" alt="Top of DSGW-201 MT7621A board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/201-back.jpg" alt="Bottom of DSGW-201 MT7621A board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![hardware structure of DSGW-201 MT7621A Gateway](/img/block-diagrams/dsgw-201-block-diagram.svg)  
 
-### Resources of DSGW-201 MT7621A Gateway  
+### Resources of DSGW-201 MT7621A Gateway
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-201-mt7621a-gateway/specification">Specification</a>

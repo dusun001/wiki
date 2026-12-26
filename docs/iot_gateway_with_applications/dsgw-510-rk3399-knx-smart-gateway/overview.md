@@ -25,7 +25,7 @@ DSGW-510 is a KNX data gateway that can be easily installed on rails. The produc
 
 ***
 
-## Features  
+## Features
 
 - Support 5-30V power input <br />
 - Supports IEEE802.11ac, IEEE802.11a, IEEE802.11n, IEEE802.11g, and IEEE802.11b<br />
@@ -38,14 +38,14 @@ DSGW-510 is a KNX data gateway that can be easily installed on rails. The produc
 
 ***
 
-## Hardware Block Diagram 
+## Hardware Block Diagram
 
 <div align="center">
   <img src="/img/block-diagrams/dsgw-510-block-diagram.svg" width="600" />
 </div>
 
-## Resources  
-### Basic Documents  
+## Resources
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-510-rk3399-knx-smart-gateway/specification">Specification</a>
@@ -53,7 +53,7 @@ DSGW-510 is a KNX data gateway that can be easily installed on rails. The produc
 </div>
 
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

@@ -11,7 +11,7 @@ tags:
 - DSGW-081 PLC IoT Gateway
 ---
 
-## DSGW-081 i.MX6 ULL Gateway  
+## DSGW-081 i.MX6 ULL Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/DSGW-081-New-1.png" alt="DSGW-081 i.MX6 ULL Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -28,18 +28,18 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
 - **IoT Edge Cpmputing**: DSGW-081 serves as an excellent choice for an edge computing gateway. It utilizes NXP's i.MX 6ULL processor with Arm® Cortex®-A7 Core, delivering high-performance processing capabilities (up to 900 MHz) for edge computing tasks. This enables efficient data optimization, real-time response, agile connection, and intelligent analysis at the IoT edge. As a result, it significantly reduces the volume of data transmitted between field sites and data centers, thereby avoiding bottlenecks in cloud-end computing.  
 - **Docker Support**: DSGW-081 also supports Docker for simplified application installation. In terms of security, DSGW-081 incorporates a TPM module to enhance the security and protect against potential threats or unauthorized access.    
 
-### Board of DSGW-081 i.MX6 ULL Gateway  
+### Board of DSGW-081 i.MX6 ULL Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-positively.jpg" alt="Top of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-back.jpg" alt="Bottom of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-081 i.MX6 ULL Gateway](/img/block-diagrams/dsgw-081-block-diagram.svg)  
 
 ### Resources of DSGW-081 i.MX6 ULL Gateway
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-081-i.mx6-ull-gateway/specification">Specification</a>
@@ -48,7 +48,7 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-081-i.mx6-ull-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

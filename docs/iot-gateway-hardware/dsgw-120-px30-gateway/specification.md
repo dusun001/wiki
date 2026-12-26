@@ -1,4 +1,4 @@
-# **DSGW-120V2 Smart Touch Panel Gateway **
+# DSGW-120V2 Smart Touch Panel Gateway
 
 <div style={{textAlign: 'center'}}>
 
@@ -7,15 +7,15 @@
 
 </div>
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1 Purpose and Description**
+### 1.1 Purpose and Description
 
 The DSGW-120 Smart Touch Panel Gateway, equipped with a PX30 Quad Core ARM Cortex-A35 processor, is a multifunctional control panel designed to manage and optimize your smart home experience, allowing IoT Gateway developers to control all devices from a single location conveniently. It supports multiple protocols, including Zigbee and Z-Wave, and features a voice intercom function.
 
 Boasting high programmability and comprehensive documentation, the DSGW-120 enables secondary development at the hardware level to create custom applications that meet your specific needs. This device is especially suited for developers creating Internet of Things (IoT) gateway solutions.
 
-### **1.2Product Feature Summary**
+### 1.2 Product Feature Summary
 
 **Unlock the Full Potential of Your Smart Home Automation with Powerful Hardware**
 
@@ -37,23 +37,23 @@ Designed to be compatible with kinds of home automation platforms, such as Home 
 
 Designed for easy installation using wall mounting, which provides a clean and streamlined look, reducing clutter and enhancing the overall appearance of the space.
 
-### **1.3 Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-120-block-diagram.svg)
 
 ## 2. Mechanical Requirement
 
-### 2.1   Drawings
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071749809.png)
 
-### 2.2   Dimension
+### 2.2 Dimension
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071750436.png)
 
-## 3  Specification
+## 3 Specification
 
-### 3.1   Technical Specification
+### 3.1 Technical Specification
 
 | Item          | Parameter                                                    |
 | ------------- | ------------------------------------------------------------ |
@@ -76,9 +76,9 @@ Designed for easy installation using wall mounting, which provides a clean and s
 | Power Switch  | ON/OFF                                                       |
 | Power LED     | When the   device powers on, the power indicator LED turns green. The indicator LED   switches to red if the battery is low |
 
-### 3.2   Wireless Performance
+### 3.2 Wireless Performance
 
-#### **3.2.1 Wi-Fi Performance**
+#### 3.2 1 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -129,7 +129,7 @@ Designed for easy installation using wall mounting, which provides a clean and s
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-#### **3.2.2 ZigBee Performance**
+#### 3.2 2 ZigBee Performance
 
 * Range: 100 meters maximum, open field
 * Transmit Power:17.5dBm
@@ -143,7 +143,7 @@ Designed for easy installation using wall mounting, which provides a clean and s
 * Bandwidth (MHz):5MHz
 * Modulation: OQPSK
 
-#### **3.2.3 Bluetooth Performance**
+#### 3.2 3 Bluetooth Performance
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -156,14 +156,14 @@ Designed for easy installation using wall mounting, which provides a clean and s
 -  Bandwidth (MHz):2MHz
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-#### **3.2.4 Z-Wave Performance**
+#### 3.2 4 Z-Wave Performance
 
 - TX power up to13dBm(20mW)
 - RX sensitivity: @100kbps-97.5dBm
 - Range: 100 meters maximum, open filed
 - Default Frequency: 916MHz(Different country with different frequency)
 
-#### **3.2.5 Lte Cat1**
+#### 3.2 5 Lte Cat1
 
 * LTE FDD: B2/B4/B5/B12/B13
 
@@ -171,13 +171,13 @@ Designed for easy installation using wall mounting, which provides a clean and s
 
 * LTE FDD Data rate:10(DL)/5(DL)
 
-#### **3.2.6 Ethernet**
+#### 3.2 6 Ethernet
 
 * 10/100Mbps
 
 
 
-## **4. QA Requirement**
+## 4. QA Requirement
 
 | **Information Description** | **Standard(Yes) Custom(No)** |
 | --------------------------- | ---------------------------- |
@@ -187,7 +187,7 @@ Designed for easy installation using wall mounting, which provides a clean and s
 | Reliability Testing         | Yes                          |
 | Certification               | FCC,CE,RoHS                  |
 
-## **5. 1   Installation ( Wall Mounting)**
+## 5. 1 Installation ( Wall Mounting)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-120/Mount1.jpg)
 

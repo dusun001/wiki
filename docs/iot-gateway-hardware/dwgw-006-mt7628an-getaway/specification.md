@@ -148,14 +148,14 @@
 
 ## 1. Product Introduction
 
-### 1.1. Product Description
+### 1.1 Product Description
 The IoT Field BUS Gateway (CDGW-006) developed by Dusun is specifically designed for applications such as Smart Manufacturing and Automation. It supports various protocols, including Modbus, MQTT, and LTE Cat4, as well as Wi-Fi 2.4G connectivity.
 
 The CDGW-006 utilizes the MediaTek MT7628 as its core and offers a wide range of interfaces, including one WAN network port, two LAN network ports, two COM RS485 ports, one USB 2.0 interface, and one SIM card slot.
 
 The CDGW-006 seamlessly integrates with popular public platforms like ThingsBoard and AWS IoT, providing secure and reliable Edge-to-Cloud connectivity for your IIoT applications. This makes it an excellent choice for users leveraging these platforms for their IoT applications.
 
-### 1.2. Purpose and Description
+### 1.2 Purpose and Description
 - DC 12/24V Power Supply
 - Support IEEE802.11n, IEEE802.11g, and IEEE 802.11b protocols
 - Support 4G LTE CAT4 
@@ -165,22 +165,22 @@ The CDGW-006 seamlessly integrates with popular public platforms like ThingsBoar
 - Support for Ethernet/IP, Modbus RS485 protocols
 - Support the AWS IoT platform
 
-### 1.3. Hardware Block Diagram 
+### 1.3 Hardware Block Diagram
 ![](/img/block-diagrams/cdgw-006-block-diagram.svg)
 
-## 2. Mechanical Requirement 
-### 2.1. Drawing
+## 2. Mechanical Requirement
+### 2.1 Drawing
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/draw.png)
 
-### 2.2. Dimension
+### 2.2 Dimension
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/dimen.png)
 
-### 2.3. Installation(DIN)
+### 2.3 Installation(DIN)
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/dimen.jpg)
 
 ## 3. Specification
 
-### 3.1. Technical Specification
+### 3.1 Technical Specification
 
 |          Item         |                                                                                                                                                                                          Parameter                                                                                                                                                                                         |
 |:---------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -205,7 +205,7 @@ The CDGW-006 seamlessly integrates with popular public platforms like ThingsBoar
 | Operating Humidity    | 10%~90%                                                                                                                                                                                                                                                                                                                                                                                    |
 | IP Rating             | IP22                                                                                                                                                                                                                                                                                                                                                                                       |
 
-### 3.2. Performance Requirement
+### 3.2 Performance Requirement
 <!--<table>
 <thead>
   <tr>

@@ -9,7 +9,7 @@ tags:
 - DSGW-030 MTK7688 WiFi Gateway
 ---
 
-## DSGW-030 MTK7688 Gateway Intro  
+## DSGW-030 MTK7688 Gateway Intro
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-030-front.png.webp" alt="DSGW-030 MTK7688 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
 </div>
@@ -27,11 +27,11 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-behind-new.jpg" alt="Bottom of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-030 MTK7688 gateway board](/img/block-diagrams/dsgw-030-block-diagram.svg) 
 
 ### Resources of DSGW-030 MT7688 Gateway
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-030-mtk7688-gateway/specification">Specification</a>
@@ -40,7 +40,7 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-030-mtk7688-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

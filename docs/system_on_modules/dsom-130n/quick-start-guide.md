@@ -111,7 +111,7 @@ drwxr-xr-x 1 root root 4.0K Nov 28 04:19 ..
 
 ### 5.1 Firmware Program
 
-#### 5.1.1 USB OTG
+#### 5.1 1 USB OTG
 
 - download `uuu.rar`
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-130N/5-1.png)

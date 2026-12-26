@@ -50,20 +50,20 @@ If you want to debug the gateway, you can open the shell, Connect the PC to the 
 ## 4. Compile the Environment to Build
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-### 4.1Virtual Machine
+### 4.1 Virtual Machine
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine.
 <br />
 
-### 4.2Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 The use of physical machine compilation users can use a ubuntu PC.
 <br />
 
-## 5.SDK Acquisition and Preparation
-### 5.1Download the source code from the Dusun FTP
+## 5. SDK Acquisition and Preparation
+### 5.1 Download the source code from the Dusun FTP
 
 The source package name will be DSGW_091_SDK.tar.gz, get it from Dusun FTP.
 
-### 5.2Code Compression Package Check
+### 5.2 Code Compression Package Check
 
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
@@ -71,7 +71,7 @@ The next step can be taken only after generating the MD5 value of the source com
 $ md5sum DSGW_091_SDK*.tar.gz
 ```
 
-### 5.3The Source Compression Package is Unzipped
+### 5.3 The Source Compression Package is Unzipped
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
 ```
@@ -83,7 +83,7 @@ $ tar -zxvf  /path/to/DSGW_091_SDK*.tar.gz
 
 ## 6. Code Compilation
 ### 6.1 Getting started, global Compilation
-#### 6.1.1 Initialize Compilation Environment Variables (select file system)
+#### 6.1 1 Initialize Compilation Environment Variables (select file system)
 You can build Different configs. Select it in "./device/rockchip/rk3308/ ".
 ```
 $ ls device/rockchip/rk3308/*.mk
@@ -98,7 +98,7 @@ device/rockchip/rk3308/BoardConfig_robot64.mk
 ```
 We can compile programs through different configuration files.
 
-#### 6.1.2 Start Compiling
+#### 6.1 2 Start Compiling
 Build a complete directory of firmware files: rockdev/update.img and other separate images, update.img includes all firmware for full upgrade.The build will take a long time, please wait patiently.
 ```
 $./build.sh BoardConfig_RK3308B_dusun.mk
@@ -106,7 +106,7 @@ $ ./build.sh
 ```
 After update.img is built, burn it to the board according to chapter 7.
 
-#### 6.1.3 Run The Image on the board
+#### 6.1 3 Run The Image on the board
 
 Connect the RK3308 board serial port to the PC via a USB to UART Bridge. Use Putty or other Terminal software as your console tool.<br />
 SERIAL CONSOLE SETTINGS:<br />
@@ -121,7 +121,7 @@ Power UP the board, you can see the boot log on console:
 There is no default password for system login.
 
 ### 6.2 Compiled Each Image Part Separately
-#### 6.2.1 The build system and the image structure
+#### 6.2 1 The build system and the image structure
 The update.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.<br />
 uboot.img contains bootloader uboot<br />
 boot.img contains the device tree .dtb image, Linux kernel image recovery.img: The system can boot up to recovery mode, recovery.img is the rootfs used in recovery mode.<br />
@@ -129,22 +129,22 @@ rootfs.img: The normal rootfs image. In normal mode, system boot and mount this 
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
 
-### 6.2.2 Build Uboot only
+### 6.2 2 Build Uboot only
 ```
 $ ./build.sh uboot
 ```
 
-#### 6.2.3 Build Linux Kernel Only
+#### 6.2 3 Build Linux Kernel Only
 ```
 $ ./build.sh kernel
 ```
 
-#### 6.2.4 Build Recovery File System Only
+#### 6.2 4 Build Recovery File System Only
 ```
 $ ./build.sh recovery
 ```
 
-#### 6.2.5 Final Image Packaging
+#### 6.2 5 Final Image Packaging
 ```
 $ ./build.sh updateimg
 ```
@@ -157,7 +157,7 @@ If you use buildroot rootfs, some Dusun test scripts/tools are already installed
 ### 7.1 Test hardware components
 The following testing are done under the buildroot system.
 
-#### 7.1.1 Test Wi-Fi as AP
+#### 7.1 1 Test Wi-Fi as AP
 The "ds_conf_ap.sh" script is for setting up Wi-Fi AP, SSID is "dsap", password is "12345678".
 ```
 # ds_conf_ap.sh
@@ -191,7 +191,7 @@ inet addr:127.0.0.1  Mask:255.0.0.0 inet6 addr: ::1/128 Scope:Host
 UP LOOPBACK RUNNING  MTU:65536  Metric:1
 ```
 
-#### 7.1.2 Test BG96
+#### 7.1 2 Test BG96
 bg96_dial.sh is used for BG96 dial.
 
 <details>
@@ -298,7 +298,7 @@ ipcp-max-failure 30
 
 </details>
 
-#### 7.1.3 Test LED
+#### 7.1 3 Test LED
 ```
 # dsled
 Usage: dsled [r|g|b] [on/off]
@@ -309,7 +309,7 @@ dsled [r|g|b] [blink_slow|blink_fast] dsled [r|g|b] breathe
 # dsled b blink_fast
 ```
 
-#### 7.1.4 Test I2C
+#### 7.1 4 Test I2C
 ```
 # i2cdetect -y 0
 0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f 00:	-- -- -- -- -- -- -- -- -- -- -- -- --
@@ -324,7 +324,7 @@ dsled [r|g|b] [blink_slow|blink_fast] dsled [r|g|b] breathe
 ```
 Actually LED controlled is I2C interface.
 
-### 7.2 How to make menuconfig in buildroot 
+### 7.2 How to make menuconfig in buildroot
 
 Normal mode buildroot rootfs config file:<br /> 
 buildroot/configs/rockchip_RK3308_defconfig <br />

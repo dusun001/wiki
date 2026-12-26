@@ -138,7 +138,7 @@ lrwxrwxrwx 1 au au  32 May 19 09:01 rootfs-ubuntu.img -> rootfs-ubuntu16_xubuntu
 
 ### 5.1 Firmware Program
 
-#### 5.1.1 USB OTG Programmer
+#### 5.1 1 USB OTG Programmer
 
 - Upgrade Tool
 
@@ -174,7 +174,7 @@ Press “Ctrl+C” when uboot is booting up, to enter uboot:
 
 ### 5.2 Firmware Upgrade
 
-#### 5.2.1 System Command Upgrade
+#### 5.2 1 System Command Upgrade
 
 - use scp or winscp tool to put the fw.bin to the board’s tmp
 
@@ -519,13 +519,13 @@ root@DSGW211:~# hciconfig
 
 This board has six leds can be controlled by software, they are led0 ~ led5
 
-#### 9.1.1 on led with red
+#### 9.1 1 on led with red
 
 ```
 echo 15,0,0 > /sys/class/leds/led0/rgb_value 
 ```
 
-#### 9.1.2 off led
+#### 9.1 2 off led
 
 ```
 echo 0,0,0 > /sys/class/leds/led0/rgb_value

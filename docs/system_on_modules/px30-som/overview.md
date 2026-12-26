@@ -3,7 +3,7 @@ description: DSOM-020R PX30K SoM is a 64-bit industrial-grade power-efficient bo
 title: DSOM-020R Rockchip PX30K SoM System on Module
 ---
 
-## DSOM-020R PX30K SoM  
+## DSOM-020R PX30K SoM
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsom-020r-front.png.webp" alt="DSOM-020R PX30K SoM" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,7 +25,7 @@ DSOM-020R Rockchip PX30K 1.3GHz Cortex A53 Quad-core System on Module adopts 64-
 
 This RK3308 SoM’s operation temperature is -20-85°C and powered by industrial-grade low-power processor.  It’s size in about 45mm*45mm. 
 
-### Blcok Diagram  
+### Blcok Diagram
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSOM-020R-Dimensions.png.webp" alt="Main Chip of DSOM-020R PX30K SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
@@ -33,7 +33,7 @@ This RK3308 SoM’s operation temperature is -20-85°C and powered by industrial
 </div>
 
 ### Resources
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/specification">Specification</a>
@@ -41,7 +41,7 @@ This RK3308 SoM’s operation temperature is -20-85°C and powered by industrial
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/quick-start-guide">Quick Start Guide</a>
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/faqs">FAQs</a> 
 </div>
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Coreboard Development | Resources |
 |-----|-----|

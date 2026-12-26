@@ -3,7 +3,7 @@ description: DSOM-090M MT7621 SoM is a fully-featured system on module well-suit
 title: DSOM-090M MediaTek MT7621A OpenWrt SoM System on Module
 ---
 
-## DSOM-090M MediaTek MT7621A SoM  
+## DSOM-090M MediaTek MT7621A SoM
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsom-090m.jpg.webp" alt="DSOM-090M MT7621 SoM" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -17,12 +17,12 @@ DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clo
 
 ***
  
-### Features  
+### Features
 - DSOM-090M MediaTek MT7621A SoM has rich exploitable interfaces including 3 UART, 1 I2C, 1 I2S, 1 JTAG, 1 USB 2/0, 1 USB 3.0, 1 PCM, 1 DMC, 4 GEPHY, and 1 RGMII port. It can be widely used in AIoT equipment such as routers, NAS devices, home gateways, and dual-band concurrent band devices.
 
 - DSOM-090M MediaTek MT7621A OpenWrt CoM runs Linux OpenWrt OS. It’s size in about 69mm*69mm. It includes a Dual-core MIPS24KEc 880 MHz processor, a 4GB/8GB eMMC 5.1, a 512MB DDR2 RAM, and a 100-PIN (6 for LED), 1.2mm-Pitch stamp hole. Its operation temperature is 0-85°C.   
  
-### Blcok Diagram  
+### Blcok Diagram
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/0001.png" alt="Main Chip of DSOM-090M MT7621A SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
@@ -30,7 +30,7 @@ DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clo
 </div>
 
 ### Resources
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/mt7621-som/specification">Specification</a>
@@ -39,7 +39,7 @@ DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clo
   <a href="https://wiki.dusuniot.com/system_on_modules/mt7621-som/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Coreboard Development | Resources |
 |-----|-----|

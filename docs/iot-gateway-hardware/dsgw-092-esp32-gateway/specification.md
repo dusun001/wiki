@@ -1,4 +1,4 @@
-# **DSGW-092  Smart Gateway**
+# DSGW-092 Smart Gateway
 <div style={{textAlign: 'center'}}>
 
 
@@ -6,7 +6,7 @@
 
 </div>
 
-## **Model List**
+## Model List
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -22,13 +22,13 @@
 | DSGW-092-3 | ●           | ●           |             | ●         |
 | DSGW-092-5 |             | ●           |             | ●         |
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1 Purpose and Description**
+### 1.1 Purpose and Description
 
 DSGW-092, based on ESP32, is designed for smart home systems, the intelligent security industry, and pension service applications. It supports multiple protocols, including Bluetooth 5.2(OR Zigbee 3.0), and Wi-Fi 2.4G, making it an ideal choice for IoT applications requiring the integration of a wide variety of devices and sensors. For example, it can collect data from various end devices (such as Bluetooth smart locks, Zigbee sensors, or medical sensors), process it locally, and then send it to a central server or cloud platform through LTE Cat M1 or Ethernet.
 
-### **1.2 Product Feature Summary**
+### 1.2 Product Feature Summary
 
 * Processor: ESP32
 * OS: FreeRTOS
@@ -38,25 +38,25 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 * Supports LTE Cat M1
 * One WAN/LAN 100Mbps variable network port
 
-### **1.3 Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-092-block-diagram.svg)
 
-## **2. Product Detail**
+## 2. Product Detail
 
-### **2.1 Drawings**
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071727982.png)
 
-### **2.1 Interface and Dimension**
+### 2.1 Interface and Dimension
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071731608.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071731733.png)
 
-## **3. Specification**
+## 3. Specification
 
-### **3.1 Technical Specification**
+### 3.1 Technical Specification
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -77,9 +77,9 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 | Operating humidity    | 10%~90%                                                      |
 | IP rating             | IP22                                                         |
 
-### **3.2 Communication Performance**
+### 3.2 Communication Performance
 
-#### **3.2.1 Wi-Fi Performance**
+#### 3.2 1 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -130,7 +130,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-#### **3.2.2 Bluetooth Performance**
+#### 3.2 2 Bluetooth Performance
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -142,7 +142,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 - E.i.r.p (Equivalent Isotopically Radiated power) (mW) < 10mW
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-#### **3.2.3 BLE Performance(NRF52840)**
+#### 3.2 3 BLE Performance(NRF52840)
 
 * TX Power: 8dBm
 * Range: 150 meters maximum, open filed
@@ -160,7 +160,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 * High Frequency (MHz):2483.5
 
-#### **3.2.4 Zigbee Performance**
+#### 3.2 4 Zigbee Performance
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -173,7 +173,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-#### **3.2.5 LTE CatM1**
+#### 3.2 5 LTE CatM1
 
 * Operation Frequency Band: 850/900/1800/1900MHZ
 
@@ -183,11 +183,11 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 * LTE TDD:B39(for cat.M1 only)
 
-#### **3.2.6 Ethernet**
+#### 3.2 6 Ethernet
 
 * 10/100Mbps
 
-## **4. QA Requirement**
+## 4. QA Requirement
 
 | **Information Description** | **Standard(Yes) Custom(No)** |
 | --------------------------- | ---------------------------- |

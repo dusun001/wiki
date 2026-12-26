@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-## 1.  Introduction
+## 1. Introduction
 
 This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; and how to build the firmware images. The Linux Software Developer's Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on Dusun's CDGW-006 gateway.
 
@@ -65,7 +65,7 @@ Stop Bits: 1
 
 Hardware flow control: None
 
-## 5.  Compile the Environment to Build
+## 5. Compile the Environment to Build
 
 ### 5.1 OpenWrt Version
 
@@ -89,7 +89,7 @@ git checkout openwrt-19.07 git branch –a
 
  ![image-20240106163115068](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106163115068.png)
 
-#### 5.3.1    DTS file
+#### 5.3 1 DTS file
 
 1. About DTS file for connecting to Dusun gateway’s hardware, please download in Dusun FTP server.
 
@@ -98,7 +98,7 @@ git checkout openwrt-19.07 git branch –a
 
 ![image-20240106163455553](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106163455553.png)
 
-#### 5.3.2  Configure compilation options
+#### 5.3 2 Configure compilation options
 
 1) Configure compilation options
 
@@ -163,7 +163,7 @@ Image used for update is openwrt-ramips-mt76x8-DSS300-squashfs-sysupgrade.bin
 
  
 
-## 6.  Openwrt restore to factory setting
+## 6. Openwrt restore to factory setting
 
 Command:
 

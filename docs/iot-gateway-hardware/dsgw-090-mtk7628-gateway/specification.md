@@ -1,4 +1,4 @@
-# **DSGW-090 Smart Ceiling LTE Gateway**
+# DSGW-090 Smart Ceiling LTE Gateway
 
 <div style={{textAlign: 'center'}}>
 
@@ -7,7 +7,7 @@
 
 </div>
 
-### **Model List**
+### Model List
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -31,13 +31,13 @@
 | DSGW-090-6 | ●          | ●             |           |        |          |
 | DSGW-090-7 | ●          | ●             |           |        | ●        |
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1 Purpose and Description**
+### 1.1 Purpose and Description
 
 The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the intelligent security industry, and pension service applications. Serving as a central Gateway, it supports various wireless protocols, including Wi-Fi 2.4G, Zigbee 3.0, and BLE 5.2. This allows users to connect to the network through Wi-Fi, Ethernet, or cellular networks. Additionally, it facilitates the integration of smart sensors by supporting their connection via its multi-protocol features.
 
-### **1.2 Product Feature Summary**
+### 1.2 Product Feature Summary
 
 * OS: OpenWrt
 * USB 5V type-C and PoE power supply
@@ -49,25 +49,25 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 * Supports LTE Cat1
 * One WAN/LAN variable network port
 
-### **1.3  Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-090-block-diagram.svg)
 
-## **2.  Mechanical Requirement**
+## 2. Mechanical Requirement
 
-### **2.1.  Drawings**
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-090/draw.png)
 
-### **2.2. Interface and Dimensions**
+### 2.2 Interface and Dimensions
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-090/inter.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-090/dimen.png)
 
-## **3. Specification**
+## 3. Specification
 
-### **3.1 Technical Specification**
+### 3.1 Technical Specification
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -88,9 +88,9 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 | Operating humidity    | 10%~90%                                                      |
 | IP rating             | IP22                                                         |
 
-### **3.2 Communication Performance**
+### 3.2 Communication Performance
 
-#### **3.2.1 Wi-Fi Performance**
+#### 3.2 1 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -141,7 +141,7 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-#### **3.2.2 Bluetooth Performance**
+#### 3.2 2 Bluetooth Performance
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -153,7 +153,7 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 - E.i.r.p (Equivalent Isotopically Radiated power) (mW) < 10mW
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-#### **3.2.3 ZigBee Performance**
+#### 3.2 3 ZigBee Performance
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -166,7 +166,7 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-#### **3.2.4 Lte Cat1**
+#### 3.2 4 Lte Cat1
 
 * LTE FDD: B2/B4/B5/B12/B13
 
@@ -174,11 +174,11 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 * LTE FDD Data rate:10(DL)/5(DL)
 
-#### **3.2.5 Ethernet**
+#### 3.2 5 Ethernet
 
 * 10/100Mbps
 
-## **4. QA Requirement**
+## 4. QA Requirement
 
 | **Information Description** | **Standard(Yes) Custom(No)** |
 | --------------------------- | ---------------------------- |

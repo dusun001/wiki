@@ -1,6 +1,6 @@
-# **DSGW-095  IoT Edge Computing Gateway**
+# DSGW-095 IoT Edge Computing Gateway
 
-## **Model List**
+## Model List
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -8,13 +8,13 @@
 | ---------- | ----- | -------- | -------- | ------ | ------ | -------- | ---------- |
 | DSGW-095-1 | ●     | ●        | ●        | ●      | ●      | ●        |            |
 
-## 1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1 Purpose and Description**
+### 1.1 Purpose and Description
 
 The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the intelligent security industry, and pension service applications. Serving as a central Gateway, it supports various wireless protocols, including Wi-Fi, LTE, Zigbee 3.0, and BLE 5.2. This allows users to connect to the network through Wi-Fi, Ethernet, or cellular networks. Additionally, it facilitates the integration of smart sensors by supporting their connection via its multi-protocol features.
 
-### **1.2 Product Feature Summary**
+### 1.2 Product Feature Summary
 
 * OS: Debian 11
 * USB 5V type-C and PoE power supply
@@ -26,25 +26,25 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 * Support Bluetooth 5.2, Zigbee3.0, Z-Wave, Wi-Fi 2.4/5G
 * One WAN/LAN variable network port
 
-### **1.3 Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-095-block-diagram.svg)
 
-## **2. Product Detail**
+## 2. Product Detail
 
-### **2.1 Drawings**
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/20240306135228-20240306135603847.png)
 
-### **2.1 Interface and Dimension**
+### 2.1 Interface and Dimension
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/20240306135807.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/20240306135834.png)
 
-## **3. Specification**
+## 3. Specification
 
-### **3.1 Technical Specification**
+### 3.1 Technical Specification
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -72,9 +72,9 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 
 
-### **3.2 Communication Performance**
+### 3.2 Communication Performance
 
-#### **3.2.1 Wi-Fi Performance**
+#### 3.2 1 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -125,7 +125,7 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-#### **3.2.2 Bluetooth Performance**
+#### 3.2 2 Bluetooth Performance
 
 - TX Power: 19.5dBm±1.5dBm
 - Range: 120 meters minimum, open filed
@@ -137,7 +137,7 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 - E.i.r.p (Equivalent Isotopically Radiated power) (mW) < 100mW
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-#### **3.2.3 Zigbee Performance**
+#### 3.2 3 Zigbee Performance
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -150,20 +150,20 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-#### **3.2.4 Z-Wave Performance**
+#### 3.2 4 Z-Wave Performance
 
 * TX power up to13dBm(20mW)
 * RX sensitivity: @100kbps-97.5dBm
 * Range: 100 meters maximum, open filed
 * Default Frequency: 916MHz(Different country with different frequency)
 
-#### **3.2.5 LTE Cat1**
+#### 3.2 5 LTE Cat1
 
 * LTE FDD: B2/B4/B5/B12/B13
 * WCDMA:B2/B4/B5
 * LTE FDD Data rate:10(DL)/5(DL)
 
-#### 3.2.6 LTE CatM1
+#### 3.2 6 LTE CatM1
 
 * Operation Frequency Band: 850/900/1800/1900MHZ
 
@@ -173,11 +173,11 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 * LTE TDD:B39(for cat.M1 only)
 
-#### **3.2.6 Ethernet**
+#### 3.2 6 Ethernet
 
 * 10/100Mbps
 
-## **4. QA Requirement**
+## 4. QA Requirement
 
 | **Information Description** | **Standard(Yes) Custom(No)** |
 | --------------------------- | ---------------------------- |

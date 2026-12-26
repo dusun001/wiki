@@ -7,7 +7,7 @@
 
 </div>
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
 This Quick Start Guide explains the basics:</br />
 - how to connect and set up your target on the network</br />
@@ -140,7 +140,7 @@ lrwxrwxrwx 1 root root   27 6月  10 10:20 userdata.img -> ../../firmware/userda
 ### 5.1 Firmware Program
 
 
-#### 5.1.1 USB OTG Programmer
+#### 5.1 1 USB OTG Programmer
 
 - Upgrade Tool
 

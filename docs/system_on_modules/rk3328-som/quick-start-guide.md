@@ -41,7 +41,7 @@ This section describes the baseboard’s basic resource information and interfac
 
 ![image-20240108172129481](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108172129481.png)      
 
-## 3. Debug Setup 
+## 3. Debug Setup
 
 This section describes how to connect the board into your host computer and network to debug for development.
 
@@ -179,7 +179,7 @@ $ ./build.sh updateimg
 
 ### 5.1 Firmware Program
 
-#### 5.1.1 USB OTG
+#### 5.1 1 USB OTG
 
 - Driver installation (burn mirror/ADB debugging)
 

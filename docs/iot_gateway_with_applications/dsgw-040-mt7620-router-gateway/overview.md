@@ -10,7 +10,7 @@ tags:
 ---  
 
 
-# DSGW-040 MT7620 Router Gateway  
+# DSGW-040 MT7620 Router Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-040-behind.png.webp" alt="DSGW-040 Router Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -23,7 +23,7 @@ DSGW-040 MT7620 Router Gateway is a versatile network router widely used to conn
 </div>
 
 ***  
-## Dimension and Packaging List  
+## Dimension and Packaging List
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSGW-040-dimension.jpg.webp" alt="Dimension of DSGW-040 MT7620 Router Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
@@ -31,7 +31,7 @@ DSGW-040 MT7620 Router Gateway is a versatile network router widely used to conn
 </div>
 
 ## Resources
-### Basic Documents  
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-040-mt7620-router-gateway/specification">Specification</a>
@@ -40,7 +40,7 @@ DSGW-040 MT7620 Router Gateway is a versatile network router widely used to conn
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-040-mt7620-router-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

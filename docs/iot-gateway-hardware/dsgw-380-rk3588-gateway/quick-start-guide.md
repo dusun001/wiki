@@ -33,13 +33,13 @@ Base on the 4.4 Linux kernel, and leveraging existing open source software, simp
 
 - One WAN/LAN variable network port
 
-### 2.2  Interface
+### 2.2 Interface
 
  ![image-20240106171425709](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171425709.png)
 
 
 
-## 3.  Target Setup
+## 3. Target Setup
 
 This section describes how to connect the gateway into your host computer and network.
 
@@ -71,7 +71,7 @@ If you want to debug the gateway, you can open the shell, Connect the PC to the 
 
 ![5cd0eb605fe8c36dfd0912d7abba512](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image011.gif)
 
-## 4.  Start board
+## 4. Start board
 
 ### 4.1 Getting started
 
@@ -95,27 +95,27 @@ Power UP the board, you can see the boot log on console:
 
  ![image-20240106171811469](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171811469.png)
 
-### 4.2 Download SDK and compile 
+### 4.2 Download SDK and compile
 
-#### 4.2.1 Download SDK
+#### 4.2 1 Download SDK
 
  You can get the SDK from https://drive.google.com/file/d/1dRNIEFEpRUcsQI2o0N0aUmPj9qXy46/view?usp=drive_link
 
-#### 4.2.2 Untar file
+#### 4.2 2 Untar file
 
 ```
 tar -zxvf DSGW-380-Debian_sdk_RV1.1.1.tar.gz
 ```
 
-#### 4.2.3 Compile
+#### 4.2 3 Compile
 
 Goto the untar folder then execute ./build.sh
 
-#### 4.2.4 Firmware Location
+#### 4.2 4 Firmware Location
 
 The firmware will be generated to location: rockdev/pack/AIO-3588Q_xxxxxx.img
 
-## 5.  Test hardware components
+## 5. Test hardware components
 
 The following testing are done by the UI.
 
@@ -167,7 +167,7 @@ control wifi led
 
 
 
-## 6.  Wireless development (BLE, LoRaWAN)
+## 6. Wireless development (BLE, LoRaWAN)
 
 Please build a debian system to do the following steps. The code will be compiled on the board, not on host.
 
@@ -184,7 +184,7 @@ root@linaro-alip:~# apt-get install libjson-c-dev
 
  
 
-### 6.1  BLE
+### 6.1 BLE
 
 BLE interface is /dev/ttyS0.
 
@@ -196,7 +196,7 @@ root@linaro-alip:~#
 
  ![image-20240106174123086](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106174123086.png)
 
-### 6.2  LoRaWAN
+### 6.2 LoRaWAN
 
 Choose the correct interface for LoRaWAN, for example /dev/spidev1.0.
 
@@ -277,11 +277,11 @@ Port: /dev/ttyS1
 
 
 
-### **7.1** Upgrade Tool
+### 7.1 Upgrade Tool
 
 Upgrade tool: AndroidTool_Release_v2.69
 
-### **7.2** Go into Upgrade Mode
+### 7.2 Go into Upgrade Mode
 
 1. Connect the OTG port to the burning computer USB port, it's also act as 5V power supply
 2. Press the factory reset button and hold on, then plugin power when you see 
@@ -294,6 +294,6 @@ RKTool show Found one MASKROM Device can release the button
 
 The Entire Package of Firmware "update.img" Upgrade          
 
-### 7.3  Upgrade the Firmware Separately
+### 7.3 Upgrade the Firmware Separately
 
 ![image-20240106172220769](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106172220769.png)

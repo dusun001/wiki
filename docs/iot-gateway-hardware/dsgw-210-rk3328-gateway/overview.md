@@ -12,7 +12,7 @@ tags:
 ---  
 
   
-# DSGW-210 RK3328 Gateway Hub Intro  
+# DSGW-210 RK3328 Gateway Hub Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/DSGW-211.jpg.webp" alt="DSGW-210 RK3328 Gateway Hub" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -26,7 +26,7 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 
 ***
 
-## Features of DSGW-210 RK3328 Gateway Hub  
+## Features of DSGW-210 RK3328 Gateway Hub
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-210-module.jpg" alt="Connectivity Options of DSGW-210 RK3328 gateway hub" width="600" height="600" style={{ marginBottom: '20px' }} />
@@ -39,19 +39,19 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 
 ***
   
-## Board of DSGW-210 RK3328 Gateway Hub  
+## Board of DSGW-210 RK3328 Gateway Hub
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/210_front.jpg.webp" alt="Top of DSGW-210 RK3328 Gateway Hub board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/210_reverse_side.jpg.webp" alt="Bottom of DSGW-210 RK3328 Gateway Hub board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+## Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-210 RK3328 Gateway Hub board](/img/block-diagrams/dsgw-210-block-diagram.svg)  
 
   
 ## Resources of DSGW-210 RK3328 Gateway Hub
-### Basic Documents   
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-210-rk3328-gateway/specification">Specification</a>
@@ -60,7 +60,7 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-210-rk3328-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-## **1.** **Introduction**
+## 1. Introduction
 
 This Quick Start Guide explains the basics: 
 
@@ -14,9 +14,9 @@ Base on the 4.19.232 Linux kernel, and leveraging existing open source software,
 
  
 
-## **2.** Gateway Information
+## 2. Gateway Information
 
-### 2.1  Basic information 
+### 2.1 Basic information
 
  SOC: RK3568
 
@@ -44,7 +44,7 @@ eMMC: 64GB
 
 SDRAM: 8GB
 
-### 2.2  Interface
+### 2.2 Interface
 
  ![image-20240125130344280](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125130344280.png)
 
@@ -52,7 +52,7 @@ SDRAM: 8GB
 
 
 
-## **3.** Target Setup
+## 3. Target Setup
 
   This section describes how to connect the gateway into your host computer and network. 
 
@@ -76,7 +76,7 @@ SDRAM: 8GB
 
  
 
-## **4.** **Compile the Environment to Build**
+## 4. Compile the Environment to Build
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
@@ -90,7 +90,7 @@ The use of physical machine compilation users can use a ubuntu PC.
 
  
 
-## **5.** **SDK Acquisition** **a****nd Preparation**
+## 5. SDK Acquisition and Preparation
 
 ### 5.1 Download the source code from the Dusun FTP
 
@@ -116,11 +116,11 @@ Copy the source code to the corresponding directory and unzip the source code co
    $ cd rk356x_linux_release_20211019
   ```
 
-## **6. Code Compilation**
+## 6. Code Compilation
 
 ### 6.1 Getting started, global Compilation
 
-#### 6.1.1 Prepare the Root File System base
+#### 6.1 1 Prepare the Root File System base
 
 This section is for building ubuntu or debian file system. If you want to build the *buildroot* file system, skip this section.
 
@@ -178,7 +178,7 @@ $ vi device/rockchip/rk356x/firefly-rk3568-ubuntu.mk
 	export RK_ROOTFS_IMG=ubuntu_rootfs/linaro-rootfs.img 
 ```
 
-####  6.1.2 Start Compiling
+#### 6.1 2 Start Compiling
 
 Build a complete directory of firmware files: rockdev/pack/AIO-3568J_Rk356x*.img and other separate images, AIO-3568J_Rk356x*.img includes all firmware for full upgrade.
 
@@ -190,7 +190,7 @@ The build will take a long time, please wait patiently.
 
 After AIO-3568J_Rk356x*.img is built, burn it to the board according to **chapter 7**.
 
-#### 6.1.3 Run The Image on the board
+#### 6.1 3 Run The Image on the board
 
 Connect the RK3568 board serial port to the PC via a USB to UART Bridge.
 
@@ -212,7 +212,7 @@ There is no default password for system login.
 
 ### 6.2 Compiled Each Image Part Separately
 
-#### 6.2.1 The build system and the image structure
+#### 6.2 1 The build system and the image structure
 
 The AIO-3568J_Rk356x*.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.
 
@@ -228,31 +228,31 @@ rootfs.img: The normal rootfs image. In normal mode, system boot and mount this 
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
 
-#### 6.2.2 Build Uboot only
+#### 6.2 2 Build Uboot only
 
  ```
  $ ./build.sh uboot 
  ```
 
-#### 6.2.3 Build Linux Kernel Only
+#### 6.2 3 Build Linux Kernel Only
 
  ```
  $ ./build.sh kernel 
  ```
 
-#### 6.2.4 Build Recovery File System Only
+#### 6.2 4 Build Recovery File System Only
 
  ```
  $ ./build.sh recovery
  ```
 
-#### 6.2.5 Build File System Only
+#### 6.2 5 Build File System Only
 
  ```
  $ ./build.sh rootfs 
  ```
 
-#### 6.2.6 Final Image Packaging
+#### 6.2 6 Final Image Packaging
 
 ```
 $ ./build.sh updateimg
@@ -476,14 +476,14 @@ root@dusun:~#/root/packet_forwarder/lora_pkt_fwd -c /root/packet_forwarder/globa
 
 2、The thread here is based on the OpenThread .
 
-#### 7.5.1 What you need to prepare
+#### 7.5 1 What you need to prepare
 
 If you want to run with thread-network correctly, the following steps should be care:
 
 1) a thread module on the board which has been flashed the OT-RCP firmware;
 2) build OTBR and its operating environment;
 
-#### 7.5.2 Build OT-RCP
+#### 7.5 2 Build OT-RCP
 
 The OT-RCP is a application running on the thread module, which may contain bootloader.
 
@@ -491,7 +491,7 @@ How to build OT-RCP based on the module brand and model you choose, please refer
 
 Burning the OT-RCP and ensure that it can run normally.
 
-#### 7.5.3 Build OTBR
+#### 7.5 3 Build OTBR
 
 **Install dependence:**
 
@@ -555,7 +555,7 @@ You will find Executable program:
 
 **ot-ctl:** *you_thread_path/ot-br-posix/build/otbr/third_party/openthread/repo/src/posix/*
 
-#### 7.5.4 Configure otbr
+#### 7.5 4 Configure otbr
 
 The default path of configure file :
 
@@ -576,7 +576,7 @@ Note:  *After modifying, reboot your gateway !!!*
 
 The otbr-agent will connect OT-RCP automatically after rebooting.
 
-#### 7.5.5 Start/Stop/Status otbr
+#### 7.5 5 Start/Stop/Status otbr
 
 ```
 #sudo systemctl start otbr-agent.service    
@@ -584,13 +584,13 @@ The otbr-agent will connect OT-RCP automatically after rebooting.
 #sudo systemctl stop otbr-agent.service   
 ```
 
-#### 7.5.6 Log
+#### 7.5 6 Log
 
 ```
 # tail -f /var/log/syslog | grep otbr             
 ```
 
-#### 7.5.7 Debug thread-network with ot-ctl
+#### 7.5 7 Debug thread-network with ot-ctl
 
 ```
 #sudo ot-ctl
@@ -705,7 +705,7 @@ root@firefly:~# mmcli --modem=0
 
 
 
-## 8. Hardware interface development 
+## 8. Hardware interface development
 
 ### 8.1 HDMI
 

@@ -12,7 +12,7 @@ tags:
 ---  
 
 
-# DSGW-120 PX30 Touch Screen Control Panel Gateway Intro  
+# DSGW-120 PX30 Touch Screen Control Panel Gateway Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/06/DSGW-120-1.jpg.webp" alt="DSGW-014 PX30K Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -37,18 +37,18 @@ DSGW-120V2 PX30 Gateway is a feature-rich, all-in-one hub designed specifically 
 
 All in all, with the DSGW-120V2, IoT gateway developers can efficiently control and manage all connected devices from a centralized location. 
 
-## Board of DSGW-120V2 PX30 Touch Screen Contral Panel Gateway  
+## Board of DSGW-120V2 PX30 Touch Screen Contral Panel Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/120-positively.jpg" alt="Top of DSGW-120V2 PX30 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/120-back.jpg" alt="Bottom of DSGW-120V2 PX30 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+## Hardware Block Diagram
 ![hardware block diagram of DSGW-120V2 PX30 Gateway](/img/block-diagrams/dsgw-120-block-diagram.svg)   
 
 ## Resources of DSGW-120V2 PX30 Gateway
-### Basic Documents  
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-120-px30-gateway/specification">Specification</a>
@@ -57,7 +57,7 @@ All in all, with the DSGW-120V2, IoT gateway developers can efficiently control 
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-120-px30-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Core Development | Resources |
 |-----|-----|

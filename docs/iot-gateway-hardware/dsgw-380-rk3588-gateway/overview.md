@@ -12,7 +12,7 @@ tags:
 
 
 
-## DSGW-380 RK3588 Gateway  
+## DSGW-380 RK3588 Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-planform.jpg" alt="DSGW-380 RK3588 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -26,20 +26,20 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 
 
 ***
-### Features of DSGW-380 RK3588 Gateway  
+### Features of DSGW-380 RK3588 Gateway
 ![DSGW-380 RK3588 Gateway](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-ai-edge-gateway-computer.jpg)  
 - **AI Computing Power**: DSGW-380 boasts 6 TOPS of AI computing capability, enabling the software development of various deep learning frameworks. The built-in NPU supports INT4/INT8/INT16/FP16 hybrid operations, ensuring versatile and efficient AI processing. The gateway also offers strong compatibility with network models based on popular frameworks such as TensorFlow, MXNet, PyTorch, and Caffe.  
 - **5G LTE & Wi-Fi6 & Gigabit Ethernet**: As a typical industrial edge computer device, DSGW-380 provides support for 5G LTE, Wi-Fi 6, and two Gigabit port for uninterrupted operation and high-speed data transfer. This also allows for redundancy and load balancing, minimizing the downtime and optimizing the performance.  
 - **Industrial-grade Design**: DSGW-380 also features a rugged aluminum alloy design and a fan active cooling system, ensuring durability and reliable operation in demanding industrial environments. It offers a range of interfaces, including two I/Os, two HDMI ports, one RS485 port, one RS232 port, and two USB3.0 ports, allowing for versatile device connectivity.  
 
-### Board of DSGW-380 RK3588 Gateway  
+### Board of DSGW-380 RK3588 Gateway
 ![DSGW-380 RK3588 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-inner-board.jpg)     
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-380 RK3588 Gateway](/img/block-diagrams/dsgw-380-block-diagram.svg)   
  
 ### Resources of DSGW-380 RK3588 Gateway
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-380-rk3588-gateway/specification">Specification</a>
@@ -49,7 +49,7 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 </div>
 
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

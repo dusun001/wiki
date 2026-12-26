@@ -1,5 +1,5 @@
 ﻿# Quick Start Guide
-## 1. Introduction 
+## 1. Introduction
 Generally, unless the hardware is damaged, the development board will not change bricks. If there is an accident during the upgrade process ,bootloader breakdownCause that it cannot be upgraded again, you can still enter MaskRom mode to repair.
 
 ### 1.1 Downloads Image
@@ -14,10 +14,10 @@ There are three startup modes
 - Normal Mode
 - Loader Mode
 - MaskRom Mode
-#### 1.3.1 Normal Mode
+#### 1.3 1 Normal Mode
 Normal Mode is the normal startup process. Each component is loaded in turn and enters the system normally
 
-#### 1.3.2 Loader Mode
+#### 1.3 2 Loader Mode
 In the Loader mode, the bootloader will enter the upgrade status and wait for the host command for firmware upgrade. To enter the Loader mode, you must make the bootloader detect that the RECOVERY key is pressed and the USB is connected when starting.
 The method to put the device into upgrade mode is as follows: One way is to disconnect the power adapter
 1.Type-C data cable connects the device and host
@@ -32,7 +32,7 @@ Another way is to connect the power adapter
 3.Briefly press the RESET key
 4.After about two seconds, release the RECOVERY key
 
-#### 1.3.3 MaskRom Mode
+#### 1.3 3 MaskRom Mode
 MaskRom mode is used for system repair when bootloader is damaged.
 
 Generally, you do not need to enter the MaskRom mode. Only if the bootloader verification fails (the IDB block cannot be read, or the bootloader is damaged), the BootRom code will enter the MaskRom mode. At this time, the BootRom code waits for the host to transfer the bootloader code through the USB interface, load and run it.
@@ -53,14 +53,14 @@ Through the unified firmware unpacking/packaging tool, you can unpack the unifie
 
 ### 2.2 Install the burning tool
 
-#### 2.2.1 Windows operating system
+#### 2.2 1 Windows operating system
 - Installing the RK USB drive
 Download Release_ DriverAssistant.zip, extract it, and then run DriverInstall.exe. In order to use the updated driver for all devices, please select Driver Uninstall before selecting Driver Installation
 - Run AndroidTool RKDevTool.exe
 Download AndroidTool, decompress and run RKDevTool_ Release_ RKDevTool.exe in the v2.xx directory (note that if it is Windows 7/8, you need to press the right mouse button and select Run as administrator), as shown below:
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/%E5%9B%BE%E7%89%871.png)
 
-#### 2.2.2 Linux operating system
+#### 2.2 2 Linux operating system
 No need to install device driver under Linux
 - Linux_ Upgrade_ Tool
 Download Linux_ Upgrade_ Tool, and install it into the system in the following way for easy calling:
@@ -73,7 +73,7 @@ Download Linux_ Upgrade_ Tool, and install it into the system in the following w
 
 ### 2.3 Enter upgrade mode
 
-#### 2.3.1 Loader Mode
+#### 2.3 1 Loader Mode
 - Enter Loader mode in hardware mode
 Connect the device and press the RECOVERY key to enter the Loader upgrade mode. The steps are as follows:
 1.Disconnect the power adapter first
@@ -105,13 +105,13 @@ After Run upgrade_tool, you can see the prompt of a Loader in the connected devi
 	Found 1 rockusb,Select input DevNo,Rescan press <R>,Quit press <Q>:q
 ````
 
-#### 2.3.2 MaskRom mode
+#### 2.3 2 MaskRom mode
 For the method of entering MaskRom mode, please refer to 《MaskRom Mode》
 
 
 ### 2.4 Burn firmware
 
-#### 2.4.1 Windows operating system
+#### 2.4 1 Windows operating system
 Burn and write unified firmware update.img
 The steps for burning the unified firmware update.img are as follows:
 1.Switch to the Upgrade Firmware page.
@@ -131,7 +131,7 @@ The steps to burn the partition image are as follows:
 4.Click the Run button to start the upgrade. After the upgrade, the device will restart automatically.
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/%E5%9B%BE%E7%89%875.png)
 
-#### 2.4.2 Linux operating system
+#### 2.4 2 Linux operating system
 - Burn and write unified firmware update.img
 ````
 	sudo upgrade_tool uf update.img
@@ -259,7 +259,7 @@ Related configurations:
 </details>
 
 
-###  4.2 Download Debian Root File System
+### 4.2 Download Debian Root File System
 Download the root file system: debian root file system (64 bit), and put it under the SDK
 path
 Place the root file system in debian of the SDK_ Under the rootfs/directory
@@ -299,8 +299,8 @@ Package the firmware, and the generated complete firmware will be saved to the r
 	./build.sh updateing
 ````
 
-###  4.6 Partition description
-#### 4.6.1 Partition table
+### 4.6 Partition description
+#### 4.6 1 Partition table
 The parameter.txt file contains the partition information of the firmware. Take parameter-64bit-fit.txt as an example:
 Path
 ````
@@ -321,7 +321,7 @@ Path
 CMDLINE attribute is our focus. Take uboot as an
 example, 0x00001000@0x00002000 (uboot) 0x00001000 is the starting position of the uboot partition, 0x00002000 is the size of the partition, and so on.
 
-#### 4.6.2 package-file
+#### 4.6 2 package-file
 The package-file file is used to determine the required partition image and image path when packaging firmware, and it needs to be consistent with the parameter.txt file.
 Path:
 ````
@@ -349,7 +349,7 @@ Path:
 
 ### 5.1 4.0 inch RGB LCD screen module
 
-#### 5.1.1 Product parameters
+#### 5.1 1 Product parameters
 - Model: HC480480TFT40-499-CT
 
 - Size: 4.0 inches
@@ -362,7 +362,7 @@ Path:
 
 - Touch screen: Multi point capacitive touch
 
-#### 5.1.2 Build
+#### 5.1 2 Build
 When compiling firmware for supported 4.0 inch screens using the official website SDK, please note the following:
 - Board level configuration file for ROC-RK3308B-CC-PLUS: 
 ````
@@ -373,7 +373,7 @@ When compiling firmware for supported 4.0 inch screens using the official websit
 	rk3308b-rgb_4.0incd_ST7701S.dtsi
 ````
 
-#### 5.1.3 Connection method
+#### 5.1 3 Connection method
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/module_display_a1.jpg)
 Note: The pin screen printing of the screen board should correspond one-to-one with the pin screen printing of the development board
@@ -381,7 +381,7 @@ Note: The pin screen printing of the screen board should correspond one-to-one w
 
 ### 5.2 7.0 inch RGB LCD screen module
 
-#### 5.2.1 Product parameters
+#### 5.2 1 Product parameters
 - Model: CZNB070762T
 
 - Size: 7.0 inches
@@ -394,7 +394,7 @@ Note: The pin screen printing of the screen board should correspond one-to-one w
 
 - Touch screen: Multi point capacitive touch
 
-#### 5.1.2 Build
+#### 5.1 2 Build
 When compiling firmware for supported 7.0 inch screens using the official website SDK, please note the following:
 - Board level configuration file for ROC-RK3308B-CC-PLUS: 
 ````
@@ -405,7 +405,7 @@ When compiling firmware for supported 7.0 inch screens using the official websit
 	rk3308b-rgb_7.0inch_CZNB070762T.dtsi
 ````
 
-#### 5.1.3 Connection method
+#### 5.1 3 Connection method
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/module_display_b1.jpg)
 Note: The pin screen printing of the screen board should correspond one-to-one with the pin screen printing of the development board

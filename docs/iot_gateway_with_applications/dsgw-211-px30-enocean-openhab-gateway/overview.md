@@ -26,7 +26,7 @@ The DSGW-211 PX30 EnOcean OpenHAB Gateway is a specialized gateway designed for 
 
 ***
 
-### Features 
+### Features
 ![DSGW-211 EnOcean OpenHAB Gateway](https://www.dusuniot.com/wp-content/uploads/2023/10/enocean-gateway.jpg)
 **Energy Efficiency**:The key feature of the DSGW-211 is its support for EnOcean technology. With this energy-harvesting technology, there is no need for batteries or additional wiring, making it a convenient, versatile, limitless and hassle-free gateway solution.   
 **Building Automation**: DSGW-211 enables the connection with various EnOcean devices such as occupancy sensors, switches, and window sensors, facilitating the implementation of energy-efficient building automation solutions.  
@@ -38,8 +38,8 @@ The DSGW-211 PX30 EnOcean OpenHAB Gateway is a specialized gateway designed for 
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/Package-List.jpg.webp" alt="Packages of DSGW-211 EnOcean OpenHAB Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Resources  
-#### Basic Documents  
+### Resources
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/specification">Specification</a>

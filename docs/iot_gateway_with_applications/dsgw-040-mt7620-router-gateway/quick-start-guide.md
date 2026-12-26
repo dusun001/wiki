@@ -1,4 +1,4 @@
-# Quick Start Guide    
+# Quick Start Guide
 
 ## 1. Introduction
 
@@ -149,7 +149,7 @@ openwrt-ramips-mt7620-dsi0134-squashfs-sysupgrade.bin is the system upgrade bin.
 
 ### 5.1 Firmware Program
 
-#### 5.1.1 SPI Programmer
+#### 5.1 1 SPI Programmer
 
 To Firmware The Program, you must use the spi flash programer to program the spi nor flash. But Wo don't suggest you do this by your self
 
@@ -183,7 +183,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 ### 5.2 Firmware Upgrade
 
-#### 5.2.2 Uboot Web Upgrade
+#### 5.2 2 Uboot Web Upgrade
 
 - Press and hold the small hole button on the gateway to power on  
 
@@ -203,7 +203,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 ![image-20240108134922976](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108134922976.png)
 
-#### 5.2.3 System Web Upgrade
+#### 5.2 3 System Web Upgrade
 
 - Browser input gateway IP address, account root, password root  
 
@@ -223,7 +223,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 
 
-#### 5.2.4 System Command Upgrade
+#### 5.2 4 System Command Upgrade
 
 - use scp or winscp tool to put the fw.bin to the board’s tmp
 
@@ -548,21 +548,21 @@ root@DSI0134:~# /tmp/tools/test.sh
 
 This board has three leds can be controlled by software, they are pwrled, zigbee, errled
 
-#### 9.1.1 on led
+#### 9.1 1 on led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 1 > /sys/class/leds/pwrled/brightness
 ```
 
-#### 9.1.2 off led
+#### 9.1 2 off led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 0 > /sys/class/leds/pwrled/brightness
 ```
 
-#### 9.1.3 blink led
+#### 9.1 3 blink led
 
 ```
 echo timer > /sys/class/leds/pwrled/trigger

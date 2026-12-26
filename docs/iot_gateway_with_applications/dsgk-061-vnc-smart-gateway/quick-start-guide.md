@@ -1,11 +1,11 @@
 
-## 1.Introduction
+## 1. Introduction
 This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; how to build the firmware images, and how to use gateway.
 The Linux Software Developer’s Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on Dusun’s DSGK-061 gateway.
 Base on the 4.19.232 Linux kernel, and leveraging existing open source software, the SDK simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre-defined configuration profiles, and sample applications are all in included. 
 
-## 2.Gateway Information
-### 2.1 Basic information 
+## 2. Gateway Information
+### 2.1 Basic information
 - SOC: RK3568
 - Quad-core ARM Cortex-A53
 - Mali-450MP2 GPU
@@ -15,11 +15,11 @@ Base on the 4.19.232 Linux kernel, and leveraging existing open source software,
 - eMMC: 64GB
 - SDRAM: 4GB
 
-### 2.2 Interface 
+### 2.2 Interface
 
 ![2-1-1](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGK-061-VNC/2-2-1.png)
 
-## 3.Target Setup
+## 3. Target Setup
 
 This section describes how to connect the gateway into your host computer and network. 
 - Connecting a gateway - Power 
@@ -31,25 +31,25 @@ This section describes how to connect the gateway into your host computer and ne
 2.Connect the other end of usb cable to the debug port on the gateway. 
 3.adb shell login gateway .
 
-## 4.Compile the Environment to Build
+## 4. Compile the Environment to Build
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-### 4.1Virtual Machine
+### 4.1 Virtual Machine
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine. 
 
-### 4.2Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 The use of physical machine compilation users can use a ubuntu PC.
 
-## 5.SDK Acquisition and Preparation
+## 5. SDK Acquisition and Preparation
 
-### 5.1Download the source code from the Dusun FTP
+### 5.1 Download the source code from the Dusun FTP
 
 The source package name will be rk356x_linux-*.tar.gz, get it from Dusun FTP.
 - Google driver URL:
 https://drive.google.com/drive/folders/1jx_tjzgsouQT8lE8_OgguQDlGUt95Qqq?usp=drive_link
 
-### 5.2Code Compression Package Check
+### 5.2 Code Compression Package Check
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
 ```
@@ -83,32 +83,32 @@ After update.img is built, burn it to the board according to chapter 7.
 
 
 ### 6.2 Compiled Each Image Part Separately
-#### 6.2.1 The build system and the image structure
+#### 6.2 1 The build system and the image structure
 The upate.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.
 uboot.img contains bootloader uboot
 boot.img contains the device tree .dtb image, Linux kernel image
 super.img: The android rootfs image. In normal mode, system boot and mount this rootfs image.
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
 
-#### 6.2.2 Build Uboot only
+#### 6.2 2 Build Uboot only
 ```
 $ ./build.sh -U
 ```
-#### 6.2.3 Build Linux Kernel Only
+#### 6.2 3 Build Linux Kernel Only
 ```
 $ ./build.sh -K
 ```
-#### 6.2.4 Build System Only
+#### 6.2 4 Build System Only
 ```
 $ ./build.sh -A
 ```
-#### 6.2.6 Final Image Packaging
+#### 6.2 6 Final Image Packaging
 ```
 $ ./build.sh -u
 ```
 This command making rockdev/Image-rk3568_s/*.img scatter firmware packaging builds in the directory update.img
 
-## 7. Hardware interface development 
+## 7. Hardware interface development
 ### 7.1 RS232
 View serial port information  by /dev/ttyS9
 ```
@@ -179,7 +179,7 @@ SD card slot on the back of the board
 mmcblk0: mmc0:aaaa SC32G 29.7 GiB
 [ mmcblk0: p1
 ```
-## 8. VNC Use 
+## 8. VNC Use
 
 The main purpose of using VNC (Virtual Network Computing) on Android devices is to achieve remote desktop control. VNC allows you to control another device or computer (server) on one device (client). For Android devices, you can either set it as a VNC server (for other devices to remotely control it) or as a VNC client (for controlling other VNC servers)
 
@@ -221,7 +221,7 @@ use the upgrade tool,  must first  exe DriverInstall.exe in DriverAssitant_v5.12
 ![9-1](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGK-061-VNC/9-1.png)
 
 
-### 9.2 Go  into Upgrade Mode by ADB Switch
+### 9.2 Go into Upgrade Mode by ADB Switch
 1. Connect the OTG port to the burning computer USB port, it's also act as POE power supply
 2、click ADB switch in  AndroidTool
 ![9-1](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGK-061-VNC/9-2.png)

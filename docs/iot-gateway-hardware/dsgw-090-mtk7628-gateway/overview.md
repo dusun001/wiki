@@ -12,7 +12,7 @@ tags:
 ---
 
 
-## DSGW-090 MTK7628 Gateway Intro  
+## DSGW-090 MTK7628 Gateway Intro
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-090-gray-front.png.webp" alt="DSGW-090 MTK7628 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
 </div>
@@ -25,21 +25,21 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 
 ***
 
-### Mechanical Design and Dimension  
+### Mechanical Design and Dimension
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions.png" alt="Mechanical Design of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/interfaces-of-zigbee-ethernet-bridge.jpg.webp" alt="External Interfaces of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-090 MTK7628 Gateway board](/img/block-diagrams/dsgw-090-block-diagram.svg)  
 
 ### Packaging List
 ![Packaging List of DSGW-090 MTK7628 Gateway board](/img/block-diagrams/dsgw-090-block-diagram.svg)  
 
 ### Resources of DSGW-090 MTK7628 Gateway
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-090-mtk7628-gateway/specification">Specification</a>
@@ -48,7 +48,7 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-090-mtk7628-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Core Development | Resources |
 |-----|-----|

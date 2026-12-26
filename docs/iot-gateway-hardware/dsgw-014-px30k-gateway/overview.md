@@ -12,7 +12,7 @@ tags:
 ---
 
 
-## DSGW-014 PX30K Gateway Intro  
+## DSGW-014 PX30K Gateway Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/DSGW-014-4.jpg.webp" alt="DSGW-014 PX30K Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,7 +25,7 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 </div>
 
 ***  
-### Features of DSGW-014 PX30K Gateway  
+### Features of DSGW-014 PX30K Gateway
 
 <div style={{ textAlign: 'center' }}>
     <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-014-Multi-Protocol-ip66.png.webp" alt="DSGW-014 PX30K Gateway" />
@@ -38,17 +38,17 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 
 ***
 
-### Board of DSGW-014 PX30K Gateway  
+### Board of DSGW-014 PX30K Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-back.jpg" alt="Top of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-positively.jpg" alt="Bottom of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-014 PX30K Gateway](/img/block-diagrams/dsgw-014-block-diagram.svg)   
 
-### Resources of DSGW-014 PX30K Gateway  
+### Resources of DSGW-014 PX30K Gateway
 #### Basic Documents
 
 <div class="custom-links">
@@ -58,7 +58,7 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-014-px30k-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Core Development | Resources |
 |-----|-----|

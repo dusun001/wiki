@@ -13,7 +13,7 @@ tags:
 
 
 
-# DSGW-006 MT7628AN Gateway Intro  
+# DSGW-006 MT7628AN Gateway Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-006-4.jpg.webp" alt="CDGW-006 MT7628AN Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -34,18 +34,18 @@ CDGW-006 MT7628AN Gateway is an industrial gateway that features two COM RS485 p
 In a word,  CDGW-006 is designed with a professional focus on industrial applications. Its wide support for industrial protocols and field bus protocols allows for compatibility with a broad range of industrial equipment.  
 
 ***  
-## Board of CDGW-006 MT7628AN Gateway  
+## Board of CDGW-006 MT7628AN Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/006_front-1.jpg.webp" alt="Top of CDGW-006 MT7628AN Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/006_reverse_side-1.jpg.webp" alt="Bottom of CDGW-006 MT7628AN Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+## Hardware Block Diagram
 ![Hardware Block Diagram of CDGW-006 MT7628AN Gateway](/img/block-diagrams/cdgw-006-block-diagram.svg)  
 
 ## Resources of CDGW-006 MT7628AN Gateway
-### Basic Documents  
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dwgw-006-mt7628an-getaway/specification">Specification</a>
@@ -54,7 +54,7 @@ In a word,  CDGW-006 is designed with a professional focus on industrial applica
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dwgw-006-mt7628an-getaway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Core Development | Resources |
 |-----|-----|

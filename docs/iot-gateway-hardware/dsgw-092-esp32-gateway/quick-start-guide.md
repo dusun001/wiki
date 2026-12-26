@@ -1,8 +1,8 @@
 # Quick Start Guide
 
-## 1 Introduction 
+## 1 Introduction
 
-### 1.1 Purpose & Description 
+### 1.1 Purpose & Description
 
 The Bluetooth gateway solution based on ESP32 and Nordic nRF52840 chips is a cost-effective and reliable solution for connecting Bluetooth-enabled devices to the cloud. The ESP32 chip is a low-power, high-performance microcontroller with integrated Wi-Fi and Bluetooth. It supports multiple low-power operating modes and has a rich peripheral interface. The Nordic nRF52840 chip is a multi-protocol Bluetooth 5.2 and 802.15.4 wireless system-on-chip with a high performance and ultra-low power consumption. It supports a wide range of Bluetooth Low Energy applications and is compatible with multiple wireless protocols. 
 
@@ -16,7 +16,7 @@ The solution is ideal for a variety of applications, such as home automation, he
 
 
 
-### 1.2 SDK 
+### 1.2 SDK
 
 Espressif SDK can be obtained from the following URL: https://github.com/espressif/esp-idf.git. This SDK contains the necessary components for developing applications for Espressif's range of ESP32 and ESP8266 microcontrollers. 
 
@@ -61,7 +61,7 @@ The console output, which is printed by station UDP RX throughput test, looks li
 
 
 
-### 2.2 Ethernet iperf example (for esp32) 
+### 2.2 Ethernet iperf example (for esp32)
 
 The iperf example doesn't support all features in standard iperf. It's compitable with iperf version 2.x. You can find the source code and the project file of the example in the following folder: esp-idf/examples/ethernet/iperf 
 
@@ -90,7 +90,7 @@ The console output, which is printed by station UDP TX throughput test, looks li
 
 
 
-### 2.3 BLE Interactive Command Line Interface Example (for nrf52840) 
+### 2.3 BLE Interactive Command Line Interface Example (for nrf52840)
 
 The BLE Interactive Command Line Interface Example demonstrates how to control a BLE application using a command line interface. A set of generic BLE commands is provided. The application can be connected to several peripheral and central devices and interact with them. Dynamic subcommands are used to select a peer to interact with based on its BLE device address. 
 

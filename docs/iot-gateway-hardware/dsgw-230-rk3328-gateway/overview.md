@@ -12,7 +12,7 @@ tags:
 ---
 
 
-## DSGW-230 RK3328 Gateway Hub Intro  
+## DSGW-230 RK3328 Gateway Hub Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/DSGW-230-front.jpg" alt="DSGW-230 RK3328 Gateway Hub" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,25 +25,25 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 </div>
 
 ***
-### Features of DSGW-230 RK3328 Gateway  
+### Features of DSGW-230 RK3328 Gateway
 - **Gigabit Port**: One notable addition of DSGW-230 is the Gigabit EWAN/LAN variable network port, allowing for efficient data transfer and connectivity in various network environments.   
 - **Dual SIM Card Slots**: DSGW-230 also includes dual SIM card slots with link backup capability and single standby mode, ensuring uninterrupted operation even during SIM card switching.   
 - **Easy Installation**: In terms of installation, DSGW-230 is designed with a ceiling-mountable bracket and PoE (Power over Ethernet) power supply, enabling users to elegantly install the gateway on the ceiling without exposed wires. 
 - **LoRaWAN**: Another notable feature of the DSGW-230 is the SX1302 LoRaWAN module. This module enables users to implement LoRa-based smart home solutions.  
 
-### Board of DSGW-230 RK3328 Gateway Hub  
+### Board of DSGW-230 RK3328 Gateway Hub
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-230-hardware-font.jpg" alt="Top of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/04/230-back.jpg" alt="Bottom of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Digram   
+### Hardware Block Digram
 
 ![Hardware Block Diagram of DSGW-239 RK3328 Gateway Hub](/img/block-diagrams/dsgw-230-block-diagram.svg)  
 
-### Resources of DSGW-230 RK3328 Gateway Hub  
-#### Basic Documents  
+### Resources of DSGW-230 RK3328 Gateway Hub
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-230-rk3328-gateway/specification">Specification</a>
@@ -52,7 +52,7 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-230-rk3328-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Debian OS Development | Resources |
 |-----|-----|

@@ -1,4 +1,4 @@
-# Quick Start Guide 
+# Quick Start Guide
 ## 1 Introduction
 
 This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; and how to build the firmware images.
@@ -93,7 +93,7 @@ $ cd px30_linux
 ## 6 Code Compilation
 
 ### 6.1 Getting started, global Compilation
-#### 6.1.1 Start Compiling
+#### 6.1 1 Start Compiling
 
 ```
 $ ./build.sh
@@ -103,7 +103,7 @@ Build a complete directory of firmware files: out/update-linux.img and other sep
 The build will take a long time, please wait patiently.
 After update.img is built, burn it to the board according to chapter 7.
 
-#### 6.1.2 Prepare the Root File System base
+#### 6.1 2 Prepare the Root File System base
 You can build buildroot,  debian rootfs image.This section is for building  debian file system. 
 
 If you want to build the buildroot  file system, skip this section.
@@ -135,7 +135,7 @@ build_buildroot()
 }
 ```
 
-#### 6.1.3 Run The Image on the board
+#### 6.1 3 Run The Image on the board
 Connect the PX30 board serial port to the PC via a USB to UART Bridge. Use Putty or other Terminal software as your console tool,
 SERIAL CONSOLE SETTINGS:
 
@@ -153,38 +153,38 @@ Power UP the board, you can see the boot log on console:
 There is  default password  (root) for  system login.
 
 ### 6.2 Compiled Each Image Part Separately
-#### 6.2.1 The build system and the image structure
+#### 6.2 1 The build system and the image structure
 The update-linux.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.
 uboot.img contains bootloader uboot
 boot.img contains the device tree .dtb image, Linux kernel image recovery.img: The system can boot up to recovery mode, recovery.img is the rootfs used in recovery mode.
 rootfs.img: The normal rootfs image. In normal mode, system boot and mount this rootfs image.
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
-#### 6.2.2 Build Uboot only
+#### 6.2 2 Build Uboot only
 
 ```
 $ ./mk.sh -u
 ```
 
-#### 6.2.3 Build Linux Kernel Only
+#### 6.2 3 Build Linux Kernel Only
 
 ```
 $ ./mk.sh -k
 ```
 
-#### 6.2.4 Build Recovery File System Only
+#### 6.2 4 Build Recovery File System Only
 
 ```
 $ ./mk.sh -r
 ```
 
-#### 6.2.5 Build File System Only
+#### 6.2 5 Build File System Only
 
 ```
 $ ./mk.sh -b
 ```
 
-#### 6.2.6 Final Image Packaging
+#### 6.2 6 Final Image Packaging
 
 ```
 $ ./build.sh -U
@@ -194,12 +194,12 @@ This command making output/*.img scatter firmware packaging builds in the direct
 
 
 
-## 7 More about  system and hardware
+## 7 More about system and hardware
 
 If you use configuration of system and hardware peripherals,please refer to the following
 ### 7.1 Test hardware components
 The following testing are done under the system.
-#### 7.1.1 Test Wi-Fi as AP
+#### 7.1 1 Test Wi-Fi as AP
 The "ds_conf_ap.sh" script is for setting up Wi-Fi AP, SSID is "dsap", password is "12345678".
 
 ```
@@ -234,7 +234,7 @@ inet addr:127.0.0.1  Mask:255.0.0.0 inet6 addr: ::1/128 Scope:Host
 UP LOOPBACK RUNNING  MTU:65536  Metric:1
 ```
 
-#### 7.1.2 Test Wi-Fi as STA
+#### 7.1 2 Test Wi-Fi as STA
 
 Config /etc/wpa_supplicant.conf
 
@@ -276,7 +276,7 @@ wlan1     unassociated  Nickname:"<WIFI@REALTEK>"
 #udhcpc -i wlan1
 ```
 
-#### 7.1.3 Test LTE
+#### 7.1 3 Test LTE
 /usr/bin/bg96_dial.sh  is used for LTE dial.
 
 
@@ -382,14 +382,14 @@ cat /dev/ttyUSB1
 </details>
 
 
-#### 7.1.4 Test LED
+#### 7.1 4 Test LED
 
 ```
 # dsled b  on
 # dsled  g blink_fast
 ```
 
-#### 7.1.5 Test I2C
+#### 7.1 5 Test I2C
 
 ```
 # i2cdetect -y 0

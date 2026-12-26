@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-## 1. Introduction  
+## 1. Introduction
 
 This Quick Start Guide explains the basics:  
 
@@ -12,7 +12,7 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 
 
 
-## 2 Basic Information  
+## 2 Basic Information
 
 - Processor: PX30  
 -  Core: ARM Cortex-A35 quad-core
@@ -43,16 +43,16 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 -  Supports USB mouse and keyboard.  
 -  Supports infrared integrated receiver head. 
 
-## 3 target Setup  
+## 3 target Setup
 
 This section describes how to connect the gateway into your host computer and network.  
 
-### 3.1 Connecting a gateway - Power  
+### 3.1 Connecting a gateway - Power
 
 1. Make sure that the power adapter is 12V/3A.  
 2. Select the appropriate power plug adaptor for your geographical location. Insert it into  the slot on the Universal Power Supply; then plug the power supply into an outlet.  
 
-### 3.2 Connecting a gateway – Network interface 
+### 3.2 Connecting a gateway – Network interface
 
 ![image-20240108153736958](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-1.png)
 
@@ -60,7 +60,7 @@ This section describes how to connect the gateway into your host computer and ne
 2. Connect the other end of network cable to the network port on the gateway. 
 3. SSH login gateway ip address, username is root passwd is root.  
 
-## 4. Compile the Environment to Build  
+## 4. Compile the Environment to Build
 
 ### 4.1 Yocto Compile the Environment to Build
 
@@ -85,7 +85,7 @@ sudo apt-get install git-core gnupg flex bison gperf build-essential zip curl zl
 
 If the compiler encounters an error, you can install the corresponding package depending on  the error message. 
 
-#### 4.1.1 SDK Download
+#### 4.1 1 SDK Download
 
 Get the source code from Dusun and extract it to your working directory.  For example 
 
@@ -95,7 +95,7 @@ tar -zxvf DSOM-020R-Yocto.tar.gz -C /workdir/yocto020
 cd ~/workdir/yocto020 
 ```
 
-#### 4.1.2 Compile the whole SDK
+#### 4.1 2 Compile the whole SDK
 
 ```
 cd ~/workdir/yocto020 
@@ -141,7 +141,7 @@ xsltproc unzip device-tree-compiler
 
 If the compiler encounters an error, you can install the corresponding package depending on the error message.
 
-#### 4.2.1 Compilation Help Instructions
+#### 4.2 1 Compilation Help Instructions
 
 For mk.sh, the following command can be executed to view the compilation help options
 
@@ -155,7 +155,7 @@ For build.sh, execute the following command to see the compile help options:
 ./build.sh -h
 ```
 
-#### 4.2.2 Compile the whole SDK
+#### 4.2 2 Compile the whole SDK
 
 After obtaining the source code, if you do not know how to compile it, you can check the help options and if you need to compile it as a whole, perform the following:
 
@@ -168,7 +168,7 @@ If you just use build.sh to compile, you will get the directory rockdev, which c
 
 If you use mk.sh to compile, it will output all images to the output directory, roughly the same as above.
 
-#### 4.2.3 Compiling u-boot
+#### 4.2 3 Compiling u-boot
 
 The compilation method for px30/x3288/x3399 and other platforms is similar, but in general it is based on the prompt information obtained from -h above to operate:
 
@@ -177,14 +177,14 @@ The compilation method for px30/x3288/x3399 and other platforms is similar, but 
 ./build.sh uboot
 ```
 
-#### 4.2.4 Compiling the kernel
+#### 4.2 4 Compiling the kernel
 
 ```
 ./mk.sh -k 
 ./build.sh kernel
 ```
 
-#### 4.2.5 Compiling recovery
+#### 4.2 5 Compiling recovery
 
 The Linux recovery is built on buildroot and is compiled by executing the following command:
 
@@ -193,7 +193,7 @@ The Linux recovery is built on buildroot and is compiled by executing the follow
 ./build.sh recovery
 ```
 
-#### 4.2.6 Compiling rootfs
+#### 4.2 6 Compiling rootfs
 
 The Linux file system is built on buildroot and is compiled by executing the following command:
 
@@ -202,14 +202,14 @@ The Linux file system is built on buildroot and is compiled by executing the fol
 ./build.sh buildroot
 ```
 
-#### 4.2.7 Package the firmware
+#### 4.2 7 Package the firmware
 
 ```
 ./mk.sh -U 
 ./build.sh updateimg
 ```
 
-#### 4.2.8 Image file description
+#### 4.2 8 Image file description
 
 The images obtained after compilation script compilation include: MiniLoaderAll.bin, parameter.txt, uboot.img,
 
@@ -258,17 +258,17 @@ uuid:rootfs=614e0000-0000-4b53-8000-1d28000054a9
 
 - userdata.img: stores user data, user can place the required files in device/rockchip/userdata/ directory and then package it for burning. This partition takes up the remaining space in the system where the board is booted
 
-## 5.SDK image burning  
+## 5. SDK image burning
 
-### 5.1 Overview  
+### 5.1 Overview
 
 This chapter introduces the commonly used burning tools, as well as the introduction of  each image of the Linux system and the packaging process and other processes. It is a  platform AndroidTool tool under Windows.   
 
-### 5.2 rockchip USB driver installation for Windows  
+### 5.2 rockchip USB driver installation for Windows
 
 You need to install the latest USB driver before using the burn-in tool under Windows  platform. During the development andThe Rockchip platform hardware operates in several  modes, and the firmware can only be burned or updated on the board when the device is in  Maskrom, and Loader modes.  
 
-### 5.3 Introduction to burn-in mode  
+### 5.3 Introduction to burn-in mode
 
 The Rockchip platform hardware operates in several modes, and the firmware can only  be burned or updated on the board when the device is in Maskrom, and Loader modes  Enter the burn-in mode in the following ways
 
@@ -277,7 +277,7 @@ The Rockchip platform hardware operates in several modes, and the firmware can o
 3. After burning the firmware, power on or reset the development board to enter the  system normally, the Rexchip development tool will show "Found an  ADB device" or "MSC device found", then click the button "Switch" on the tool to enter  Loader mode.  
 4. After burning the firmware, you can enter the Loader mode by entering the reboot  loader command in the serial port or adb command line mode. 
 
-### 5.4  RK development tool burn-in (AndroidTool)
+### 5.4 RK development tool burn-in (AndroidTool)
 
 ![image-20240108154209035](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-3.png)
 
@@ -291,19 +291,19 @@ The second tab "upgrade firmware" is used to burn the packaged update image, cli
 
 For example, update_px30.img, then click Execute. 
 
-## 6.Sample Configuration  
+## 6. Sample Configuration
 
-### 6.1 Get Tools  
+### 6.1 Get Tools
 
 Download AndroidTool  
 
 Download AndroidTool Driver install package  
 
-### 6.2 Get SDK  
+### 6.2 Get SDK
 
 Download SDK DSOM-020R-XXX.tar.gz  First download the image that we provide. 
 
-## 7.Development Examples
+## 7. Development Examples
 
 ### 7.1 RTC TEST
 
@@ -432,7 +432,7 @@ kill+PID
 kill+filename
 ```
 
-### 7.7 Save system clock 
+### 7.7 Save system clock
 
 Linux can change the time and date using the date command. For example: 
 
@@ -493,6 +493,6 @@ Presence of three programmable LEDs that can be operated according to IO ports
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSOM/QSG/PX30/DSOM-PX30-12.png)
 
-## 8.Others
+## 8. Others
 
 For more information, please visit official website.

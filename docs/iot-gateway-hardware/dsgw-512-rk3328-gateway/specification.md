@@ -7,13 +7,13 @@
 
 </div>
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1. Purpose and Description**
+### 1.1 Purpose and Description
 
 DSGW-512 is a Smart Apartment Gateway that can be easily installed on rails. This product has Ethernet, Zigbee, WiFi functions, and is equipped with RS485 and M-Bus. These universal interfaces allow the gateway to connect various sub devices more conveniently. Furthermore, the product also features 2 separate relays(a total of 8 channels), 1 DI port and 1 AO port, which can control the switch and working status of household appliances based on temperature and other conditions. The product can be widely used in various automation scenarios such as smart Apartment and smart homes.
 
-### **1.2. Product Feature Summary**
+### 1.2 Product Feature Summary
 
 - Support 5-30V power input
 - Supports WiFi IEEE802.11ac, IEEE802.11a, IEEE802.11n, IEEE802.11g, and IEEE802.11b
@@ -27,24 +27,24 @@ DSGW-512 is a Smart Apartment Gateway that can be easily installed on rails. Thi
 - 1 RS-485 interface
 - Support LTE CAT 4(optional)
 
-### **1.3. Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-512-block-diagram.svg)
 
-## **2. Mechanical**
+## 2. Mechanical
 
-### **2.1. Drawing**
+### 2.1 Drawing
 The schematic diagram is as follows.<br/>
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-2.png)
 
-### **2.2. Interface**
+### 2.2 Interface
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-3.png)
 
-## **3. Specification**<br/>
+## 3. Specification<br/>
 
-### **3.1. Technical Specification**<br/>
+### 3.1 Technical Specification<br/>
 
 | Category      | Specifications                                        |
 | ------------- | ----------------------------------------------------- |
@@ -75,7 +75,7 @@ The schematic diagram is as follows.<br/>
 | Size                  | 118*90*58mm |
 
 
-### **3.2 Wi-Fi Performance**
+### 3.2 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b<br/>
 - Data Rate:<br/>
@@ -109,7 +109,7 @@ IEEE 802.11b: 18dBm @11MHz<br/>
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM<br/>
 
 
-### **3.3 Zigbee Performance**
+### 3.3 Zigbee Performance
 
 - TX Power: 17.5dBm<br/>
 - Range: 100 meters maximum, open filed<br/>
@@ -122,7 +122,7 @@ IEEE 802.11b: 18dBm @11MHz<br/>
 - Bandwidth (MHz):5MHz<br/>
 - Modulation: OQPSK<br/>
 
-### **3.3 LTE Performance**
+### 3.3 LTE Performance
 
 - LTE-FDD:<br/>
 - B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28<br/>
@@ -130,15 +130,15 @@ IEEE 802.11b: 18dBm @11MHz<br/>
 - WCDMA: B1/B2/B4/B5/B6/B8/B19<br/>
 - GSM: B2/B3/B5/B8<br/>
 
-## **4. Accessories**<br/>
+## 4. Accessories<br/>
 
-### **4.1. Antenna**<br/>
+### 4.1 Antenna<br/>
 
 This product is equipped with 2 external antenna for Zigbee and WiFi, as shown below:<br/>
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-4.png)<br/>
 
-### **4.2. Technical Specification**<br/>
-#### **4.2.1 Wi-Fi, Zigbee** <br/>
+### 4.2 Technical Specification<br/>
+#### 4.2 1 Wi-Fi, Zigbee <br/>
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -146,13 +146,13 @@ This product is equipped with 2 external antenna for Zigbee and WiFi, as shown b
 | Gain(dBi)             | 4.5                                                          |
 | Line length(mm)       | 1000                                                         |
 
-#### **4.2.2 LTE Technical Specification**<br/>
+#### 4.2 2 LTE Technical Specification<br/>
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-5.png)<br/>
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-6.png)<br/>
 
-## **5. Installation**
+## 5. Installation
 
 Open the locking device, press the upper and lower edges of the internal contour at the back of the gateway against the guide rail, and then push the locking device downwards to secure the gateway onto the guide rail.
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-7.png)

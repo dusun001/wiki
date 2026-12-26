@@ -12,17 +12,17 @@ tags:
 ---
 
 
-## IoT Gateway Hardware  
+## IoT Gateway Hardware
 Dusun IoT Gateway Hardware is dedicated to supporting IoT developers by offering a ready-made hardware platform complete with ready certification and shell.   
 
 Our IoT gateway hardware includes streamlined operating systems and BSP (Board Support Packages), simplifying and expediting IoT product and solution development.   
 
 ![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2.png)
 ***  
-### Choose Your IoT Gateway Hardware for Development  
+### Choose Your IoT Gateway Hardware for Development
 Our IoT gateway hardware, built based on different SoCs, caters to diverse applications, from smart home automation and IoT-based healthcare to industrial edge computing, etc. Start exploring now!  
 
-#### Rockchip Series  
+#### Rockchip Series
 
 <div class="iot-list">
     <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
@@ -168,7 +168,7 @@ Our IoT gateway hardware, built based on different SoCs, caters to diverse appli
 
 ***
 
-#### MediaTek Series  
+#### MediaTek Series
 
 <div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
     <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
@@ -318,7 +318,7 @@ Our IoT gateway hardware, built based on different SoCs, caters to diverse appli
 
 ***
 
-### Features of Dusun IoT Gateway Hardware  
+### Features of Dusun IoT Gateway Hardware
 - **Simplified Productization**: A variety of ready-made IoT gateway hardware devices and integrated systems to streamline the development process and accelerate the productization and application deployment.  
 - **Customized Connectivity**: A wide range of wireless protocol modules, including Zigbee 3.0, Z-Wave, BLE 5.2, LoRa, Matter, Thread, and more, effectively supporting compatibility with over 90% of wireless smart devices in the market. Customers also have the freedom to combine different modules when placing orders, ensuring cost-effectiveness.
 - **Rich Interfaces**: A wealth of interfaces, including Ethernet, USB 3.0, HDMI, MIPI-DSI, DP, SPI, UART/I2S/PCM/TDM, PWM, ADC, CAN, GPIO, and more, catering to the requirements of a wide range of embedded products and business expansion needs.  

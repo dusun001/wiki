@@ -1,4 +1,4 @@
-# **DSGW-201 Ceiling Router Gateway**
+# DSGW-201 Ceiling Router Gateway
 
 <div style={{textAlign: 'center'}}>
 
@@ -7,7 +7,7 @@
 
 </div>
 
-## **Model List**
+## Model List
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -27,15 +27,15 @@
 | ---------- | --------------- | ------------- | --------- | ------ | -------- |
 | DSGW-201-3 | ●               |               |           |        |          |
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1 Purpose and Description**
+### 1.1 Purpose and Description
 
 The DSGW-201 is a versatile, high-performance, multi-protocol IoT gateway with multiple features including 12V adapter and POE power supply, advanced Wi-Fi capabilities, and multiple connectivity options including Bluetooth 5.2, Zigbee 3.0, and Z-Wave. It also offers 4G LTE CAT4 support and a Gigabit Ethernet port.
 
 With its modular architecture, the DSGW-201 allows for extensive customization of its features, providing an off-the-shelf solution tailored to your needs. This makes it an ideal solution for a wide range of applications including small to medium-sized businesses, home automation and smart Healthcare.
 
-### **1.2 Product Feature Summary**
+### 1.2 Product Feature Summary
 
 * DC 12V/1.5A Adapter and POE power supply
 * AC1200 Wi-Fi Dual Band Wireless Speed (up to 1200 Mbps)
@@ -44,13 +44,13 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 * Support 4G LTE CAT4
 * One Gigabit Ethernet port
 
-### **1.3.Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-201-block-diagram.svg)
 
-## **2. Mechanical Requirement**
+## 2. Mechanical Requirement
 
-### **2.1.  Drawings**
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211743822.png)
 
@@ -58,9 +58,9 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211744948.png)
 
-## **3.  Specification**
+## 3. Specification
 
-### **3.1.  Technical Specification**
+### 3.1 Technical Specification
 
 | **Category**          | **Specifications**                                           |
 | --------------------- | ------------------------------------------------------------ |
@@ -83,7 +83,7 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 
 
 
-#### **3.2.1 Wi-Fi Performance**
+#### 3.2 1 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -134,7 +134,7 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-#### **3.2.2 Bluetooth Performance**
+#### 3.2 2 Bluetooth Performance
 
 - TX Power: 19.5dBm
 - Range: 100 meters minimum, open filed
@@ -147,7 +147,7 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 - Bandwidth (MHz):2MHz
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-#### **3.2.3 ZigBee Performance**
+#### 3.2 3 ZigBee Performance
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -160,14 +160,14 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-#### **3.2.4 Z-Wave Performance**
+#### 3.2 4 Z-Wave Performance
 
 *  TX power up to13dBm(20mW) 
 *  RX sensitivity: @100kbps-97.5dBm 
 *  Range: 100 meters maximum, open  filed
 * Default Frequency: 916MHz (Different  country with different frequency)  
 
-#### **3.2.5 Lte Cat4**
+#### 3.2 5 Lte Cat4
 
 *  4GFDD-LTEB1/B3/B7/B8/B20 (2100/1800/2600/900/800MHz)
 
@@ -175,11 +175,11 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 
 * 3G: DC-HSPA+/HSPA+/HSPA/UMTS B1/B8 (2100/900MHz)
 
-#### **3.2.6 Ethernet**
+#### 3.2 6 Ethernet
 
 * 10/100/1000Mbps
 
-## 4.  Software Feature
+## 4. Software Feature
 
 | Quality of Service  | Prioritizes network traffic by device or   application       |
 | :------------------ | ------------------------------------------------------------ |
@@ -196,7 +196,7 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 | Guest   Network     | 2.4GHz   guest network x 1, 5GHz guest network x 1           |
 | IPSec   VPN         | Supports   up to 10 IPSec VPN tunnels                        |
 
-## **5. QA Requirement**
+## 5. QA Requirement
 
 | Information Description |  Standard(Yes) Custom(No)  |
 | :---------------------: | :------------------------: |

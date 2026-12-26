@@ -16,12 +16,12 @@ tags:
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-2.png)
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-3.png)
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![](/img/block-diagrams/dsgw-091-block-diagram.svg)
 
 
 ## Resources of DSGW-091 RK3308 Gateway
-#### Basic Documents 
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-091-rk3308-gateway/specification">Specification</a>
@@ -29,7 +29,7 @@ tags:
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-091-rk3308-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Core Development | Resources |
 |-----|-----|

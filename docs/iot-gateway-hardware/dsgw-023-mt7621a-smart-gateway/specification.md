@@ -75,7 +75,7 @@ DSGW-023 smart router gateway also can be a IoT gateway, it can support ZigBee, 
 ### 3.2 Performance Requirement
 
 
-#### 3.2.1 Wireless Feature
+#### 3.2 1 Wireless Feature
 
 | Category | Specification |
 | --- | --- |

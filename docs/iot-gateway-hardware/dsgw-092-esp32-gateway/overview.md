@@ -12,7 +12,7 @@ tags:
 ---
 
 
-## DSGW-092 ESP32 Gateway Intro  
+## DSGW-092 ESP32 Gateway Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSGW-092-front.jpg.webp" alt="DSGW-092 ESP32 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -32,12 +32,12 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-090-package-list.jpg.webp" alt="Packaging List of DSGW-092 ESP32 Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Hardware Block Diagram  
+### Hardware Block Diagram
 ![Hardware Block Diagram of DSGW-092 ESP32 Gateway board](/img/block-diagrams/dsgw-092-block-diagram.svg) 
 
 
 ### Resources of DSGW-092 ESP32 Gateway
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-092-esp32-gateway/specification">Specification</a>
@@ -46,7 +46,7 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-092-esp32-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Core Development | Resources |
 |-----|-----|

@@ -4,7 +4,7 @@ title: DSOM-050R Rockchip RK3308 System on Module
 ---  
 
 
-# DSOM-050R Rockchip RK3308 SoM  
+# DSOM-050R Rockchip RK3308 SoM
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-050-RK3308.png.webp" alt="DSOM-050R RK3308 SoM" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -23,7 +23,7 @@ DSOM-050R ARM SoM adopts Rockchip RK3308B processor, integrated with high-perfor
 
 - DSOM-050R ARM Cortex A35 system on module can run ROS, and Buildroot OSs. It’s size in about 40.2mm* 45mm. It includes a Quad-core Cortex-A53 CPU with up to 1.3GHz 64-bit processor, and an integrated high-performance CODEC adn Hardware VAD, a 4GB/8GB optional eMMC 5.1, a DDR3 RAM (256MB/512MB), an isolated DC/AC converters to support dynamic frequency scaling, and a 136-PIN, 1.2mm-Pitch stamp hole. This RK3308 SoM’s operation temperature is -10-60°C.
 
-## Blcok Diagram  
+## Blcok Diagram
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/rk3308b-dimension.png.webp" alt="Main Chip of DSOM-050R RK3308 SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
@@ -31,7 +31,7 @@ DSOM-050R ARM SoM adopts Rockchip RK3308B processor, integrated with high-perfor
 </div>
 
 ## Resources
-### Basic Documents  
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/rk3308-som/specification">Specification</a>
@@ -40,7 +40,7 @@ DSOM-050R ARM SoM adopts Rockchip RK3308B processor, integrated with high-perfor
   <a href="https://wiki.dusuniot.com/system_on_modules/rk3308-som/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Coreboard Development | Resources |
 |-----|-----|

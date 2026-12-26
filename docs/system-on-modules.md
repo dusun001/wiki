@@ -12,12 +12,12 @@ tags:
 ---
 
 
-## System on Modules  
+## System on Modules
 Dusun IoT's SoM (System on Modules) leverages high-performance processors based on ARM architecture, offering a reliable and cost-effective solution for embedded system development. By extending the functionality of the baseboard, users can swiftly implement research and production projects with ease.  
 
 ![Dusun IoT SoM Development Resources](https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-som-development-resources.jpg)
 
-### Choose Your SoMs for Development  
+### Choose Your SoMs for Development
 Our SoM features a ready-to-use, plug-and-play platform that empowers developers to concentrate on their core applications. With this streamlined approach, they can drive innovation and accelerate time-to-market for their groundbreaking products. By eliminating the complexities of hardware development, our SoM enables developers to focus on their areas of expertise and deliver cutting-edge solutions faster than ever before. Start exploring now!  
 
 <div class="iot-list">

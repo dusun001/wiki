@@ -13,12 +13,12 @@
 
 ## 1. Product Introduction
 
-### 1.1. Purpose and Description
+### 1.1 Purpose and Description
 The DSGW-380 is an edge computing gateway designed for AI applications based on the RK3588 chip. This chip features an integrated CPU consisting of a quad-core Cortex-A76 alongside a quad-core Cortex-A55 and is further enhanced by a NEON coprocessor. The gateway is also equipped with an NPU (Neural Processing Unit) capable of hybrid operations with INT4, INT8, INT16, and FP16 and offers a computing capacity of up to 6 TOPS. In addition, the DSGW-380 is highly compatible with various neural network models, supporting a range of frameworks such as TensorFlow, MXNet, PyTorch, and Caffe. 
 
 The rugged design with aluminum alloy structure, active fan cooling, rich I/O interfaces, and stable performance make the DSGW-380 highly suitable for various applications. These include robotics, autonomous delivery vehicles, low-altitude security, intelligent detection systems, and smart infrastructure. It is the optimal choice for implementing AI computing capabilities at the edge in deep learning scenarios.
 
-### 1.2. Product Feature Summary 
+### 1.2 Product Feature Summary
 - Supports 5G, 4G LTE CAT4 and CAT1
 - Supports Wi-Fi 6 (IEEE 802.11ax)
 - Offers powerful computing performance, providing high-performance processing resources for AI edge computing
@@ -30,20 +30,20 @@ The rugged design with aluminum alloy structure, active fan cooling, rich I/O in
 - Supports IoT wireless protocols, including BLE 5.2 and LoRaWAN
 - Featuring a fully industrial design, making it rugged and ready for harsh conditions
   
-### 1.3. Hardware Block Diagram
+### 1.3 Hardware Block Diagram
 ![](/img/block-diagrams/dsgw-380-block-diagram.svg)
 
-## 2. Mechanical Requirement 
+## 2. Mechanical Requirement
 
-### 2.1. Drawing and Dimension
+### 2.1 Drawing and Dimension
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403070936749.png)
 
-### 2.2. Interface
+### 2.2 Interface
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403070941479.png)
 
 ## 3. Specification
 
-### 3.1. Technical Specification
+### 3.1 Technical Specification
 | **Parameter** | **Specification** |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |     CPU                        |     RK3588 Quad-core ARM Cortex-A76   and Quad-core ARM Cortex-A55                                                                                                                                                                             |
@@ -70,7 +70,7 @@ The rugged design with aluminum alloy structure, active fan cooling, rich I/O in
 |     Operating   Temperature    |     -25℃~75℃                                                                                                                                                                                                                                   |
 |     Ambient   Humidity         |     5~95%                                                                                                                                                                                                                                      |
 
-### 3.2. Performance Requirement
+### 3.2 Performance Requirement
 <!--<table>
 <thead>
   <tr>

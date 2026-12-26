@@ -36,15 +36,15 @@ Approvals
 
  
 
-## 1.  Product Description
+## 1. Product Description
 
-### 1.1.  Product Overview and Scope
+### 1.1 Product Overview and Scope
 
 The i. MX8M Mini Core board uses the NXP quad-core Cortex-A53 processor with a high-performance frequency of 1.8GHz and one Cortex-M4 CPU operating up to 400 MHz. NXP's i The MX 8M Mini application processor has excellent media capabilities, suitable for rich media consumers and embedded industrial applications.
 
 The DSOM-170N Core Board offers a wide range of development documents and software resources that are both free and open-source. This convenience enables developers to enhance their efficiency and shorten the development cycle.
 
-### 1.2.  Features
+### 1.2 Features
 
 l Featuring a compact form factor and sufficient GPIO interfaces
 
@@ -64,7 +64,7 @@ l Leads out 200 PIN pins, including almost all CPU pins.
 
 l RoHS certified
 
-### 1.3.  Application
+### 1.3 Application
 
 l Camera video monitoring
 
@@ -82,13 +82,13 @@ l home appliance system control
 
 l sound amplification device system
 
-## 2.  System Block Diagram
+## 2. System Block Diagram
 
-### 2.1.  Main Chip Block Diagram
+### 2.1 Main Chip Block Diagram
 
 ![img](/img/block-diagrams/dsom-070n-block-diagram.svg)
 
-### 2.2.  Core Board Compatible CPU Model
+### 2.2 Core Board Compatible CPU Model
 
 The compatible CPU models of the core board are shown in the table below, and our company has chosen the model of MIMX8MM6CVTKZAA.
 
@@ -138,7 +138,7 @@ The compatible CPU models of the core board are shown in the table below, and ou
 | Barometric Pressure                 | 76Kpa  ~106Kpa                                               |
 | Size                                | 60mm×49mm x 1.2mm                                            |
 
-## 3.  Basic Parameters and Interfaces
+## 3. Basic Parameters and Interfaces
 
 
 
@@ -191,7 +191,7 @@ Note: The parameters in the table are hardware design or CPU theoretical values.
 
  
 
-## 4.  Pin Definition
+## 4. Pin Definition
 
      ![图层 1](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image004.gif)
 
@@ -201,13 +201,13 @@ Note: The parameters in the table are hardware design or CPU theoretical values.
 
 **Buttom Side Coreboard**
 
-### 4.1.  Schematic diagram of core board pins
+### 4.1 Schematic diagram of core board pins
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image008.jpg)
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image010.jpg)
 
-### 4.2.  Function Description of core board pins
+### 4.2 Function Description of core board pins
 
 
 
@@ -433,9 +433,9 @@ Signal name  ——Description of Core Board Pin Signal Names
 
  Default function —— All pin functions of the core board are specified in the "default functions" in the table below. If you have any questions, please contact our sales or technical support in a timely manner.
 
-## 5.  Electrical Parameters
+## 5. Electrical Parameters
 
-### 5.1.  Absolute Electrical Parameters
+### 5.1 Absolute Electrical Parameters
 
 
 
@@ -449,7 +449,7 @@ Signal name  ——Description of Core Board Pin Signal Names
 
  
 
-### 5.2.  Normal working parameters
+### 5.2 Normal working parameters
 
 
 
@@ -463,7 +463,7 @@ Signal name  ——Description of Core Board Pin Signal Names
 
  
 
-### 5.3.  Power Consumption parameters
+### 5.3 Power Consumption parameters
 
 
 
@@ -476,11 +476,11 @@ Signal name  ——Description of Core Board Pin Signal Names
 
  
 
-## 6.  Hardware Design Guidelines
+## 6. Hardware Design Guidelines
 
 The "Signal Name" column defaults to the core board pin name.
 
-### 6.1.  Power Pins
+### 6.1 Power Pins
 
 
 
@@ -495,7 +495,7 @@ The "Signal Name" column defaults to the core board pin name.
 
 The core board uses VDD_ Powered by 5V, the PMIC power management chip generates multiple different voltages to meet the power supply of modules such as MPU, DDR4, Flash, etc. The complete PMIC model is BD71847MWV.
 
-### 6.2.  Reset and ON/OFF Control Pins
+### 6.2 Reset and ON/OFF Control Pins
 
 The core board provides two dedicated pins, NRST reset and ON/OFF, which have different functions. It is recommended to connect both pins for different purposes.
 
@@ -506,7 +506,7 @@ The core board provides two dedicated pins, NRST reset and ON/OFF, which have di
 | SYS_nRST    | I    | POR power-off reset  pin. RC reset circuit or hardware watchdog reset chip can be used. | J2.29      |
 | ON/OFF      | I    | Usually  an external button is attached.  After the first power on startup, press the button  to automatically shut down the system. Press this button again to turn it on.  When  the system is in sleep, pressing this button will wake up the system. | J1.41      |
 
-### 6.3.  Boot Control Pins
+### 6.3 Boot Control Pins
 
 ① BOOT mode set
 
@@ -572,7 +572,7 @@ Note: The pull-up voltage of the BOOT signal is determined by the VDD of the cor
 
  
 
-### 6.4.  USB Data/Control Pins
+### 6.4 USB Data/Control Pins
 
 The core board provides two high-speed USB2.0 OTG controllers, supporting HOST and Device modes. USB1 can serve as the port for downloading programs.
 
@@ -625,7 +625,7 @@ All USB data cables require a 90 Ω differential impedance;
 
  
 
-### 6.5.  SPI Interface Control Pins
+### 6.5 SPI Interface Control Pins
 
 The core board supports up to 3 SPI controllers and supports master/slave mode. SPI signals include SPI_ CLK, SPI_ MOSI and SPI_ When designing MISO, it is necessary to first confirm the relationship between the master and slave devices, and then confirm the direction of MOSI and MISO signals. If you want to use more SPI interfaces, please consult the chip manual or use the Configuration Tools for i.MX software for configuration, and modify the pin configuration in the driver.
 
@@ -712,7 +712,7 @@ When using, it is necessary to connect the interface to an external audio codec,
 
 
 
-### 6.6.  UART Interface Control Pins
+### 6.6 UART Interface Control Pins
 
 The core board has up to 4 asynchronous serial ports. The core board is configured with 4 serial ports by default, among which UART1 has flow control (RTS and CTS signals) function.
 
@@ -759,7 +759,7 @@ The core board has up to 4 asynchronous serial ports. The core board is configur
 
  
 
-### 6.7.  I2C Interface Control Pins
+### 6.7 I2C Interface Control Pins
 
 The i.MX8M Mini supports a maximum of 4 I2C buses, where I2C1 is used to connect the core board PMIC power management chip, and I2C1 is not connected to the core board interface. Therefore, the core board supports a maximum of 3 I2C buses.power management chip, and I2C1 is not connected to the core board interface. Therefore, the core board supports a maximum of 3 I2C buses.
 
@@ -798,7 +798,7 @@ The i.MX8M Mini supports a maximum of 4 I2C buses, where I2C1 is used to connect
 
  
 
-### 6.8.   Ethernet Interface Control Pins
+### 6.8 Ethernet Interface Control Pins
 
 The bus power monitoring signal core board is designed with an Ethernet PHY circuit, supporting 10/100/1000M adaptive mode. When users design the motherboard circuit, they only need to design the transformer isolation circuit and the RJ45 circuit.
 
@@ -824,7 +824,7 @@ The bus power monitoring signal core board is designed with an Ethernet PHY circ
 
  
 
-### 6.9.  MIPI CSI Interface Control Pins
+### 6.9 MIPI CSI Interface Control Pins
 
 The core board supports one CSI interface. Used for external camera input signals, 4 lane MIPI interface.
 
@@ -849,7 +849,7 @@ The core board supports one CSI interface. Used for external camera input signal
 
 
 
-### 6.10.  MIPI DSI Interface Control Pins
+### 6.10 MIPI DSI Interface Control Pins
 
 The core board supports 1 MIPI 4 lane DSI display output interface and supports a maximum resolution of 1080p60.
 
@@ -899,7 +899,7 @@ Differential wiring impedance requirement of 100 ohms;
 
  
 
-### 6.11.  PCIE Interface Control Pins
+### 6.11 PCIE Interface Control Pins
 
 The core board supports 1 lane PCIE 2.0 interface.
 
@@ -921,7 +921,7 @@ The core board supports 1 lane PCIE 2.0 interface.
 
  
 
-### 6.12.    SDIO Interface Control Pins
+### 6.12 SDIO Interface Control Pins
 
 The core board is equipped with three uSDHC interfaces. And introduced two SDIO interfaces, uSDHC1 and uSDHC2. Both uSDHC interfaces support being used as the corresponding interfaces for booting devices. USDHC2 is commonly used to design Micro SD cards, while uSDHC1 can be used to design communication interfaces between modules with SDIO interfaces.
 
@@ -957,7 +957,7 @@ The core board is equipped with three uSDHC interfaces. And introduced two SDIO 
 
  
 
-### 6.13.    SPDIF Interface Control Pins
+### 6.13 SPDIF Interface Control Pins
 
 
 
@@ -969,7 +969,7 @@ The core board is equipped with three uSDHC interfaces. And introduced two SDIO 
 
  
 
-### 6.14.    Clock output Interface Pins
+### 6.14 Clock output Interface Pins
 
 
 
@@ -979,7 +979,7 @@ The core board is equipped with three uSDHC interfaces. And introduced two SDIO 
 
 
 
-## 7.  Product Dimensions
+## 7. Product Dimensions
 
  
 
@@ -1023,7 +1023,7 @@ Users can refer to the development board design and use M2.5, L=5mm patch nuts o
 
  
 
-## 8.  The Methods of Coreboard Thermal Control 
+## 8. The Methods of Coreboard Thermal Control
 
 There is a generic thermal system driver framework in the Linux kernel that defines a number of temperature control strategies.The i.MX8M Mini chip has a T-sensor that detects the chip's internal temperature and uses the Power_allocator strategy by default. When the junction temperature of the chip reaches 105 degrees, the chip will activate reset protection to prevent damage to itself.
 
@@ -1031,9 +1031,9 @@ Note: Please take appropriate heat dissipation measures based on your applicatio
 
  
 
-## 9.  Production Guide
+## 9. Production Guide
 
-### 9.1.  SMT process
+### 9.1 SMT process
 
 Select modules that can be SMT or in-line packaged according to the customer's PCB design scheme. If the board is designed for SMT packaging, use SMT-packaged modules. If the board is designed for in-line assembly, use in-line assembly. Modules must be soldered within 24 hours of unpacking. If not, place them in a dry cabinet with a relative humidity of no more than 10% or re-pack them in a vacuum and record the exposure time (total exposure time must not exceed 168 hours).
 
@@ -1057,13 +1057,13 @@ l Antistatic high-temperature trays
 
 l Antistatic and high-temperature gloves
 
-### 9.2.  Module storage conditions:
+### 9.2 Module storage conditions:
 
 Moisture-proof bags must be stored at a temperature <40°C and humidity <90% RH. Dry-packed products have a shelf life of 12 months from the date of sealing of the package—sealed packaging with a humidity indicator card.
 
 ![ZS3L Module Datasheet](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image018.jpg)
 
-### 9.3.  Baking is required when:
+### 9.3 Baking is required when:
 
 The vacuum bag is found to be broken before unpacking.
 
@@ -1089,15 +1089,15 @@ If the exposure time after baking is greater than 168 hours and not used up, bak
 
 If the exposure time is more than 168 hours without baking, it is not recommended to use the reflow soldering process to solder this batch of modules. The modules are class 3 moisture-sensitive devices and may become damp when the exposure time is exceeded. This may lead to device failure or poor soldering when high-temperature soldering is carried out.
 
-### 9.4.  ESD
+### 9.4 ESD
 
 Please protect the module from electrostatic discharge (ESD) during the entire production process.
 
-### 9.5.  Conformity
+### 9.5 Conformity
 
 To ensure product qualification rates, it is recommended to use SPI and AOI test equipment to monitor solder paste printing and placement quality.
 
-### 9.6.  Recommended Furnace Temperature Profile
+### 9.6 Recommended Furnace Temperature Profile
 
 Please follow the reflow profile for SMT placement with a peak temperature of 245°C. The reflow temperature profile is shown below using the SAC305 alloy solder paste.
 
@@ -1123,7 +1123,7 @@ H: the slope of temperature reduction: 1-4°C/s
 
 Note: above-recommended curves are based on SAC305 alloy solder paste as an example. Please set the recommended oven temperature curve for other alloy solder pastes according to the solder paste specification.
 
-### 9.7.  Storage
+### 9.7 Storage
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image022.jpg)
 
@@ -1177,7 +1177,7 @@ Note: above-recommended curves are based on SAC305 alloy solder paste as an exam
 
  
 
-### 9.8.  Order Information
+### 9.8 Order Information
 
 
 

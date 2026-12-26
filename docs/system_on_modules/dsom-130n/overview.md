@@ -3,7 +3,7 @@ description: The DSOM-130N NXP i.MX 8M Plus SoM (System on Module) is a powerful
 title: DSOM-130N NXP i.MX 8m plus SoM System on Module
 ---
 
-## DSOM-130N i.MX8M Plus SoM  
+## DSOM-130N i.MX8M Plus SoM
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/dsom-130n-nxp-imx8m-plus.jpg)
 
@@ -22,13 +22,13 @@ The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring e
 - **Rich and High Speed Communication Interfaces**: The DSOM-130N NXP iMX8M Plus SoM comes with a plethora of I/O interfaces including multiple USB ports (USB 3.1 Gen 1), Ethernet, PCIe, and various serial interfaces such as I2C, SPI, and UART. These interfaces ensure seamless connectivity and integration with a wide range of peripherals. 
 - **High Reliability & Low Power Design for Industrial Application**:Designed for industrial applications, the DSOM-130N NXP iMX8M Plus SoM boasts a high reliability with an operating temperature range of -40°C to +85°C, making it suitable for harsh environments. The module is optimized for low power consumption, ensuring efficient operation that is crucial for battery-powered and energy-sensitive applications. 
 
-### Blcok Diagram  
+### Blcok Diagram
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/20240817105759.png)
 
 
 ### Resources
-#### Basic Documents  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/specification">Specification</a>
@@ -37,7 +37,7 @@ The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring e
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Coreboard Development | Resources |
 |-----|-----|

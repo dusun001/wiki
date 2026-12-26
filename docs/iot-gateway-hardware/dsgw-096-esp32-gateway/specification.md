@@ -11,11 +11,11 @@
 
 ## 1. Product Description
 
-### 1.1. Purpose and Description
+### 1.1 Purpose and Description
 
 DSGW-096, based on ESP32, is designed for smart home systems, the intelligent security industry, and pension service applications. It supports multiple protocols, including Bluetooth 5.2(OR Zigbee 3.0), and Wi-Fi 2.4G, making it an ideal choice for IoT applications requiring the integration of a wide variety of devices and sensors. For example, it can collect data from various end devices (such as Bluetooth smart locks, Zigbee sensors, or medical sensors).
 
-### 1.2. Product Feature Summary
+### 1.2 Product Feature Summary
 
 - Processor: ESP32
 - OS: FreeRTOS
@@ -24,19 +24,19 @@ DSGW-096, based on ESP32, is designed for smart home systems, the intelligent se
 - Supports Wi-Fi2.4, Zigbee 3.0, OR Bluetooth 5.2
 - One WAN/LAN 100Mbps variable network port
 
-### 1.3. Hardware Block Diagram
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-096-block-diagram.svg)
 
 ## 2. Mechanical Requirement
 
-### 2.1. Drawings
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-096/2.png)
 
 ## 3. Specification
 
-### 3.1. Technical Specification
+### 3.1 Technical Specification
 
 | **Category** | **Specifications** |
 | --- | --- |

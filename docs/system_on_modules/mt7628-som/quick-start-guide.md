@@ -127,7 +127,7 @@ drwxr-xr-x 3 au au 4.0K Apr 18 15:13 packages
 
 ### 5.1 Firmware Upgrade
 
-#### 5.1.2 Uboot Web Upgrade
+#### 5.1 2 Uboot Web Upgrade
 
 - Press n when power on or reset use serial login  
 
@@ -141,7 +141,7 @@ drwxr-xr-x 3 au au 4.0K Apr 18 15:13 packages
 
 ![image-20240108201344872](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108201344872.png)
 
-#### 5.1.3 System Command Upgrade
+#### 5.1 3 System Command Upgrade
 
 - use scp or winscp tool to put the fw.bin to the board’s tmp
 

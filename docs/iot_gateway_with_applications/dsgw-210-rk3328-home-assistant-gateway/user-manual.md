@@ -45,7 +45,7 @@ DSGW-210-HA is Home Assistant gateway with multiple protocol. It provides reliab
 
  
 
-## 2.  How To Use
+## 2. How To Use
 
 ### 2.1 Preparation before start
 
@@ -144,7 +144,7 @@ Click "supervisor" to select the desired integration, if not, you can search.
 
  
 
-### 3.7 Add ZHA for zigbee management 
+### 3.7 Add ZHA for zigbee management
 
 a) Click **+ADD INTEGRATION**
 
@@ -196,7 +196,7 @@ k) The detailed inform for sensors can be checked as well
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/HA/3-7-11.png)
 
-### 3.8 Add Z-Wave JS for zwave management 
+### 3.8 Add Z-Wave JS for zwave management
 
 a) Select Addon in HA 
 

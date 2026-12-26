@@ -4,7 +4,7 @@ title: DSOM-010R Rockchip RK3328 SoM System on Module
 ---  
 
 
-# DSOM-010R Rockchip RK3328 SoM  
+# DSOM-010R Rockchip RK3328 SoM
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-010R.jpg.webp" alt="DSOM-010R RK3328 SoM" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -23,7 +23,7 @@ DSOM-010R RK3328 SoM is designed based on Rockchip RK3328 processor, supports ri
 
 - **Rich Interfaces**: DSOM-010R ARM system on module has rich exploitable interfaces including 1 HDMI, 1 CVBS, 3 uart, 2 I2C, 1 I2S, 1 SPI, 2 USB 2.0, 1 USB 3.0, 1 TF and 1 ADC interfaces, as well as integrated GMAC Ethernet controller for 2 Gigabit RJ45 port. It can be used in applications like IoT gateway, robotic, face recognition, smart display and video surveillance.  
 
-## Blcok Diagram  
+## Blcok Diagram
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-010R-1.jpg.webp" alt="Main Chip of DSOM-010R RK3328 SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
@@ -31,7 +31,7 @@ DSOM-010R RK3328 SoM is designed based on Rockchip RK3328 processor, supports ri
 </div>
 
 ## Resources
-### Basic Documents  
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/rk3328-som/specification">Specification</a>
@@ -40,7 +40,7 @@ DSOM-010R RK3328 SoM is designed based on Rockchip RK3328 processor, supports ri
   <a href="https://wiki.dusuniot.com/system_on_modules/rk3328-som/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Coreboard Development | Resources |
 |-----|-----|

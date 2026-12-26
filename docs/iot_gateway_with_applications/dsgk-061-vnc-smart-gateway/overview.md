@@ -19,7 +19,7 @@ tags:
 ---
 
 
-# DSGK-061 **Smart VNC Edge Computing Box** Intro
+# DSGK-061 Smart VNC Edge Computing Box Intro
 
 
 
@@ -32,7 +32,7 @@ DSGK-061 is an Intelligent control gateway, and its application is control of fi
 
 ***
 
-## Features  
+## Features
 
 
 
@@ -44,13 +44,13 @@ DSGK-061 is an Intelligent control gateway, and its application is control of fi
 
 ***
 
-## Dimension 
+## Dimension
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/20240802145247.png)
 
 
-## Resources  
-### Basic Documents  
+## Resources
+### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgk-061-vnc-smart-gateway/specification">Specification</a>
@@ -58,7 +58,7 @@ DSGK-061 is an Intelligent control gateway, and its application is control of fi
 </div>
 
 
-### Other Documents That May Help You  
+### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

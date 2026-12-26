@@ -146,7 +146,7 @@ drwxr-xr-x 2 au au 12K Sep 2 14:58 packages
 
 ### 5.1 Firmware Upgrade
 
-#### 5.1.1 Uboot Web Upgrade
+#### 5.1 1 Uboot Web Upgrade
 
 - Press and hold the small button on the gateway to power on.
 
@@ -160,7 +160,7 @@ drwxr-xr-x 2 au au 12K Sep 2 14:58 packages
 
 ![image-20240106141335258](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106141335258.png)
 
-#### 5.1.3 System Web Upgrade
+#### 5.1 3 System Web Upgrade
 
 - Browser input gateway IP address, account root, password root  
 
@@ -178,7 +178,7 @@ drwxr-xr-x 2 au au 12K Sep 2 14:58 packages
 
 ![image-20240106141426123](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106141426123.png)
 
-#### 5.1.4 System Command Upgrade
+#### 5.1 4 System Command Upgrade
 
 - use scp or winscp tool to put the fw.bin to the board’s tmp
 
@@ -454,21 +454,21 @@ root@DSGW090:~# /tmp/tools/test.sh
 
 This board has three leds can be controlled by software, they are pwrled, zigbee, errled
 
-#### 9.1.1 on led
+#### 9.1 1 on led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 1 > /sys/class/leds/pwrled/brightness
 ```
 
-#### 9.1.2 off led
+#### 9.1 2 off led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 0 > /sys/class/leds/pwrled/brightness
 ```
 
-#### 9.1.3 blink led
+#### 9.1 3 blink led
 
 ```
 echo timer > /sys/class/leds/pwrled/trigger

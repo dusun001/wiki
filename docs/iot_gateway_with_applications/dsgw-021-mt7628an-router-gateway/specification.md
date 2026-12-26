@@ -1,4 +1,4 @@
-# **DSGW-021 LTE Cat4 Router Gateway**
+# DSGW-021 LTE Cat4 Router Gateway
 
 <div style={{textAlign: 'center'}}>
 
@@ -6,7 +6,7 @@
 
 </div>
 
-### **Model List**
+### Model List
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -28,9 +28,9 @@
 | DSGW-021-1       | ●             | ●        |         |        |        |
 | DSGW-021-4       | ●             | ●        |         |        | ●      |
 
-## **1. Product Introduction**
+## 1. Product Introduction
 
-### **1.1 Purpose and Description**
+### 1.1 Purpose and Description
 
 The DSGW-021 LTE Cat4 Router Gateway is designed for IoT Gateway developers and complies with the latest IEEE 802.11ac Wi-Fi standard. It delivers consistent high-speed data transmission for multiple devices simultaneously. 
 
@@ -38,7 +38,7 @@ With its dual-band design, it facilitates versatile and stable wireless connecti
 
 Further, with pre-integrated, comprehensive, and fully documented out-of-the-box guidance and support, developers can create a custom firmware, starting from the lowest layer of the hardware
 
-### **1.2  Product Feature Summary**
+### 1.2 Product Feature Summary
 
 * **4G CAT4 Network**: shares internet access with up to 64 Wi-Fi devices and enjoys download speeds of up to 150 Mbps.
 
@@ -52,23 +52,23 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 * **Supports multiple Protocols:** BLE5.2, Zigbee3.0.
 
-### **1.3  Hardware Block Diagram**
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-021-block-diagram.svg)
 
-## **2.  Mechanical Requirement**
+## 2. Mechanical Requirement
 
-### **2.1.  Drawings**
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/draw.png)
 
-### **2.2. Interface and Dimensions**
+### 2.2 Interface and Dimensions
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/dimen.jpg)
 
-## **3. Specification**
+## 3. Specification
 
-### **3.1 Technical Specification**
+### 3.1 Technical Specification
 
 |      **Category**      | **Specifications**                                           |
 | :--------------------: | ------------------------------------------------------------ |
@@ -90,9 +90,9 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 |    Storage Humidity    | 5%~90% non-condensing                                        |
 |       IP Rating        | IP 22                                                        |
 
-### **3.2 Communication Performance**
+### 3.2 Communication Performance
 
-#### **3.2.1 Wi-Fi Performance**
+#### 3.2 1 Wi-Fi Performance
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -151,7 +151,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-#### **3.2.2 ZigBee Performance**
+#### 3.2 2 ZigBee Performance
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -164,7 +164,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-#### **3.2.3 Bluetooth Performance(EFR32MG21)**
+#### 3.2 3 Bluetooth Performance(EFR32MG21)
 
 * TX Power: 19.5dBm
 
@@ -186,7 +186,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 * Modulation: GFSK
 
-#### **3.2.3 Bluetooth Performance(NRF52840)**
+#### 3.2 3 Bluetooth Performance(NRF52840)
 
 * TX Power: 10dBm
 
@@ -208,11 +208,11 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 * Modulation: GFSK
 
-#### **3.2.4 Data**
+#### 3.2 4 Data
 
   Max.  150Mbps downlink / 50Mbps Uplink Under LTE  
 
-### **3.3 Software Feature**
+### 3.3 Software Feature
 
 | Quality of Service | Prioritizes network traffic by   device or application       |
 | ------------------ | ------------------------------------------------------------ |
@@ -229,65 +229,65 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 | Guest Network      | 2.4GHz guest network x 1, 5GHz   guest network x 1           |
 | IPSec VPN          | Supports up to 10 IPSec VPN   tunnels                        |
 
-## **4. Web Management**
+## 4. Web Management
 
-### **4.1 Login**
+### 4.1 Login
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/login.jpg)
 
-### **4.2  Modify the Password**
+### 4.2 Modify the Password
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/modify.jpg)
 
-### **4.3  Router Status**
+### 4.3 Router Status
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/router.jpg)
 
-### **4.4. Internet Setting**
+### 4.4 Internet Setting
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/internet.jpg)
 
-### **4.5. Wi-Fi Setting**
+### 4.5 Wi-Fi Setting
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/wifi.jpg)
 
-### **4.6. LAN Setting**
+### 4.6 LAN Setting
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/lan.jpg)
 
-### **4.7. Security Policy**
+### 4.7 Security Policy
 
-#### **4.7.1.   MAC Filter**
+#### 4.7.1 MAC Filter
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/MAC.jpg)
 
-#### **4.7.2. Domain Name Filter**
+#### 4.7.2 Domain Name Filter
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/domain.jpg)
 
-#### **4.7.3. DMZ**
+#### 4.7.3 DMZ
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/DMZ.jpg)
 
-## **4.8. Advanced Setting**
+## 4.8 Advanced Setting
 
-#### **4.8.1.   Firmware Update**
+#### 4.8.1 Firmware Update
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/firmware%20.jpg)
 
-#### **4.8.2.   Factory Setting**
+#### 4.8.2 Factory Setting
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/factory.jpg)
 
-## **5. Development**
+## 5. Development
 
-### 5.1. System Block Diagram
+### 5.1 System Block Diagram
 
 ![](/img/block-diagrams/dsgw-021-block-diagram.svg)
 
 Dusun provides an SDK that includes the OpenWRT system, drivers, and the wireless protocol stack.
 
-### **5.2. SDK Support**
+### 5.2 SDK Support
 
 | System  | Drivers  | Protocol  |
 | ------- | -------- | --------- |
@@ -300,14 +300,14 @@ Dusun provides an SDK that includes the OpenWRT system, drivers, and the wireles
 |         | Ethernet |           |
 |         | OTA      |           |
 
-### **5.3. Development Enviroment and Tool**
+### 5.3 Development Enviroment and Tool
 
 | Development   Environment | Linux                 |      |
 | ------------------------- | --------------------- | ---- |
 | Version                   | Chaos_calmer/15.05.1/ |      |
 | Development Tool          | Toolchain             |      |
 
-### **5.4. IoT Application Software**
+### 5.4 IoT Application Software
 
 Dusun develops IoT application software based on DSGW-021. If customers need this software, they can apply for and purchase it.
 
@@ -319,14 +319,14 @@ Dusun develops IoT application software based on DSGW-021. If customers need thi
 
 *  LUCI Page: Facilitates AP configuration, traffic detection, firewall settings, VPN configuration, APN settings, and IoT configuration
 
-### **5.5. How to Program**
+### 5.5 How to Program
 
 1. Customers can download the SDK from Dusun's Website.
 2. Build your compilation environment.
 3. Refer to the development document, "DSGW-021 SDK Quick Start Guide".
 4. Build firmware with your desired software functions.
 
-### **5.6. Software Feature**
+### 5.6 Software Feature
 
 Customers can implement the routing function on the gateway.
 

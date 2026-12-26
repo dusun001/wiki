@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-## 1.  Introduction
+## 1. Introduction
 
 Generally, unless the hardware is damaged, the development board will not change bricks. If there is an accident during the upgrade process ,bootloader breakdownCause that it cannot be upgraded again, you can still enter MaskRom mode to repair.
 
@@ -26,11 +26,11 @@ There are three startup modes
 - Loader Mode
 - MaskRom Mode
 
-#### 1.3.1 Normal Mode
+#### 1.3 1 Normal Mode
 
 Normal Mode is the normal startup process. Each component is loaded in turn and enters the system normally
 
-#### 1.3.2 Loader Mode
+#### 1.3 2 Loader Mode
 
 In the Loader mode, the bootloader will enter the upgrade status and wait for the host command for firmware upgrade. To enter the Loader mode, you must make the bootloader detect that the RECOVERY key is pressed and the USB is connected when starting.
 The method to put the device into upgrade mode is as follows: One way is to disconnect the power adapter
@@ -46,12 +46,12 @@ Another way is to connect the power adapter
 3. Briefly press the RESET key
 4. After about two seconds, release the RECOVERY key
 
-#### 1.3.3 MaskRom Mode
+#### 1.3 3 MaskRom Mode
 
 MaskRom mode is used for system repair when bootloader is damaged.
 Generally, you do not need to enter the MaskRom mode. Only if the bootloader verification fails (the IDB block cannot be read, or the bootloader is damaged), the BootRom code will enter the MaskRom mode. At this time, the BootRom code waits for the host to transfer the bootloader code through the USB interface, load and run it.
 
-## 2.  Upgrade firmware using USB cable
+## 2. Upgrade firmware using USB cable
 
 #### 2.1 Prepare firmware
 
@@ -69,7 +69,7 @@ Though the unified firmware unpacking/packaging tool, you can unpack the unified
 
 #### 2.2 Install the burning tool
 
-#### 2.2.1 Windows operating system
+#### 2.2 1 Windows operating system
 
 - Installing the RK USB drive
 
@@ -81,7 +81,7 @@ Download AndroidTool, decompress and run RKDevTool_ Release_ RKDevTool.exe in th
 
 ![image-20240108175349000](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-050R-RK3308/2-2-1-1.png)
 
-#### 2.2.2 Linux operating system
+#### 2.2 2 Linux operating system
 
 No need to install device driver under Linux
 
@@ -99,7 +99,7 @@ sudo chmod a+x /usr/local/bin/upgrade_tool
 
 #### 2.3 Enter upgrade mode
 
-#### 2.3.1 Loader Mode
+#### 2.3 1 Loader Mode
 
 - Enter Loader mode in hardware mode
 
@@ -147,13 +147,13 @@ DevNo=1 Vid=0x2207,Pid=0x330c,LocationID=106	Loader
 Found 1 rockusb,Select input DevNo,Rescan press <R>,Quit press <Q>:q
 ```
 
-#### 2.3.2 MaskRom mode
+#### 2.3 2 MaskRom mode
 
 For the method of entering MaskRom mode, please refer to 《MaskRom Mode》
 
 #### 2.4 Burn firmware
 
-#### 2.4.1 Windows operating system
+#### 2.4 1 Windows operating system
 
 - Burn and write unified firmware update.img
 
@@ -179,7 +179,7 @@ The steps to burn the partition image are as follows:
 
 ![image-20240108180433600](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-050R-RK3308/2-4-1-2.png)
 
-#### 2.4.2 Linux operating system
+#### 2.4 2 Linux operating system
 
 - Burn and write unified firmware update.img
 
@@ -219,7 +219,7 @@ If a Download Boot Failure occurs during the burning process, or an error occurs
 
 
 
-## 3.  Compile Environment Construction
+## 3. Compile Environment Construction
 
 This chapter describes the compilation process of the Linux SDK
 
@@ -248,7 +248,7 @@ https://drive.google.com/drive/folders/1pRhdL-2cj-9g_vcpqOaUS2ym1Er6Seo2?usp=dri
 
  
 
-## 4.  Compiling Debian Firmware
+## 4. Compiling Debian Firmware
 
 There are two ways to setup a build environment
 
@@ -342,7 +342,7 @@ Package the firmware, and the generated complete firmware will be saved to the r
 
 ### 4.7 Partition description
 
-#### 4.7.1 Partition table
+#### 4.7 1 Partition table
 
  The parameter.txt file contains the partition information of the firmware. Take parameter- ubuntu-fit.txt as an example:
 Path
@@ -371,7 +371,7 @@ uuid:rootfs=614e0000-0000-4b53-8000-1d28000054a9
 CMDLINE attribute is our focus. Take uboot as an
 example, 0x00001000@0x00002000 (uboot) 0x00001000 is the starting position of the uboot partition, 0x00002000 is the size of the partition, and so on
 
-#### 4.7.2 package-file
+#### 4.7 2 package-file
 
 The package-file file is used to determine the required partition image and image path when packaging firmware, and it needs to be consistent with the parameter.txt file.
 Path:
@@ -395,10 +395,10 @@ backup	RESERVED
 #recover-script recover-scrip
 ```
 
-## 5.  Firmware Program And Program
+## 5. Firmware Program And Program
 
-### 5.1 Firmware Program 
-#### 5.1.1 USB OTG 
+### 5.1 Firmware Program
+#### 5.1 1 USB OTG
 
 - Driver installation (burn mirror/ADB debugging) 
 
@@ -443,8 +443,8 @@ backup	RESERVED
 root@debian:~#  
 ```
 
-## 7.Application Layer Development 
-### 7.1 Ethernet 
+## 7. Application Layer Development
+### 7.1 Ethernet
 This board has one wan port eth0 work as dhcp 
 ```
 root@debian:~# ifconfig 
@@ -456,10 +456,10 @@ ether aa:c8:1b:79:bb:bb  txqueuelen 1000  (Ethernet)
         TX packets 717  bytes 153287 (149.6 KiB) 
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0         device interrupt 44   
 ```
-### 7.2 OTG 
+### 7.2 OTG
 The OTG used to program the board. See Section 5.1.1 
 
-### 7.3 I2C 
+### 7.3 I2C
 the board has two i2c bus 
 - i2cdetect 
 ```
@@ -497,7 +497,7 @@ f0: 00 00 43 19 06 21 05 04 23 80 80 80 80 00 03 00    ..C??!??#????.?.
 ```
 i2cget  -f -y 1 0x51 0x00 
 ```
-### 7.4 GPIO 
+### 7.4 GPIO
 - see the gpios used by kernel 
 ```
 root@linaro-alip:~# cat /sys/kernel/debug/gpio  
@@ -529,7 +529,7 @@ $ echo 1 > /sys/class/gpio/gpioN/value
 $ cho 0 > /sys/class/gpio/gpioN/value gpio in 
 $ cho in > /sys/class/gpio/gpioN/direction 
 ```
-### 7.5 UART 
+### 7.5 UART
 The board has one uart used by user ttyS 
 
 - install minicom 
@@ -546,11 +546,11 @@ $ minicom -s
 - Prees any key, it will receive any key in loopback mode 
 ![image-20240108180654228](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-050R-RK3308/7-5-5.png)
 
-### 7.6 RECOVERY 
+### 7.6 RECOVERY
 This Key Used to switch the board to MaskRom Mode. 
-### 7.7 Key RST 
+### 7.7 Key RST
 This Key used to reset the board. 
-### 7.8 wifi 
+### 7.8 wifi
 the board has one wifi mode ap6212 
 - ifconfig wlan0 
 - root@linaro-alip:~# ifconfig wlan0 
@@ -648,9 +648,9 @@ apt-get update; apt-get install udhcpc;  udhcpc -b -i wlan0 -q
 ```
 ![image-20240108180654228](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSOM-050R-RK3308/7-8-1.png)
 
-## 8.Kernel Development DTS Description 
+## 8. Kernel Development DTS Description
 This Gateway’s dts file is the rp-rk3308.dts 
-### 8.1 Ethernet 
+### 8.1 Ethernet
 ```
 &gmac2io { 
   phy-supply = <&vcc_phy>; 
@@ -678,7 +678,7 @@ assigned-clock-parents = <&cru SCLK_MAC2PHY_SRC>;
 status = "okay"; 
 }; 
 ```
-### 8.2 I2C 
+### 8.2 I2C
 ```
 &i2c1 { 
 status = "okay";         
@@ -689,7 +689,7 @@ status = "okay";
         }; 
 }; 
 ```
-### 8.3 UART 
+### 8.3 UART
 ```
 &uart0 {         
 status = "okay"; 
@@ -699,7 +699,7 @@ status = "okay";
  status = "okay"; 
 }; 
 ```
-### 8.4 wifi 
+### 8.4 wifi
 ```
 &sdio {   
 bus-width = <4>;   
@@ -717,7 +717,7 @@ supports-sdio;
   status = "okay"; 
 }; 
 ```
-### 8.5 sdcard 
+### 8.5 sdcard
 ```
 &sdmmc { 
 bus-width = <4>;   
@@ -734,5 +734,5 @@ supports-sd;
 }; 
 ```
 
-## 9.Others
+## 9. Others
 For more information, please visit official website.

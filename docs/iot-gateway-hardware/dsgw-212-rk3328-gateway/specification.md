@@ -27,12 +27,12 @@
 
 ## 1. Product Description
 
-### 1.1. Purpose and Description
+### 1.1 Purpose and Description
 
 The DSGW-212 is an IoT gateway featuring multiple protocols, Matter support, and edge computing capabilities. It ensures reliable connectivity for a broad array of wireless IoT devices and enables seamless interoperability across Matter-compatible smart home and IoT ecosystems. Its modular architecture allows the gateway to customize various features,delivering an off-the-shelf solution tailored to specific requirements. Available options include LTE, Bluetooth 5.2, Wi-Fi 2.4/5G, Ethernet, USB 2.0, Zigbee, Thread, Matter, and Li-ion battery backup.<br />
 The DSGW-212 IoT gateway offers versatile connectivity options, Matter-enabled interoperability, and edge computing capabilities, making it suitable for various applications across multiple fields. Key areas include smart homes, industrial IoT, agriculture, energy management, transportation, healthcare, smart cities, and retail. This flexibility allows the DSGW-212 to manage and integrate IoT devices, bridge different protocols, optimize  processes, monitor equipment, and improve efficiency across various scenarios, providing a comprehensive solution for diverse IoT applications.<br />
 
-### 1.2. Product Feature Summary
+### 1.2 Product Feature Summary
 
 - Support 5V USB type-c power supply
 - Support IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE 802.11b Protocol
@@ -42,19 +42,19 @@ The DSGW-212 IoT gateway offers versatile connectivity options, Matter-enabled i
 - One USB2.0 port
 - Backup Li-battery
 
-### 1.3. Hardware Block Diagram
+### 1.3 Hardware Block Diagram
 
 ![](/img/block-diagrams/dsgw-212-block-diagram.svg)
 
 ## 2. Mechanical Requirement
 
-### 2.1. Drawings
+### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/2.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/3.png)
 
-### 2.2. Interface and Dimension
+### 2.2 Interface and Dimension
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/4.png)
 
@@ -62,7 +62,7 @@ The DSGW-212 IoT gateway offers versatile connectivity options, Matter-enabled i
 
 ## 3. Specification
 
-### 3.1. Technical Specification
+### 3.1 Technical Specification
 
 | **Category** | **Specifications** |
 | --- | --- |

@@ -10,7 +10,7 @@ tags:
 - DSGW-210-HA Home Assistant Controller
 ---
 
-## DSGW-210 Home Assistant Hub & Controller  
+## DSGW-210 Home Assistant Hub & Controller
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSGW-210-F-1.jpg.webp" alt="DSGW-210 Home Assistant Hub & Controller" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -24,7 +24,7 @@ DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and c
 
 ***
 
-### Features  
+### Features
 
 <div style={{ textAlign: 'center' }}>
     <img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dsgw-210-home-assistant-hub-controller.jpg" alt="DSGW-014 PX30K Gateway" />
@@ -34,7 +34,7 @@ DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and c
 - **Easy Configuration**: Setting up devices is simplified as Home Assistant automatically scans the network for known devices and offers an easy setup process.  
 - **Local Control**: DSGW-210 can serve as a complete local Home Assistant Controller. It provides a user-friendly interface and allows for local control of smart home devices without relying on cloud connectivity. This local control offers enhanced security, increased reliability, and greater flexibility compared to many cloud-connected devices.   
 
-### Dimension and Packaging List  
+### Dimension and Packaging List
 <div style={{display: 'flex', justifyContent: 'center'}}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsgw-210-Dimension.png" alt="Sizes of DSGW-210 Home Assistant Hub & Controller" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/Package-List.jpg.webp" alt="Packages of DSGW-210 Home Assistant Hub & Controller" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
@@ -45,8 +45,8 @@ DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and c
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/Package-List.jpg.webp" alt="Packages of DSGW-210 Home Assistant Hub & Controller" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-### Resources of DSGW-210 Home Assistant Hub & Controller  
-#### Basic Documents  
+### Resources of DSGW-210 Home Assistant Hub & Controller
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-210-rk3328-home-assistant-gateway/specification">Specification</a>
@@ -55,7 +55,7 @@ DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and c
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-210-rk3328-home-assistant-gateway/faqs">FAQs</a> 
 </div>
 
-#### Other Documents That May Help You  
+#### Other Documents That May Help You
 
 | Firmware | Resources |
 |-----|-----|

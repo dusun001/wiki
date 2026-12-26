@@ -42,7 +42,7 @@ Use the upgrade tool, must first exe DriverInstall.exe in DriverAssitant_v4.91
 
  
 
-### 5.2  Go into Upgrade Mode by ADB Switch
+### 5.2 Go into Upgrade Mode by ADB Switch
 
 1. Connect the OTG port to the burning computer USB port, it's also act as POE power supply
 2. click ADB switch in AndroidTool
