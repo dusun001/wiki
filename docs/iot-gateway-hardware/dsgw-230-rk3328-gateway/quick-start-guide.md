@@ -26,8 +26,7 @@ eMMC: 8GB SDRAM: 2GB
 
 ### 2.2 Interface
 
- ![image-20240106115928755](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106115928755.png)
-
+![DSGW-230 Interface Layout](/img/diagrams/dsgw-230-interface-dimension.svg)
 
 
 ## 3 Target Setup

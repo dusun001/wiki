@@ -46,10 +46,7 @@ SDRAM: 8GB
 
 ### 2.2 Interface
 
- ![image-20240125130344280](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125130344280.png)
-
-![image-20240125130359342](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125130359342.png)            
-
+![DSGW-290 Interface Layout](/img/diagrams/dsgw-290-interface-dimension.svg)
 
 
 ## 3. Target Setup

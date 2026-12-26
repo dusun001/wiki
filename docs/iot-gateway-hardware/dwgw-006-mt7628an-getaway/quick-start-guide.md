@@ -18,13 +18,7 @@ Nor Flash: 32MB
 
 ### 2.2 Interface
 
- ![image-20240106165459280](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106165459280.png)
-
-![image-20240106165505369](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106165505369.png)
-
-![image-20240106165510714](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106165510714.png)
-
-![image-20240106165519203](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106165519203.png)
+![DSGW-006 Interface Layout](/img/diagrams/dsgw-006-interface-dimension.svg)
 
 
 ## 3. Target Setup

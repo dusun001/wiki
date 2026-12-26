@@ -197,25 +197,39 @@ code {
   color: var(--ifm-color-primary);
 }
 
-/* Compact reading proportions (click any image to zoom full-screen) + dark-mode glare softening */
+/* Compact reading proportions (click any image to zoom full-screen) + dark-mode glare softening
+   display: block + uniform left alignment prevents mid-sentence image breaks and center/left drift */
 .markdown img {
-  display: inline-block;
-  max-width: min(100%, 520px);
-  max-height: 320px;
+  display: block;
+  max-width: min(100%, 560px);
+  max-height: 340px;
   width: auto;
   height: auto;
   object-fit: contain;
   border-radius: 8px;
-  margin: 0.75rem 0;
+  margin: 0.85rem 0;
   border: 1px solid rgba(0, 0, 0, 0.06);
   cursor: zoom-in;
   transition: filter 0.2s ease, border-color 0.2s ease;
 }
 
-/* Stack side-by-side PCBA callout diagrams cleanly at crisp 640px width (zero overflow, 2x sharper text) */
+.markdown td img {
+  display: inline-block;
+  margin: 4px 0;
+}
+
+/* Override stray inline centering on product overview images so all content aligns to one left axis */
+.markdown div[style*="text-align"] img,
+.markdown p[style*="text-align"] img,
+.markdown .center img {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+/* Stack side-by-side PCBA callout diagrams cleanly left-aligned at crisp 640px width */
 .markdown div[style*="flex"] {
   flex-direction: column !important;
-  align-items: center;
+  align-items: flex-start;
   gap: 14px;
   max-width: 100%;
   overflow: hidden;

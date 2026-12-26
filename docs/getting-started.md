@@ -21,6 +21,7 @@ Greetings! You've stepping into the Dusun IoT Wiki Center, and we're here to gui
 ### Dusun IoT's Embedded System Hardware Portfolio
 
 [Dusun IoT](https://www.dusuniot.com/) is committed to delivering a diverse range of embedded hardware solutions, spanning from SoMs to pure IoT gateway hardware, and IoT gateways with integrated applications. Our extensive product portfolio is designed to cater to businesses of all types, diverse development capabilities, and varying levels of technical expertise.
+
 ![Dusun IoT embedded system hardware](https://www.dusuniot.com/wp-content/uploads/2023/10/dusuniot-embedded-system-hardware.jpg)
 
 #### 1. [IoT Gateway Hardware](https://wiki.dusuniot.com/iot-gateway-hardware)

@@ -19,8 +19,7 @@ eMMC: 16GB
 SDRAM: 2GB
 ### 2.2 Interface
 
-![DSGW-014-QSG-interface](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/014/DSGW-014-1.png)
-
+![DSGW-014 Interface Layout](/img/diagrams/dsgw-014-interface-dimension.svg)
 
 
 ## 3 Target Setup

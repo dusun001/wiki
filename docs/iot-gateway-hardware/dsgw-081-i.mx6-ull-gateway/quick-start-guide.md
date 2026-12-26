@@ -50,8 +50,7 @@ This section describes the gateway’s basic resource information and interfaces
 
 ### 2.2 Interface
 
-![image-20240106155127751](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106155127751.png)                               
-
+![DSGW-081 Interface Layout](/img/diagrams/dsgw-081-interface-dimension.svg)
 
 
 ## 3. Debug Setup

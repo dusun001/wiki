@@ -35,8 +35,7 @@ Base on the 4.4 Linux kernel, and leveraging existing open source software, simp
 
 ### 2.2 Interface
 
- ![image-20240106171425709](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171425709.png)
-
+![DSGW-380 Interface Layout](/img/diagrams/dsgw-380-interface-dimension.svg)
 
 
 ## 3. Target Setup

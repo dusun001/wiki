@@ -29,7 +29,8 @@ This section describes the gateway’s basic resource information and interfaces
 
 ### 2.2 Interface
 
-  ![image-20240105172143030](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-030/2-2-1.png)                   
+![DSGW-030 Interface Layout](/img/diagrams/dsgw-030-interface-dimension.svg)
+
 
 ## 3. Debug Setup
 

@@ -28,7 +28,9 @@ This section describes the gateway's basic resource information and interfaces.<
 
 
 ### 2.2 Interface
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/Debian12/debian12-1.png)
+
+![DSGW-210 Interface Layout](/img/diagrams/dsgw-210-interface-dimension.svg)
+
 
 ## 3. Debug Setup
 This section describes how to connect the gateway into your host computer and network to debug for development.<br />

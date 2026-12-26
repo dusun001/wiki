@@ -46,7 +46,7 @@ This section describes the gateway's basic resource information and interfaces.
 
 ### 2.2 Interface
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW512/DSGW-512-QSG-1.png)
+![DSGW-512 Interface Layout](/img/diagrams/dsgw-512-interface-dimension.svg)
 
 
 ## 3. Debug Setup

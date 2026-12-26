@@ -39,8 +39,8 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 ### Board of DSGW-290 RK3568 Gateway
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram-2-1.png" alt="Top of DSGW-290 RK3568 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram-1-1.png" alt="Bottom of DSGW-290 RK3568 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram-2-1-1024x561.png" alt="Top of DSGW-290 RK3568 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram-1-1-1024x490.png" alt="Bottom of DSGW-290 RK3568 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ### Hardware Block Diagram
