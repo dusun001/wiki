@@ -84,6 +84,53 @@
   line-height: 1.72;
 }
 
+/* Datasheet-grade Markdown Tables */
+.markdown table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 1.1rem 0 1.4rem;
+}
+
+.markdown table thead tr {
+  background-color: #f4f5f8;
+  border-bottom: 2px solid #d8dce4;
+}
+
+[data-theme='dark'] .markdown table thead tr {
+  background-color: #1f2128;
+  border-bottom: 2px solid #353842;
+}
+
+.markdown table th {
+  text-align: left;
+  font-size: 13.5px;
+  font-weight: 700;
+  padding: 0.6rem 0.9rem;
+  white-space: nowrap;
+}
+
+.markdown table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.55rem 0.9rem;
+}
+
+.markdown table th:first-child,
+.markdown table td:first-child {
+  min-width: 175px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .markdown table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
 /* Crisp Inline Code & Collapsible Logs */
 code {
   padding: 0.14rem 0.38rem;

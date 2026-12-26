@@ -99,7 +99,7 @@ Otherwise, DSGW-290 supports rich video and audio interfaces, HMDI output and MI
 
 
 
-| **Technical Specification**      |                                                              |
+| **Parameter** | **Specification** |
 | -------------------------------- | ------------------------------------------------------------ |
 | **Hardware & System Parameters** |                                                              |
 | CPU                              | RK3568 Quad-core ARM Cortex-A55                              |

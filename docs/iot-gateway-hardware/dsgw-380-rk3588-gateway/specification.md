@@ -44,7 +44,7 @@ The rugged design with aluminum alloy structure, active fan cooling, rich I/O in
 ## 3. Specification
 
 ### 3.1. Technical Specification
-|     Technical Specification    |                                                                                                                                                                                                                                                |
+| **Parameter** | **Specification** |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |     CPU                        |     RK3588 Quad-core ARM Cortex-A76   and Quad-core ARM Cortex-A55                                                                                                                                                                             |
 |     System                     |     Debian   11                                                                                                                                                                                                                                |
