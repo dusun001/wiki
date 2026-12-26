@@ -50,9 +50,10 @@ The DSGW-212 IoT gateway offers versatile connectivity options, Matter-enabled i
 
 ### 2.1 Drawings
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/2.png)
-
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/3.png)
+<div className="dusun-drawing-grid">
+  <img src="https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/2.png" alt="DSGW-212 Top Appearance" />
+  <img src="https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/3.png" alt="DSGW-212 Side Appearance" />
+</div>
 
 ### 2.2 Interface and Dimension
 

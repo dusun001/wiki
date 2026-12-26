@@ -242,6 +242,37 @@ code {
   filter: none !important;
 }
 
+/* Compact 2-column product appearance gallery (2.1 Drawings) */
+.dusun-drawing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  max-width: 740px;
+  margin: 0.75rem 0 1.1rem;
+}
+
+.dusun-drawing-grid img {
+  display: block;
+  width: 100%;
+  max-width: 100% !important;
+  height: 190px;
+  max-height: 190px !important;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 10px 14px;
+  margin: 0 !important;
+  border-radius: 10px;
+  border: 1px solid var(--ifm-toc-border-color);
+}
+
+/* Keep single-image 2.1 Drawing product photos compact instead of oversized */
+.markdown h3[id*="drawing"] + p img:not([src*="interface-dimension"]):not([src^="data:image/svg+xml"]) {
+  max-width: min(100%, 340px);
+  max-height: 220px;
+  padding: 8px 12px;
+  background: #ffffff;
+}
+
 .markdown a img {
   cursor: pointer !important;
 }
