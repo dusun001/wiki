@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-label="DSGW-021 MT7628AN 4G LTE Wi-Fi Router Gateway Mechanical Dimensions (195.05 x 126.66 x 36.08 mm, 185.00 mm with antennas)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <marker id="dimArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#F6940B"/>
+    </marker>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-thin { fill: none; stroke: #94A3B8; stroke-width: 1.1; }
+      .cad-ant { fill: #252A36; stroke: #F6940B; stroke-width: 1.3; }
+      .callout-sub { fill: #9CA3AF; font-size: 10px; font-weight: 500; }
+      .dim-line { stroke: #F6940B; stroke-width: 1.2; fill: none; }
+      .dim-tick { stroke: #64748B; stroke-width: 1; }
+      .dim-text { fill: #FFA11B; font-size: 12px; font-weight: 700; text-anchor: middle; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="460" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-021</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Mechanical Dimensions (MT7628AN 4G LTE Wi-Fi Router)</text>
+  <rect x="742" y="12" width="196" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="840" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">195.05 × 126.66 × 36.08 mm</text>
+
+  <rect x="24" y="60" width="912" height="378" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">SIDE PROFILE (WITH EXTERNAL ANTENNAS) &amp; TOP VIEW (UNIT: mm)</text>
+
+  <!-- Side Profile with Vertical Antenna (185.00 mm total, 36.08 mm chassis) -->
+  <g transform="translate(154, 114)">
+    <!-- Vertical Antenna -->
+    <path d="M 0 0 L 14 14 L 14 252 L 0 252 Z" class="cad-ant"/>
+    <rect x="14" y="232" width="16" height="14" rx="2" fill="#334155" stroke="#94A3B8"/>
+    <!-- Router Side Body -->
+    <path d="M 30 208 Q 100 198 184 214 L 176 260 L 30 260 Z" class="cad-body"/>
+    <g stroke="#475569" stroke-width="1.3">
+      <line x1="46" y1="222" x2="46" y2="254"/><line x1="58" y1="222" x2="58" y2="254"/>
+      <line x1="70" y1="222" x2="70" y2="254"/><line x1="82" y1="222" x2="82" y2="254"/>
+      <line x1="94" y1="222" x2="94" y2="254"/><line x1="106" y1="222" x2="106" y2="254"/>
+    </g>
+
+    <!-- Left Total Height: 185.00 mm -->
+    <line x1="-28" y1="0" x2="-10" y2="0" class="dim-tick"/>
+    <line x1="-28" y1="260" x2="-10" y2="260" class="dim-tick"/>
+    <line x1="-19" y1="4" x2="-19" y2="256" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="-60" y="134" class="font-mono dim-text">185.00 mm</text>
+
+    <!-- Right Chassis Height: 36.08 mm -->
+    <line x1="194" y1="205" x2="210" y2="205" class="dim-tick"/>
+    <line x1="194" y1="260" x2="210" y2="260" class="dim-tick"/>
+    <line x1="202" y1="209" x2="202" y2="256" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="246" y="236" class="font-mono dim-text">36.08 mm</text>
+    <text x="108" y="286" class="font-mono callout-sub" text-anchor="middle">SIDE PROFILE (ANTENNA UP)</text>
+  </g>
+
+  <!-- Top View (195.05 x 126.66 mm) -->
+  <g transform="translate(546, 160)">
+    <rect x="0" y="0" width="300" height="194" rx="28" class="cad-body"/>
+    <rect x="0" y="46" width="300" height="44" fill="#252A36" stroke="#94A3B8" stroke-width="1.2"/>
+    <circle cx="128" cy="68" r="3.5" fill="#22C55E"/>
+    <circle cx="150" cy="68" r="3.5" fill="#F6940B"/>
+    <circle cx="172" cy="68" r="3.5" fill="#38BDF8"/>
+    <text x="150" y="142" class="font-mono" fill="#CBD5E1" font-size="13" font-weight="700" text-anchor="middle">DSGW-021 TOP VIEW</text>
+
+    <!-- Top Width: 195.05 mm -->
+    <line x1="0" y1="-22" x2="0" y2="-6" class="dim-tick"/>
+    <line x1="300" y1="-22" x2="300" y2="-6" class="dim-tick"/>
+    <line x1="4" y1="-14" x2="296" y2="-14" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="150" y="-22" class="font-mono dim-text">195.05 mm</text>
+
+    <!-- Left Depth: 126.66 mm -->
+    <line x1="-26" y1="0" x2="-10" y2="0" class="dim-tick"/>
+    <line x1="-26" y1="194" x2="-10" y2="194" class="dim-tick"/>
+    <line x1="-18" y1="4" x2="-18" y2="190" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="-58" y="101" class="font-mono dim-text">126.66 mm</text>
+  </g>
+</svg>

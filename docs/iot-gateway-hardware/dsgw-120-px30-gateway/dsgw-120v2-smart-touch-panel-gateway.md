@@ -49,7 +49,7 @@ Designed for easy installation using wall mounting, which provides a clean and s
 
 ### 2.2 Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/20231120152510.png)
+![DSGW-120 Mechanical Dimensions](/img/diagrams/dsgw-120-interface-dimension.svg)
 
 ## 3 Specification
 

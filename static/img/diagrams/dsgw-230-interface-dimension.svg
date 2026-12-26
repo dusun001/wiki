@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="DSGW-230 RK3328 Ceiling Edge Computing Gateway Rear Interface Layout">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-thin { fill: none; stroke: #94A3B8; stroke-width: 1.1; }
+      .cad-port { fill: #0F1117; stroke: #E2E8F0; stroke-width: 1.3; }
+      .callout-line { stroke: #F6940B; stroke-width: 1.25; fill: none; }
+      .callout-dot { fill: #F6940B; }
+      .callout-text { fill: #F3F4F6; font-size: 12px; font-weight: 700; }
+      .callout-sub { fill: #9CA3AF; font-size: 10px; font-weight: 500; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="480" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-230</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Rear Recessed Interface Layout (RK3328 Ceiling Edge Gateway)</text>
+  <rect x="752" y="12" width="186" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="845" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">PoE 44–57V · DC 12V/1.5A</text>
+
+  <rect x="24" y="60" width="912" height="398" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">REAR RECESSED I/O BAY &amp; CEILING-MOUNT INTERFACE LAYOUT</text>
+
+  <g transform="translate(336, 114)">
+    <!-- Outer Ceiling Housing -->
+    <rect x="0" y="0" width="288" height="288" rx="36" class="cad-body"/>
+    <rect x="22" y="22" width="244" height="244" rx="18" fill="#151820" stroke="#94A3B8" stroke-width="1.2"/>
+
+    <!-- 4 Keyhole Ceiling Mount Slots -->
+    <rect x="34" y="34" width="14" height="26" rx="5" class="cad-port"/>
+    <rect x="240" y="34" width="14" height="26" rx="5" class="cad-port"/>
+    <rect x="34" y="224" width="14" height="26" rx="5" class="cad-port"/>
+    <rect x="240" y="224" width="14" height="26" rx="5" class="cad-port"/>
+
+    <!-- Top-Left Buttons: Reset & User -->
+    <circle cx="80" cy="48" r="8" class="cad-port"/>
+    <circle cx="80" cy="48" r="3" fill="#F6940B"/>
+    <circle cx="114" cy="48" r="8" class="cad-port"/>
+    <circle cx="114" cy="48" r="3" fill="#38BDF8"/>
+
+    <!-- Left Card Slot Column: SIM1, SIM2, TF -->
+    <rect x="52" y="84" width="18" height="38" rx="3" class="cad-port"/>
+    <rect x="52" y="132" width="18" height="38" rx="3" class="cad-port"/>
+    <rect x="52" y="180" width="18" height="34" rx="3" class="cad-port"/>
+
+    <!-- Center Recessed Port Cavity -->
+    <rect x="86" y="80" width="142" height="140" rx="10" fill="#0F1117" stroke="#CBD5E1" stroke-width="1.3"/>
+    <!-- DC 12V Barrel Jack -->
+    <circle cx="110" cy="100" r="8" class="cad-port"/>
+    <circle cx="110" cy="100" r="3" fill="#F6940B"/>
+    <!-- Gigabit Ethernet RJ45 (PoE) -->
+    <rect x="136" y="88" width="40" height="26" rx="2" class="cad-port"/>
+    <rect x="142" y="93" width="28" height="16" rx="1.5" fill="#17191F" stroke="#94A3B8"/>
+    <!-- USB 2.0 Type-C -->
+    <rect x="190" y="94" width="26" height="12" rx="6" class="cad-port"/>
+    <rect x="196" y="98.5" width="14" height="3" rx="1.5" fill="#F6940B"/>
+
+    <!-- Center Circular Vent / Buzzer Grille -->
+    <circle cx="157" cy="162" r="24" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="157" cy="162" r="14" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Cable Routing Channels -->
+    <rect x="116" y="220" width="18" height="46" rx="4" class="cad-port"/>
+    <rect x="180" y="220" width="18" height="46" rx="4" class="cad-port"/>
+  </g>
+
+  <!-- Left Callouts -->
+  <path d="M 416 162 L 416 106 L 268 106" class="callout-line"/>
+  <circle cx="416" cy="162" r="3" class="callout-dot"/>
+  <text x="260" y="110" class="font-sans callout-text" text-anchor="end">Reset Button</text>
+
+  <line x1="388" y1="217" x2="268" y2="217" class="callout-line"/>
+  <circle cx="388" cy="217" r="3" class="callout-dot"/>
+  <text x="260" y="221" class="font-sans callout-text" text-anchor="end">SIM 1 (Micro SIM)</text>
+
+  <line x1="388" y1="265" x2="268" y2="265" class="callout-line"/>
+  <circle cx="388" cy="265" r="3" class="callout-dot"/>
+  <text x="260" y="269" class="font-sans callout-text" text-anchor="end">SIM 2 (Link Backup)</text>
+
+  <line x1="388" y1="311" x2="268" y2="311" class="callout-line"/>
+  <circle cx="388" cy="311" r="3" class="callout-dot"/>
+  <text x="260" y="315" class="font-sans callout-text" text-anchor="end">TF Card Slot (≤128GB)</text>
+
+  <!-- Right Callouts -->
+  <path d="M 450 162 L 450 106 L 692 106" class="callout-line"/>
+  <circle cx="450" cy="162" r="3" class="callout-dot"/>
+  <text x="700" y="110" class="font-sans callout-text" text-anchor="start">User-Defined Button</text>
+
+  <path d="M 446 214 L 446 426 L 340 426" class="callout-line"/>
+  <circle cx="446" cy="214" r="3" class="callout-dot"/>
+  <text x="332" y="430" class="font-sans callout-text" text-anchor="end">DC 12V / 1.5A</text>
+
+  <path d="M 492 215 L 492 426 L 692 426" class="callout-line"/>
+  <circle cx="492" cy="215" r="3" class="callout-dot"/>
+  <text x="700" y="430" class="font-sans callout-text" text-anchor="start">1000M Ethernet (PoE 44–57V)</text>
+
+  <line x1="552" y1="214" x2="692" y2="214" class="callout-line"/>
+  <circle cx="552" cy="214" r="3" class="callout-dot"/>
+  <text x="700" y="218" class="font-sans callout-text" text-anchor="start">USB 2.0 Type-C</text>
+
+  <text x="480" y="448" class="font-mono callout-sub" text-anchor="middle">Built-in 5000 mAh Li-battery · Flat / Ceiling Mount (IP22)</text>
+</svg>

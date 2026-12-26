@@ -54,9 +54,9 @@ With its modular architecture, the DSGW-230 allows for extensive customization o
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211318166.png)
 
-### 2.1 Interface
+### 2.2 Interface
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211319135.png)
+![DSGW-230 Rear Interface Layout](/img/diagrams/dsgw-230-interface-dimension.svg)
 
 ## 3. Specification
 

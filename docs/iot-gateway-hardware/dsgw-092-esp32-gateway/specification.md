@@ -48,11 +48,9 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071727982.png)
 
-### 2.1 Interface and Dimension
+### 2.2 Interface and Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071731608.png)
-
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071731733.png)
+![DSGW-092 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-092-interface-dimension.svg)
 
 ## 3. Specification
 

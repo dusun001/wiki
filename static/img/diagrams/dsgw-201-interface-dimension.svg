@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="DSGW-201 MT7621A Ceiling Positioning Router Gateway Dimensions (190 x 190 x 37 mm)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <marker id="dimArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#F6940B"/>
+    </marker>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-thin { fill: none; stroke: #94A3B8; stroke-width: 1.1; }
+      .cad-port { fill: #0F1117; stroke: #E2E8F0; stroke-width: 1.3; }
+      .callout-sub { fill: #9CA3AF; font-size: 10px; font-weight: 500; }
+      .dim-line { stroke: #F6940B; stroke-width: 1.2; fill: none; }
+      .dim-tick { stroke: #64748B; stroke-width: 1; }
+      .dim-text { fill: #FFA11B; font-size: 12px; font-weight: 700; text-anchor: middle; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="440" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-201</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Mechanical Dimensions (MT7621A Ceiling Positioning Gateway)</text>
+  <rect x="782" y="12" width="156" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="860" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">190 × 190 × 37 mm</text>
+
+  <rect x="24" y="60" width="912" height="358" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">TOP FACE &amp; SIDE MOUNTING PROFILE (UNIT: mm)</text>
+
+  <!-- Front / Top View (190 x 190 mm) -->
+  <g transform="translate(154, 118)">
+    <rect x="0" y="0" width="236" height="236" rx="44" class="cad-body"/>
+    <line x1="36" y1="36" x2="196" y2="196" stroke="#64748B" stroke-width="1.2"/>
+    <line x1="56" y1="36" x2="206" y2="186" stroke="#475569" stroke-width="1"/>
+    <text x="118" y="114" class="font-mono" fill="#F6940B" font-size="14" font-weight="700" text-anchor="middle">DUSUN</text>
+    <text x="118" y="132" class="font-sans" fill="#9CA3AF" font-size="9.5" text-anchor="middle">Multifunctional Positioning Gateway</text>
+    <!-- 4 Bottom Status LEDs -->
+    <circle cx="122" cy="214" r="3.5" fill="#38BDF8"/>
+    <circle cx="144" cy="214" r="3.5" fill="#38BDF8"/>
+    <circle cx="166" cy="214" r="3.5" fill="#F6940B"/>
+    <circle cx="188" cy="214" r="3.5" fill="#22C55E"/>
+    <text x="155" y="228" class="font-mono" fill="#64748B" font-size="8.5" text-anchor="middle">LTE · BLE · Wi-Fi · PWR</text>
+
+    <!-- Bottom Width: 190 mm -->
+    <line x1="0" y1="244" x2="0" y2="258" class="dim-tick"/>
+    <line x1="236" y1="244" x2="236" y2="258" class="dim-tick"/>
+    <line x1="4" y1="251" x2="232" y2="251" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="118" y="271" class="font-mono dim-text">190 mm</text>
+
+    <!-- Right Height: 190 mm -->
+    <line x1="244" y1="0" x2="258" y2="0" class="dim-tick"/>
+    <line x1="244" y1="236" x2="258" y2="236" class="dim-tick"/>
+    <line x1="251" y1="4" x2="251" y2="232" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="292" y="122" class="font-mono dim-text">190 mm</text>
+    <text x="118" y="-12" class="font-mono callout-sub" text-anchor="middle">FRONT VIEW</text>
+  </g>
+
+  <!-- Side Profile (37 mm) -->
+  <g transform="translate(656, 118)">
+    <!-- Ceiling mount plate -->
+    <rect x="-12" y="34" width="12" height="168" rx="2" fill="#252A36" stroke="#94A3B8" stroke-width="1.2"/>
+    <!-- Curved body -->
+    <path d="M 10 0 L 58 0 L 58 236 L 10 236 C 0 218 0 18 10 0 Z" class="cad-body"/>
+    <line x1="50" y1="0" x2="50" y2="236" class="cad-thin"/>
+    <text x="24" y="-12" class="font-mono callout-sub" text-anchor="middle">SIDE PROFILE</text>
+
+    <!-- Bottom Depth: 37 mm -->
+    <line x1="-12" y1="244" x2="-12" y2="258" class="dim-tick"/>
+    <line x1="58" y1="244" x2="58" y2="258" class="dim-tick"/>
+    <line x1="-8" y1="251" x2="54" y2="251" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="23" y="271" class="font-mono dim-text">37 mm</text>
+  </g>
+</svg>

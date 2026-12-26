@@ -69,13 +69,9 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/draw.jpg)
 
-### 2.2 Dimension
+### 2.2 Interface and Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/dimen.png)
-
-### 2.3 Interface
-
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/inter.png)
+![DSGW-040 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-040-interface-dimension.svg)
 
 ### 2.4 What’s in the Box
 

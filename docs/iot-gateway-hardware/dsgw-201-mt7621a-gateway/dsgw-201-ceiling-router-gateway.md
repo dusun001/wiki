@@ -56,7 +56,7 @@ With its modular architecture, the DSGW-201 allows for extensive customization o
 
 **2.2.  Interface and Dimension**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211744948.png)
+![DSGW-201 Mechanical Dimensions](/img/diagrams/dsgw-201-interface-dimension.svg)
 
 ## 3. Specification
 

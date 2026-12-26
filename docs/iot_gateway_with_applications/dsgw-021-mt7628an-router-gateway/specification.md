@@ -64,7 +64,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 ### 2.2 Interface and Dimensions
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/dimen.jpg)
+![DSGW-021 Mechanical Dimensions](/img/diagrams/dsgw-021-interface-dimension.svg)
 
 ## 3. Specification
 

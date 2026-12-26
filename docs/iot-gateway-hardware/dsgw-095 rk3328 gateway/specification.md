@@ -36,11 +36,9 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/20240306135228-20240306135603847.png)
 
-### 2.1 Interface and Dimension
+### 2.2 Interface and Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/20240306135807.png)
-
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/20240306135834.png)
+![DSGW-095 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-095-interface-dimension.svg)
 
 ## 3. Specification
 
