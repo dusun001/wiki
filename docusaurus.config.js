@@ -24,19 +24,9 @@ const config = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
-  clientModules: [require.resolve('./src/clientModules/imageZoom.js')],
-
-  themes: [
-    [
-      require.resolve('@easyops-cn/docusaurus-search-local'),
-      {
-        hashed: true,
-        indexBlog: false,
-        docsRouteBasePath: '/',
-        language: ['en', 'zh'],
-        highlightSearchTermsOnTargetPage: true,
-      },
-    ],
+  clientModules: [
+    require.resolve('./src/clientModules/imageZoom.js'),
+    require.resolve('./src/clientModules/localSearch.js'),
   ],
 
   // Even if you don't use internalization, you can use this field to set useful
