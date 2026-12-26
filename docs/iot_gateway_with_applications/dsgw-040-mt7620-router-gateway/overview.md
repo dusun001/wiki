@@ -58,24 +58,12 @@ DSGW-040 MT7620 Router Gateway is a versatile network router widely used to conn
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
-<table>
-  <tr>
-    <td>
-      <a href="https://community.dusuniot.com/c/products/dsgw-040/38"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-online-forum.png" alt="Dusun IoT online forum" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-    <td>
-      <a href="https://www.dusuniot.com/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-official-website.png" alt="Dusun IoT official website" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/dusun001/wiki"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-github.png" alt="Dusun IoT github" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-    <td>
-      <a href="https://www.hackster.io/dusun-iot/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-hackster.png" alt="Dusun IoT hackster" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-  </tr>
-</table>
+<div className="dusun-support-grid">
+  <a className="dusun-support-card" href="https://community.dusuniot.com/">Forum</a>
+  <a className="dusun-support-card" href="https://www.dusuniot.com/">Website</a>
+  <a className="dusun-support-card" href="https://github.com/dusun001/wiki">GitHub</a>
+  <a className="dusun-support-card" href="https://www.hackster.io/dusun-iot/">Hackster</a>
+</div>
 
 ## What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 

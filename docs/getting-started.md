@@ -70,24 +70,12 @@ If you need any technical assistance or have ideas to exchange, do not hesitate 
 
 Thank you for selecting our products! Our priority is to ensure that your experience with our products is hassle-free and enjoyableMore. We provide a range of communication options for developers to easily reach us. Do not hesitate to contact us!   
 
-<table>
-  <tr>
-    <td>
-      <a href="https://community.dusuniot.com/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-online-forum.png" alt="Dusun IoT online forum" style={{maxWidth:'100%', height: 'auto'}}/></a>
-    </td>
-    <td>
-      <a href="https://www.dusuniot.com/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-official-website.png" alt="Dusun IoT official website" style={{maxWidth:'100%', height: 'auto'}}/></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/dusun001/wiki"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-github.png" alt="Dusun IoT github" style={{maxWidth:'100%', height: 'auto'}}/></a>
-    </td>
-    <td>
-      <a href="https://www.hackster.io/dusun-iot/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-hackster.png" alt="Dusun IoT hackster" style={{maxWidth:'100%', height: 'auto'}}/></a>
-    </td>
-  </tr>
-</table>
+<div className="dusun-support-grid">
+  <a className="dusun-support-card" href="https://community.dusuniot.com/">Forum</a>
+  <a className="dusun-support-card" href="https://www.dusuniot.com/">Website</a>
+  <a className="dusun-support-card" href="https://github.com/dusun001/wiki">GitHub</a>
+  <a className="dusun-support-card" href="https://www.hackster.io/dusun-iot/">Hackster</a>
+</div>
 
 
 - **[Forum](https://community.dusuniot.com/)**: Innovate. Share. Elevate. Join our extensive product usage discussions, share your experiences, or seek assistance from our community and technical experts.

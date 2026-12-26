@@ -128,24 +128,12 @@ To ensure seamless connectivity, our IoT gateways are designed to integrate effo
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
-<table>
-  <tr>
-    <td>
-      <a href="https://community.dusuniot.com/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-online-forum.png" alt="Dusun IoT online forum" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-    <td>
-      <a href="https://www.dusuniot.com/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-official-website.png" alt="Dusun IoT official website" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/dusun001/wiki"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-github.png" alt="Dusun IoT github" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-    <td>
-      <a href="https://www.hackster.io/dusun-iot/"><img src="https://www.dusuniot.com/wp-content/uploads/2023/10/dusun-iot-hackster.png" alt="Dusun IoT hackster" style={{ maxWidth: '100%', height: 'auto' }}/></a>
-    </td>
-  </tr>
-</table>
+<div className="dusun-support-grid">
+  <a className="dusun-support-card" href="https://community.dusuniot.com/">Forum</a>
+  <a className="dusun-support-card" href="https://www.dusuniot.com/">Website</a>
+  <a className="dusun-support-card" href="https://github.com/dusun001/wiki">GitHub</a>
+  <a className="dusun-support-card" href="https://www.hackster.io/dusun-iot/">Hackster</a>
+</div>
 
 
 ### What's More

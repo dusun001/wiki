@@ -291,26 +291,80 @@ code {
 .social-media-list {
   list-style: none;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 28px;
+  flex-wrap: wrap;
   padding: 0;
-  margin: 0;
+  margin: 1rem 0 1.5rem;
 }
 
 .social-media-list-item {
   text-align: center;
-  flex-basis: 25%;
+  flex-basis: auto;
+  min-width: 72px;
 }
 
 .social-media-list-item img {
-  max-width: 100%;
-  height: auto;
+  width: 44px !important;
+  height: 44px !important;
+  max-width: 44px !important;
+  max-height: 44px !important;
+  margin: 0 auto 6px !important;
+  display: block !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 10px !important;
+  filter: none !important;
+  cursor: pointer !important;
 }
 
 .social-media-list-item a {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-decoration: none;
-  color: #333;
-  margin-top: 5px;
+  color: var(--ifm-font-color-base);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.social-media-list-item a:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* Clean, compact replacement for legacy Support PNG buttons (fixes "Websie" typo) */
+.dusun-support-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 1rem 0 1.5rem;
+}
+
+.dusun-support-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ed6c00, #f6940b);
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 14.5px;
+  text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(237, 108, 0, 0.22);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.dusun-support-card:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 6px 14px rgba(237, 108, 0, 0.32);
+}
+
+@media (max-width: 640px) {
+  .dusun-support-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .print-button {
