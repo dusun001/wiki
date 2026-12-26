@@ -56,9 +56,7 @@ The DSGW-212 IoT gateway offers versatile connectivity options, Matter-enabled i
 
 ### 2.2 Interface and Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/4.png)
-
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/5.png)
+![DSGW-212 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-212-interface-dimension.svg)
 
 ## 3. Specification
 

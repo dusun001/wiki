@@ -50,7 +50,7 @@ DSGW-023 smart router gateway also can be a IoT gateway, it can support ZigBee, 
 
 ### 2.2 Dimension
 
-![Embedded figure](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW-023/image9.jpeg)
+![DSGW-023 Mechanical Dimensions](/img/diagrams/dsgw-023-interface-dimension.svg)
 
 
 ## 3. Electrical Requirements

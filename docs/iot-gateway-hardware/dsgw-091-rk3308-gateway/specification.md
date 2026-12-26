@@ -49,7 +49,7 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 ### 2.1 Drawings
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-2.png)
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-3.png)
+![DSGW-091 Rear Interface and Anti-Theft Lock Layout](/img/diagrams/dsgw-091-interface-dimension.svg)
 
 ## 3. Specification
 

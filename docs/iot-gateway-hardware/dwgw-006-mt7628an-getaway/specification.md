@@ -172,8 +172,8 @@ The CDGW-006 seamlessly integrates with popular public platforms like ThingsBoar
 ### 2.1 Drawing
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/draw.png)
 
-### 2.2 Dimension
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/dimen.png)
+### 2.2 Interface and Dimension
+![DSGW-006 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-006-interface-dimension.svg)
 
 ### 2.3 Installation(DIN)
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/dimen.jpg)

@@ -30,9 +30,9 @@ DSGW-096, based on ESP32, is designed for smart home systems, the intelligent se
 
 ## 2. Mechanical Requirement
 
-### 2.1 Drawings
+### 2.1 Drawings and Dimensions
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-096/2.png)
+![DSGW-096 Mechanical Dimensions](/img/diagrams/dsgw-096-interface-dimension.svg)
 
 ## 3. Specification
 

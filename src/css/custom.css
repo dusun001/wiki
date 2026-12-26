@@ -231,7 +231,8 @@ code {
 .markdown img[src*="/img/block-diagrams/"],
 .markdown img[src*="/img/diagrams/"],
 .markdown img[src*="block-diagram"],
-.markdown img[src*="interface-dimension"] {
+.markdown img[src*="interface-dimension"],
+.markdown img[src^="data:image/svg+xml"] {
   display: block;
   max-width: min(100%, 740px) !important;
   max-height: 520px !important;

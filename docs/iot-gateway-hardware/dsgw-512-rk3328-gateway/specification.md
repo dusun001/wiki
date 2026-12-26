@@ -40,7 +40,7 @@ The schematic diagram is as follows.<br/>
 
 ### 2.2 Interface
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-3.png)
+![DSGW-512 Terminal Block and Interface Layout](/img/diagrams/dsgw-512-interface-dimension.svg)
 
 ## 3. Specification<br/>
 

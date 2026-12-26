@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="DSGW-512 RK3328 HVAC Building Automation Gateway Terminal and Interface Layout">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-port { fill: #0F1117; stroke: #E2E8F0; stroke-width: 1.3; }
+      .cad-term { fill: #14532D; stroke: #4ADE80; stroke-width: 1.2; }
+      .pin-dot { fill: #F6940B; stroke: #17191F; stroke-width: 1; }
+      .lbl-main { fill: #F3F4F6; font-size: 11.5px; font-weight: 700; text-anchor: middle; }
+      .lbl-pin { fill: #CBD5E1; font-size: 9.5px; font-weight: 600; text-anchor: middle; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="440" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-512</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Terminal Block &amp; I/O Interface Map (RK3328 HVAC / BMS)</text>
+  <rect x="752" y="12" width="186" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="845" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">Relay · NTC · DI · M-Bus · AO</text>
+
+  <rect x="24" y="60" width="912" height="358" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">TOP &amp; BOTTOM TERMINAL / INTERFACE LAYOUT</text>
+
+  <!-- Main Controller Chassis -->
+  <g transform="translate(80, 108)">
+    <rect x="0" y="0" width="800" height="284" rx="8" class="cad-body"/>
+
+    <!-- ===== TOP TERMINAL ROW ===== -->
+    <!-- Relay1 (7 pins: L, L1..L6) -->
+    <rect x="10" y="10" width="252" height="66" rx="4" class="cad-term"/>
+    <g>
+      <circle cx="28" cy="26" r="7" class="pin-dot"/><text x="28" y="48" class="font-mono lbl-pin">L</text>
+      <circle cx="64" cy="26" r="7" class="pin-dot"/><text x="64" y="48" class="font-mono lbl-pin">L1</text>
+      <circle cx="100" cy="26" r="7" class="pin-dot"/><text x="100" y="48" class="font-mono lbl-pin">L2</text>
+      <circle cx="136" cy="26" r="7" class="pin-dot"/><text x="136" y="48" class="font-mono lbl-pin">L3</text>
+      <circle cx="172" cy="26" r="7" class="pin-dot"/><text x="172" y="48" class="font-mono lbl-pin">L4</text>
+      <circle cx="208" cy="26" r="7" class="pin-dot"/><text x="208" y="48" class="font-mono lbl-pin">L5</text>
+      <circle cx="244" cy="26" r="7" class="pin-dot"/><text x="244" y="48" class="font-mono lbl-pin">L6</text>
+    </g>
+    <text x="136" y="68" class="font-sans lbl-main">Relay 1</text>
+
+    <!-- Relay2 (3 pins: L, L1, L2) -->
+    <rect x="272" y="10" width="114" height="66" rx="4" class="cad-term"/>
+    <circle cx="293" cy="26" r="7" class="pin-dot"/><text x="293" y="48" class="font-mono lbl-pin">L</text>
+    <circle cx="329" cy="26" r="7" class="pin-dot"/><text x="329" y="48" class="font-mono lbl-pin">L1</text>
+    <circle cx="365" cy="26" r="7" class="pin-dot"/><text x="365" y="48" class="font-mono lbl-pin">L2</text>
+    <text x="329" y="68" class="font-sans lbl-main">Relay 2</text>
+
+    <!-- NTC (2 pins) -->
+    <rect x="396" y="10" width="76" height="66" rx="4" class="cad-term"/>
+    <circle cx="418" cy="26" r="7" class="pin-dot"/>
+    <circle cx="450" cy="26" r="7" class="pin-dot"/>
+    <text x="434" y="62" class="font-sans lbl-main">NTC</text>
+
+    <!-- DI (2 pins) -->
+    <rect x="482" y="10" width="76" height="66" rx="4" class="cad-term"/>
+    <circle cx="504" cy="26" r="7" class="pin-dot"/>
+    <circle cx="536" cy="26" r="7" class="pin-dot"/>
+    <text x="520" y="62" class="font-sans lbl-main">DI</text>
+
+    <!-- DC Input (2 pins) -->
+    <rect x="700" y="10" width="90" height="66" rx="4" class="cad-port"/>
+    <circle cx="728" cy="26" r="7" class="pin-dot"/>
+    <circle cx="762" cy="26" r="7" class="pin-dot"/>
+    <text x="745" y="62" class="font-sans lbl-main">DC Input</text>
+
+    <!-- Center Brand Watermark -->
+    <text x="400" y="148" class="font-mono" fill="#475569" font-size="14" font-weight="700" text-anchor="middle">DUSUN DSGW-512 · INDUSTRIAL CONTROLLER</text>
+
+    <!-- ===== BOTTOM INTERFACE ROW ===== -->
+    <!-- USB x 2 -->
+    <rect x="74" y="210" width="94" height="64" rx="4" class="cad-port"/>
+    <text x="121" y="246" class="font-sans lbl-main">USB × 2</text>
+
+    <!-- RS-485 (RJ45) -->
+    <rect x="178" y="210" width="112" height="64" rx="4" class="cad-port"/>
+    <text x="234" y="238" class="font-sans lbl-main">RS-485</text>
+    <text x="234" y="256" class="font-mono lbl-pin">(RJ45)</text>
+
+    <!-- Ethernet (RJ45) -->
+    <rect x="300" y="210" width="112" height="64" rx="4" class="cad-port"/>
+    <text x="356" y="238" class="font-sans lbl-main">Ethernet</text>
+    <text x="356" y="256" class="font-mono lbl-pin">(RJ45)</text>
+
+    <!-- M-Bus (3 pins) -->
+    <rect x="524" y="210" width="114" height="64" rx="4" class="cad-term"/>
+    <circle cx="545" cy="230" r="7" class="pin-dot"/>
+    <circle cx="581" cy="230" r="7" class="pin-dot"/>
+    <circle cx="617" cy="230" r="7" class="pin-dot"/>
+    <text x="581" y="262" class="font-sans lbl-main">M-Bus</text>
+
+    <!-- AO (2 pins) -->
+    <rect x="648" y="210" width="84" height="64" rx="4" class="cad-term"/>
+    <circle cx="674" cy="230" r="7" class="pin-dot"/>
+    <circle cx="706" cy="230" r="7" class="pin-dot"/>
+    <text x="690" y="262" class="font-sans lbl-main">AO</text>
+  </g>
+</svg>
