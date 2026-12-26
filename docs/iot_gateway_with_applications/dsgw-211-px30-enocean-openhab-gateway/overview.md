@@ -20,8 +20,8 @@ tags:
 
 The DSGW-211 PX30 EnOcean OpenHAB Gateway is a specialized gateway designed for energy-efficient building automation systems. It is built on the PX30 processor and is integrated with the EnOcean TCM310 module. With pre-installed OpenHAB, it offers an out-of-the-box gateway platform solution for managing a wide range of devices in smart buildings.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-210e-enocean-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210e-enocean-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

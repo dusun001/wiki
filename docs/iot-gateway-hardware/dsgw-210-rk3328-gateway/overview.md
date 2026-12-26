@@ -20,8 +20,8 @@ tags:
 
 DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub product. Powered by the RK3328 processor, it offers a reliable connectivity solution for a wide array of wireless IoT devices.   
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-210-rk3328-iot-gateway-hub-controller-bridge-hardware/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210-rk3328-iot-gateway-hub-controller-bridge-hardware/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

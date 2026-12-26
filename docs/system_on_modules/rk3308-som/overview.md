@@ -12,8 +12,8 @@ title: DSOM-050R Rockchip RK3308 System on Module
 
 DSOM-050R ARM SoM adopts Rockchip RK3308B processor, integrated with high-performance Codec and hardware VAD, compatible with a variety of operating system, speech system and services. This RK3328 ARM system on module has rich audio interfaces (build-in stereo headphone & line-out outputs;2 × I2S/TDM, 8 × PDM, 1 × I2S/PCM; and up to 8-ch Microphone Array echo cancellation) and LCD interfaces (Parallel RBG LCD: RGB888, ARGB888, RGB565, YCbCr422, YCbCr420, YCbCr444).
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsom-050r-rk3308-system-on-module/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-050r-rk3308-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

@@ -20,8 +20,8 @@ tags:
 
 DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and is specifically designed for entry-level smart home automation applications. This gateway supports multiple protocols, including Bluetooth 5.2 (or Zigbee 3.0) and Wi-Fi 2.4GHz, making it an excellent choice for IoT applications that require the integration of a wide range of devices and sensors. For instance, it can collect data from various end devices like Bluetooth locks, Zigbee sensors, or medical wearables with embedded sensors, process the data locally, and then transmit it to a central server or cloud platform through Wi-Fi, 4G LTE Cat M1 or Ethernet.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-092-esp32-iot-gateway-ble-zigbee/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-092-esp32-iot-gateway-ble-zigbee/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***  

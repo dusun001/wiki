@@ -11,8 +11,8 @@ title: DSOM-090M MediaTek MT7621A OpenWrt SoM System on Module
 
 DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clock frequency processor, which is well suited for internet service router, wireless router, home security gateway, NAS and so on. It features cost-effective and low-powered SoM solution, with high-speed wireless data rate (300 Mbps @2.4GHz ~ 2.4835GHz; 866.7 Mbps @5.18GHz~5.825GHz).
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsom-090m-mediatek-mt7621-system-on-module/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-090m-mediatek-mt7621-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

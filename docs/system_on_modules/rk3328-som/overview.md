@@ -12,8 +12,8 @@ title: DSOM-010R Rockchip RK3328 SoM System on Module
 
 DSOM-010R RK3328 SoM is designed based on Rockchip RK3328 processor, supports rich interfaces, makes it an ideal choice for human-machine interaction and industrial automation projects. This RK3328 system on module can run Debian and Android OSs. It's size in about 44mm*44mm. It includes a Quad-core Cortex-A53 CPU with up to 1.5GHz 64-bit processor, and a up to 500MHz Mail-450MP2 GPU supporting OpenGL ES1.1/2.0, a 4GB/8GB optional eMMC 5.1, a DDR4 RAM (1GB/2GB/4GB), a RK805-1 power management unit, and a 132-PIN stamp hole. This RK3328 SoM's operation temperature is 0-80°C.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsom-010r-rk3328-som/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-010r-rk3328-som/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

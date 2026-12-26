@@ -20,8 +20,8 @@ tags:
 
 DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway Hub](https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-210-rk3328-gateway/overview)**, offering enhanced features and capabilities, while retaining all the features of the DSGW-210.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-230-gigabit-poe-gateway-ceiling-mountable/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-230-gigabit-poe-gateway-ceiling-mountable/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

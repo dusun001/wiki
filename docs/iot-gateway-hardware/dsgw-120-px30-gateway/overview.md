@@ -20,8 +20,8 @@ tags:
 
 DSGW-120V2 PX30 Gateway is a feature-rich, all-in-one hub designed specifically for smart home automation. It comes with a touch screen interface, providing a user-friendly and visible platform for managing various home security and automation devices such as access control and intrusion alarm systems.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-120-smart-home-control-panel/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-120-smart-home-control-panel/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

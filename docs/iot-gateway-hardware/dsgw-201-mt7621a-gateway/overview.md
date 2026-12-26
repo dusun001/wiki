@@ -18,8 +18,8 @@ tags:
 
 DSGW-201 MT7621A Gateway is built on the MT7621A processor and features 512MB DDR2 RAM and 8GB eMMC storage, providing sufficient resources for efficient operation.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-201-ac1200-cpe-gigabit-ethernet-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-201-ac1200-cpe-gigabit-ethernet-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

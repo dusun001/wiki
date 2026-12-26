@@ -19,8 +19,8 @@ tags:
 
 DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of interfaces, including one RS485 port, one RS232 port, one CAN port, and four AIO/DIOs. It is specifically designed for customized development of various industrial protocols. Additionally, it features a 10/100Mbps RJ45 port for smooth and reliable connectivity, and it supports 4G LTE Cat1/CatM1 and Wi-Fi 2.4GHz, ensuring uninterrupted Internet access for machines. This multiple broadband options enables flexibility in industrial applications, allowing users to select the most suitable options based on factors like location, network availability, and specific project needs.
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-081-linux-nxp-gateway-serial-rs485-rs232/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-081-linux-nxp-gateway-serial-rs485-rs232/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***  

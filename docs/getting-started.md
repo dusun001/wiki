@@ -28,9 +28,9 @@ Greetings! You've stepping into the Dusun IoT Wiki Center, and we're here to gui
 
 Dusun IoT gateway hardware offers customers a complete set of **ready-made platforms** to streamline the development process and expedite the deployment of applications. Once development is complete, these gateway hardware will facilitate device access, data management, and connections to cloud platforms, enabling remote monitoring and viewing, among other functionalities. 
 
-<p class="center">
-  <a href="https://wiki.dusuniot.com/iot-gateway-hardware"><b>Get Started NOW!</b></a>
-</p>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot-gateway-hardware">Get Started</a>
+</div>
 
 [![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2.png)](https://wiki.dusuniot.com/iot-gateway-hardware)
 ***
@@ -39,9 +39,9 @@ Dusun IoT gateway hardware offers customers a complete set of **ready-made platf
 
  Dusun IoT also provides gateways with integrated applications for quick and user-friendly deployment. Some  have incorporated **built-in integration with well-known platforms like AWS, Azure, Thingsboard, etc.**, offering free-code integration. Some comes with **pre-installed applications like Home Assistant** for effortless plug-and-play home automation, eliminating the need for complex configuration or programming.  
 
- <p class="center">
-  <a href="https://wiki.dusuniot.com/iot-gateway-with-applications"><b>Get Started NOW!</b></a>
-</p>
+ <div className="dusun-cta-row">
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot-gateway-with-applications">Get Started</a>
+</div>
 
  ***
 
@@ -49,9 +49,9 @@ Dusun IoT gateway hardware offers customers a complete set of **ready-made platf
 
 Dusun IoT offers a diverse selection of SoMs featuring **ARM-based CPUs known for their energy efficiency and high performance**. The **modular design** allows for flexible configuration, ideal for a broad spectrum of IoT projects. Users can also **develop their projects directly based on the existing BSP**, focusing more on application and function development, rather than the need to build an entire system from the ground up. **All SoMs undergo rigorous testing** to ensure outstanding reliability.  
 
- <p class="center">
-  <a href="https://wiki.dusuniot.com/system-on-modules"><b>Get Started NOW!</b></a>
-</p>
+ <div className="dusun-cta-row">
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system-on-modules">Get Started</a>
+</div>
 
  ***
 

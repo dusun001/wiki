@@ -16,8 +16,8 @@ tags:
 
 DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT Hub / AWS IoT Core and connected devices, supporting multiple wireless protocols like Wi-Fi, Zigbee 3.0, BLE 5.2, and Z-Wave (up to three concurrently). Users can utilize it to effortlessly create a cloud-hosted backend solution, facilitating connectivity for a wide range of devices and enabling the visualization, maintenance, and deployment of IoT solutions. Meanwhile, it boasts a highly compact design, with the enclosure measuring just 70mm x 70mm x 25mm.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-030-ble-z-wave-zigbee-wi-fi-gateway-with-usb-dongle/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-030-ble-z-wave-zigbee-wi-fi-gateway-with-usb-dongle/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

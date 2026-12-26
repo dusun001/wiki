@@ -20,8 +20,8 @@ tags:
 
 DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun IoT. It is powered by Rockchip's RK3588 chip, which combines high-performance and energy efficiency. The RK3588 chip features an integrated quad-core Cortex-A76 and quad-core Cortex-A55 CPU with an NEON co-processor, providing robust and powerful capabilities for industrial edge computing tasks.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-380-industrial-edge-ml-ai-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-380-industrial-edge-ml-ai-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 

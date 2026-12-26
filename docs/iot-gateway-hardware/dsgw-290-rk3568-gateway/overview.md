@@ -19,8 +19,8 @@ tags:
 
 DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equipped with a powerful RK3568 quad-core Cortex-A55 processor, capable of running at clock speeds of up to 2 GHz. The device also boasts a high-performance ARM G52 2EE GPU, ensuring smooth graphics processing. Additionally, it features an independent NPU that provides impressive arithmetic power of up to 1TOPS. 
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-290-industrial-edge-computing-gateway-raspberry-pi-4-alternative/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-290-industrial-edge-computing-gateway-raspberry-pi-4-alternative/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

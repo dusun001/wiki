@@ -18,8 +18,8 @@ tags:
 
 DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and could help users set up a smart home automation system just in few minutes, with zero code. 
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-210-home-assistant-zigbee-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210-home-assistant-zigbee-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

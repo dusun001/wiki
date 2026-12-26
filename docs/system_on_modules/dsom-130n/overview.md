@@ -9,8 +9,8 @@ title: DSOM-130N NXP i.MX 8m plus SoM System on Module
 
 The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring either a quad-core or dual-core Cortex-A53 CPU with a high-performance frequency of 1.6 GHz, along with a Cortex- M7 CPU operating at up to 800 MHz.The i.MX 8M Plus series is designed for machine learning and vision, advanced multimedia, and reliable industrial automation, catering to the growing demands of smart homes, buildings, cities, and Industry 4.0 applications.
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsom-130n-i-mx8m-plus-som/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-130n-i-mx8m-plus-som/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 

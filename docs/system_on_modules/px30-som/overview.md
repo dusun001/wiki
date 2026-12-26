@@ -11,8 +11,8 @@ title: DSOM-020R Rockchip PX30K SoM System on Module
 
 DSOM-020R Rockchip PX30K 1.3GHz Cortex A53 Quad-core System on Module adopts 64-bit industrial-grade low power consumption processor (PX30K), comes with powerful hardware decoding capability and rich interfaces. It features LCD interfaces (support MIPI, LVDS, RGB), touch screen interfaces (support Capacitive Touch Screen with USB and Resistive Touch Screen with Series Port), and Audio interface (AC97/IIS, support recording and playback of audio). 
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsom-020r-rockchip-px30k-industrial-com/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-020r-rockchip-px30k-industrial-com/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

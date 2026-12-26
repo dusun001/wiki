@@ -11,8 +11,8 @@ title: DSOM-080M MediaTek MT7628AN Linux OpenWrt SoM System on Module
 
 DSOM-080M MediaTek MT7628AN Linux OpenWrt SoM System on Module is a cost-effective and low power consumption SoM. It comes with rich interfaces and high-speed (300 Mbps) wireless rate, widely used in smart devices and could service applications. 
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsom-080m-mediatek-mt7628-system-on-module/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-080m-mediatek-mt7628-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

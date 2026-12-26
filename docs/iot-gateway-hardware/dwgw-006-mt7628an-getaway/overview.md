@@ -21,8 +21,8 @@ tags:
 
 CDGW-006 MT7628AN Gateway is an industrial gateway that features two COM RS485 ports, which can be utilized for connecting industrial detectors. This gateway device also supports the development of industrial protocol conversion, making it suitable for a wide range of industrial IoT scenarios.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/cdgw-006-fieldbus-modbus-bacnet-gateway-converter/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/cdgw-006-fieldbus-modbus-bacnet-gateway-converter/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

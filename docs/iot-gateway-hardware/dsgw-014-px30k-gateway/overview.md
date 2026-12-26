@@ -20,8 +20,8 @@ tags:
 
 DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K processor. It is designed with a fully industrial IP66-rated enclosure, constructed with a high-strength aluminum alloy housing, and operates within a wide temperature range (-20°C to 65°C). These features make it well-suited for remote monitoring and maintenance in industrial automation applications, providing robust protection against harsh outdoor conditions.
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-014-lorawan-gateway-outdoor/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-014-lorawan-gateway-outdoor/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***  

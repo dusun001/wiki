@@ -18,8 +18,8 @@ tags:
 
 DSGW-040 MT7620 Router Gateway is a versatile network router widely used to connect a variety of electronic products and wireless IoT devices. It offers support for multiple router modes, including LAN, Wi-Fi, and 4G LTE, and is programmable to accommodate diverse IoT devices. The DSGW-040 has the capacity to convert data from wireless IoT devices into network protocols and is adaptable for a range of use cases. It enables remote control of BLE 5.2 and Zigbee 3.0 devices, receiving and forwarding data to cloud servers. It supports a DC 5V adapter for power supply and offers Wi-Fi data rates of up to 300Mbps and BLE data rates of up to 2Mbps.
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-040-bluetooth-cellular-lte-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-040-bluetooth-cellular-lte-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***  

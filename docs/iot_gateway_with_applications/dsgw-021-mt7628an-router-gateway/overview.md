@@ -19,8 +19,8 @@ tags:
 
 DSGW-021 Router Gateway is a 4G LTE Wi-Fi Router Gateway based on the MT7628AN Wi-Fi router SoC, specifically designed to meet the needs of entry-level smart buildings, medium-sized smart homes and smart healthcare facilities that have a growing demand for high-speed Wi-Fi.  
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-021-4g-lte-wifi-router-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-021-4g-lte-wifi-router-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***

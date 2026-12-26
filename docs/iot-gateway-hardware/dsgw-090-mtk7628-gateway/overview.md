@@ -19,8 +19,8 @@ tags:
 
 DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applications in smart homes, offices, smart apartments, IoT-based elderly care solutions, and home security control. It is powered by the MT7628AN processor and offers support for Power over Ethernet (PoE) as well as dual SIM cards. The gateway also features compatibility with multiple wireless protocols, including Wi-Fi, Zigbee 3.0, BLE, and Z-Wave. Users can establish network connections via Wi-Fi, Ethernet, and Cellular interfaces, and it can connect to smart sensors using Zigbee 3.0, BLE, and Z-Wave protocols.
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  <a href="https://www.dusuniot.com/product/dsgw-090-wireless-zigbee-poe-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Buy Now</a>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-090-wireless-zigbee-poe-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
 </div>
 
 ***
