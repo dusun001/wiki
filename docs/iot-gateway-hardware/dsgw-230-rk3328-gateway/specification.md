@@ -60,7 +60,7 @@ With its modular architecture, the DSGW-230 allows for extensive customization o
 
 ### **1.3.Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403061749075.png)
+![](/img/block-diagrams/dsgw-230-block-diagram.svg)
 
 ## **2. Mechanical Requirement**
 

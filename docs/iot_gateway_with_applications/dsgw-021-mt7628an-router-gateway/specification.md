@@ -54,7 +54,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 ### **1.3  Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/block.png)
+![](/img/block-diagrams/dsgw-021-block-diagram.svg)
 
 ## **2.  Mechanical Requirement**
 
@@ -283,7 +283,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 ### 5.1. System Block Diagram
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-021/system%20blockpng.png)
+![](/img/block-diagrams/dsgw-021-block-diagram.svg)
 
 Dusun provides an SDK that includes the OpenWRT system, drivers, and the wireless protocol stack.
 

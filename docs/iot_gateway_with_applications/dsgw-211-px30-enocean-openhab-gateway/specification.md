@@ -42,7 +42,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 ### **1.3. Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-211/block.png)
+![](/img/block-diagrams/dsgw-211-block-diagram.svg)
 
 ## **2. Mechanical Requirement**
 

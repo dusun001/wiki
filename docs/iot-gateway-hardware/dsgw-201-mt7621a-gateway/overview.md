@@ -37,7 +37,7 @@ DSGW-201 MT7621A Gateway is built on the MT7621A processor and features 512MB DD
 </div>
 
 ### Hardware Block Diagram  
-![hardware structure of DSGW-201 MT7621A Gateway](https://www.dusuniot.com/wp-content/uploads/2023/01/DSGW-201-1-1024x581.png.webp)  
+![hardware structure of DSGW-201 MT7621A Gateway](/img/block-diagrams/dsgw-201-block-diagram.svg)  
 
 ### Resources of DSGW-201 MT7621A Gateway  
 

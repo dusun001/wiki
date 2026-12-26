@@ -44,7 +44,7 @@ The DSGW-212 IoT gateway offers versatile connectivity options, Matter-enabled i
 
 ### 1.3. Hardware Block Diagram
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-212/1.png)
+![](/img/block-diagrams/dsgw-212-block-diagram.svg)
 
 ## 2. Mechanical Requirement
 

@@ -46,7 +46,7 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 </div>
 
 ### Hardware Block Diagram  
-![Hardware Block Diagram of DSGW-014 PX30K Gateway](https://www.dusuniot.com/wp-content/uploads/2023/02/DSGW-014-3-1024x605.png.webp)   
+![Hardware Block Diagram of DSGW-014 PX30K Gateway](/img/block-diagrams/dsgw-014-block-diagram.svg)   
 
 ### Resources of DSGW-014 PX30K Gateway  
 #### Basic Documents

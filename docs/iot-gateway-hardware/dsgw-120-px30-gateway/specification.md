@@ -39,7 +39,7 @@ Designed for easy installation using wall mounting, which provides a clean and s
 
 ### **1.3 Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071748584.png)
+![](/img/block-diagrams/dsgw-120-block-diagram.svg)
 
 ## 2. Mechanical Requirement
 

@@ -47,7 +47,7 @@ The DSOM-130N Core Board offers a wide range of development documents and softwa
 
 ### **2.1.Main Chip Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/20240817105759.png)
+![](/img/block-diagrams/dsom-130n-block-diagram.svg)
 
 The compatible CPU models of the core board are shown in the table below, and our company has chosen the model of MIMX8ML8CVNKZAB.
 

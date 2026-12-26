@@ -36,7 +36,7 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 ![DSGW-380 RK3588 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-inner-board-1024x461.jpg)     
 
 ### Hardware Block Diagram  
-![Hardware Block Diagram of DSGW-380 RK3588 Gateway](https://www.dusuniot.com/wp-content/uploads/2023/03/image1-1-1024x673.jpeg.webp)   
+![Hardware Block Diagram of DSGW-380 RK3588 Gateway](/img/block-diagrams/dsgw-380-block-diagram.svg)   
  
 ### Resources of DSGW-380 RK3588 Gateway
 #### Basic Documents  

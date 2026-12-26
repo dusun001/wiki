@@ -36,7 +36,7 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
 </div>
 
 ### Hardware Block Diagram  
-![Hardware Block Diagram of DSGW-081 i.MX6 ULL Gateway](https://www.dusuniot.com/wp-content/uploads/2022/09/DSGW-081-1-1024x707.png.webp)  
+![Hardware Block Diagram of DSGW-081 i.MX6 ULL Gateway](/img/block-diagrams/dsgw-081-block-diagram.svg)  
 
 ### Resources of DSGW-081 i.MX6 ULL Gateway
 #### Basic Documents  

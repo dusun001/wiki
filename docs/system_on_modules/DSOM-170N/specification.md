@@ -46,7 +46,7 @@ Despite its advanced feature set, To further enhance the development experience,
 
 ### **2.1.Main Chip Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-170N/202409061519861.png)
+![](/img/block-diagrams/dsom-170n-block-diagram.svg)
 
 
 

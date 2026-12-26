@@ -28,7 +28,7 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 ### **1.3 Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403061350518.png)
+![](/img/block-diagrams/dsgw-095-block-diagram.svg)
 
 ## **2. Product Detail**
 

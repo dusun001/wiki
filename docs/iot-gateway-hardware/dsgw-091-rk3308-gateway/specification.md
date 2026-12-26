@@ -41,7 +41,7 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 
 ### **1.3.Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-1.png)
+![](/img/block-diagrams/dsgw-091-block-diagram.svg)
 
 
 ## **2. Mechanical Requirement**

@@ -33,7 +33,7 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
 </div>
 
 ### Hardware Block Diagram  
-![Hardware Block Diagram of DSGW-092 ESP32 Gateway board](https://www.dusuniot.com/wp-content/uploads/2022/08/DSGW-092-1-1024x512.png.webp) 
+![Hardware Block Diagram of DSGW-092 ESP32 Gateway board](/img/block-diagrams/dsgw-092-block-diagram.svg) 
 
 
 ### Resources of DSGW-092 ESP32 Gateway

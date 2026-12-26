@@ -166,7 +166,7 @@ The CDGW-006 seamlessly integrates with popular public platforms like ThingsBoar
 - Support the AWS IoT platform
 
 ### 1.3. Hardware Block Diagram 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/CDGW-006/%E5%9B%BE%E7%89%87%201.png)
+![](/img/block-diagrams/cdgw-006-block-diagram.svg)
 
 ## 2. Mechanical Requirement 
 ### 2.1. Drawing

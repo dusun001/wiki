@@ -25,7 +25,7 @@ the overall business functions.
 
 ### **1.3 Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSGW%EF%BC%88Spec%EF%BC%89/DSGK-061/202407081049189.png)
+![](/img/block-diagrams/dsgk-061-block-diagram.svg)
 
 ## **2. Product Detail**
 

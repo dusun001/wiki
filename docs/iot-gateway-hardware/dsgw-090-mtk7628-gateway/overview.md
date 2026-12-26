@@ -33,10 +33,10 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 </div>
 
 ### Hardware Block Diagram  
-![Hardware Block Diagram of DSGW-090 MTK7628 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-090-hardware-block-diagram.jpg.webp)  
+![Hardware Block Diagram of DSGW-090 MTK7628 Gateway board](/img/block-diagrams/dsgw-090-block-diagram.svg)  
 
 ### Packaging List
-![Packaging List of DSGW-090 MTK7628 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-090-package-list.jpg.webp)  
+![Packaging List of DSGW-090 MTK7628 Gateway board](/img/block-diagrams/dsgw-090-block-diagram.svg)  
 
 ### Resources of DSGW-090 MTK7628 Gateway
 #### Basic Documents  

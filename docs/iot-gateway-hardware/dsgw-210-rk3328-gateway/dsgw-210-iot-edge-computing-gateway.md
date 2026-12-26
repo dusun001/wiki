@@ -101,7 +101,7 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 
 ### **1.3.Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/20231120111620-20231120112052118.png)
+![](/img/block-diagrams/dsgw-210-block-diagram.svg)
 
 ## **2. Mechanical Requirement**
 

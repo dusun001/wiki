@@ -61,7 +61,7 @@ DSGW-040 is specifically designed for the IoT gateway developer to customize the
 
 ###  **1.3 Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-040/block.png)
+![](/img/block-diagrams/dsgw-040-block-diagram.svg)
 
 ## **2. Mechanical Requirement**
 

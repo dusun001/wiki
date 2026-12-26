@@ -29,7 +29,7 @@ DSGW-512 is a Smart Apartment Gateway that can be easily installed on rails. Thi
 
 ### **1.3. Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW512/DSGW-512-SPEC-1.png)
+![](/img/block-diagrams/dsgw-512-block-diagram.svg)
 
 ## **2. Mechanical**
 

@@ -45,7 +45,7 @@ All in all, with the DSGW-120V2, IoT gateway developers can efficiently control 
 </div>
 
 ## Hardware Block Diagram  
-![hardware block diagram of DSGW-120V2 PX30 Gateway](https://www.dusuniot.com/wp-content/uploads/2022/07/DSGW-120V2-2-1024x653.png.webp)   
+![hardware block diagram of DSGW-120V2 PX30 Gateway](/img/block-diagrams/dsgw-120-block-diagram.svg)   
 
 ## Resources of DSGW-120V2 PX30 Gateway
 ### Basic Documents  

@@ -40,7 +40,7 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 
 ### Hardware Block Digram   
 
-![Hardware Block Diagram of DSGW-239 RK3328 Gateway Hub](https://www.dusuniot.com/wp-content/uploads/2022/08/DSGW-230-2-600x342.png.webp)  
+![Hardware Block Diagram of DSGW-239 RK3328 Gateway Hub](/img/block-diagrams/dsgw-230-block-diagram.svg)  
 
 ### Resources of DSGW-230 RK3328 Gateway Hub  
 #### Basic Documents  

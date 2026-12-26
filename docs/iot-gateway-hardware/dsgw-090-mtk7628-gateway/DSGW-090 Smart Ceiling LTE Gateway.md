@@ -50,7 +50,7 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 ### **1.3  Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211505510.png)
+![](/img/block-diagrams/dsgw-090-block-diagram.svg)
 
 ## **2.  Mechanical Requirement**
 

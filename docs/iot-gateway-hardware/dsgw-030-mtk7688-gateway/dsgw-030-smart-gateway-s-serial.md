@@ -46,7 +46,7 @@ Serving various industries such as smart homes, intelligent security, and pensio
 
 **1.3. Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/%E6%A1%86%E5%9B%BE.png)
+![](/img/block-diagrams/dsgw-030-block-diagram.svg)
 
 ## **2. Mechanical Requirement**
 

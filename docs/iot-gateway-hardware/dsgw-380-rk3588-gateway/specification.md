@@ -31,7 +31,7 @@ The rugged design with aluminum alloy structure, active fan cooling, rich I/O in
 - Featuring a fully industrial design, making it rugged and ready for harsh conditions
   
 ### 1.3. Hardware Block Diagram
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403070926959.png)
+![](/img/block-diagrams/dsgw-380-block-diagram.svg)
 
 ## 2. Mechanical Requirement 
 

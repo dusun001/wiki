@@ -74,7 +74,7 @@ Otherwise, DSGW-290 supports rich video and audio interfaces, HMDI output and MI
 
 ### 2.2 Hardware Block Diagram
 
-![image-20231026104209545](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20231026104209545.png)
+![image-20231026104209545](/img/block-diagrams/dsgw-290-block-diagram.svg)
 
 
 

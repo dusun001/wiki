@@ -107,7 +107,7 @@ Home Assistant Supervised is no longer pre-installed on the DSGW-210-F-1-HA. The
 
 ### **1.5. Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210HA/block.jpg)
+![](/img/block-diagrams/dsgw-210-block-diagram.svg)
 
 ## **2. Mechanical Requirement**
 

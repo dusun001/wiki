@@ -42,7 +42,7 @@ In a word,  CDGW-006 is designed with a professional focus on industrial applica
 </div>
 
 ## Hardware Block Diagram  
-![Hardware Block Diagram of CDGW-006 MT7628AN Gateway](https://www.dusuniot.com/wp-content/uploads/2022/08/CDGW-006-1-1-1024x466.png.webp)  
+![Hardware Block Diagram of CDGW-006 MT7628AN Gateway](/img/block-diagrams/cdgw-006-block-diagram.svg)  
 
 ## Resources of CDGW-006 MT7628AN Gateway
 ### Basic Documents  

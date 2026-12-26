@@ -24,7 +24,7 @@ Nordic SDK can be obtained from the following URL: https://developer.nordicsemi.
 
 ### 1.3 Hardware block diagram
 
-![image-20240106143159331](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106143159331.png)
+![image-20240106143159331](/img/block-diagrams/dsgw-092-block-diagram.svg)
 
 ## 2 Examples
 

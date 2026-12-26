@@ -23,7 +23,7 @@ DSGW-510 is a KNX data gateway that can be easily installed on rails. The produc
 ### 1.3. Hardware Block Diagram
 
 <div align="center">
-  <img src="https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW-510-KNX/2.png" width="600" />
+  <img src="/img/block-diagrams/dsgw-510-block-diagram.svg" width="600" />
 </div>
 ## 2. Mechanical Requirement
 ### 2.1. Drawing

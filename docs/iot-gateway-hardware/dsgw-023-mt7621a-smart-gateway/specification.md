@@ -37,7 +37,7 @@ DSGW-023 smart router gateway also can be a IoT gateway, it can support ZigBee, 
 
 ### 1.3 Hardware block diagram
 
-![Embedded figure](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW-023/image7.jpeg)
+![Embedded figure](/img/block-diagrams/dsgw-023-block-diagram.svg)
 
 
 ## 2. Mechanical Requirement
@@ -110,7 +110,7 @@ DSGW-023 smart router gateway also can be a IoT gateway, it can support ZigBee, 
 
 ### 5.1 System block diagram
 
-![Embedded figure](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/Spec/DSGW-023/51.png)
+![Embedded figure](/img/block-diagrams/dsgw-023-block-diagram.svg)
 
 
 Dusun provides SDK including the OpenWRT system, drivers and wireless protocol stack.

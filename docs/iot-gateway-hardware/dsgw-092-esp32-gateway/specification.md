@@ -40,7 +40,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 ### **1.3 Hardware Block Diagram**
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403071708825.png)
+![](/img/block-diagrams/dsgw-092-block-diagram.svg)
 
 ## **2. Product Detail**
 

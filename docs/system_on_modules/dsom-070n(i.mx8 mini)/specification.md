@@ -86,7 +86,7 @@ l sound amplification device system
 
 ### 2.1.  Main Chip Block Diagram
 
-![img](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image002.jpg)
+![img](/img/block-diagrams/dsom-070n-block-diagram.svg)
 
 ### 2.2.  Core Board Compatible CPU Model
 

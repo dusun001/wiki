@@ -17,7 +17,7 @@ tags:
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-3.png)
 
 ### Hardware Block Diagram  
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-1.png)
+![](/img/block-diagrams/dsgw-091-block-diagram.svg)
 
 
 ## Resources of DSGW-091 RK3308 Gateway

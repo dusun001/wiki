@@ -167,16 +167,41 @@ code {
 /* Compact reading proportions (click any image to zoom full-screen) + dark-mode glare softening */
 .markdown img {
   display: inline-block;
-  max-width: min(100%, 520px) !important;
-  max-height: 320px !important;
-  width: auto !important;
-  height: auto !important;
+  max-width: min(100%, 520px);
+  max-height: 320px;
+  width: auto;
+  height: auto;
   object-fit: contain;
   border-radius: 8px;
   margin: 0.75rem 0;
   border: 1px solid rgba(0, 0, 0, 0.06);
   cursor: zoom-in;
   transition: filter 0.2s ease, border-color 0.2s ease;
+}
+
+/* Keep side-by-side flex PCBA/board photos strictly inside the article column */
+.markdown div[style*="flex"] {
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.markdown div[style*="flex"] img {
+  max-width: calc(50% - 8px) !important;
+  max-height: 280px !important;
+  margin: 0 !important;
+}
+
+/* Vector Dusun Hardware Block Diagrams: full crisp width, no dark-mode dimming */
+.markdown img[src*="/img/block-diagrams/"] {
+  display: block;
+  max-width: min(100%, 740px) !important;
+  max-height: 440px !important;
+  width: 100%;
+  height: auto;
+  border: none;
+  filter: none !important;
 }
 
 .markdown a img {

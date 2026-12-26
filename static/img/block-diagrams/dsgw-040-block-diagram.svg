@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="DSGW-040 Hardware Block Diagram">
+  <defs>
+    <linearGradient id="socGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ED6C00"/>
+      <stop offset="100%" stop-color="#F6940B"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <filter id="socShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#ED6C00" flood-opacity="0.28"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#8B93A7"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#00C1BC"/>
+    </marker>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .card { fill: #1E212A; stroke: #313644; stroke-width: 1.2; rx: 8; }
+      .card-title { fill: #F3F4F6; font-size: 12.5px; font-weight: 700; text-anchor: middle; }
+      .card-sub { fill: #9CA3AF; font-size: 10px; font-weight: 500; text-anchor: middle; }
+      .bus-line { stroke: #6B7280; stroke-width: 1.5; fill: none; }
+      .bus-teal { stroke: #00C1BC; stroke-width: 1.8; fill: none; }
+      .bus-label { fill: #9CA3AF; font-size: 10px; font-weight: 600; text-anchor: middle; }
+      .zone-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="520" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-040</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Hardware Architecture Block Diagram</text>
+  <rect x="796" y="12" width="144" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="868" y="25.5" class="font-mono" fill="#F6940B" font-size="9.5" font-weight="700" text-anchor="middle">MT7620A · LTE HUB</text>
+
+  <rect x="24" y="68" width="190" height="422" rx="10" fill="rgba(0,193,188,0.04)" stroke="#00C1BC" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="119" y="90" class="font-mono zone-label" fill="#00C1BC" text-anchor="middle">IOT WIRELESS MODULES</text>
+
+  <g transform="translate(40, 114)">
+    <rect width="158" height="68" class="card"/>
+    <rect width="4" height="68" rx="2" fill="#00C1BC"/>
+    <text x="82" y="30" class="font-sans card-title">Zigbee 3.0</text>
+    <text x="82" y="49" class="font-mono card-sub">EFR32MG21</text>
+  </g>
+  <g transform="translate(40, 224)">
+    <rect width="158" height="68" class="card"/>
+    <rect width="4" height="68" rx="2" fill="#00C1BC"/>
+    <text x="82" y="30" class="font-sans card-title">BLE 5.0</text>
+    <text x="82" y="49" class="font-mono card-sub">EFR32BG21</text>
+  </g>
+  <g transform="translate(40, 334)">
+    <rect width="158" height="68" class="card"/>
+    <rect width="4" height="68" rx="2" fill="#00C1BC"/>
+    <text x="82" y="30" class="font-sans card-title">Z-Wave</text>
+    <text x="82" y="49" class="font-mono card-sub">ZGM130S</text>
+  </g>
+
+  <rect x="268" y="68" width="668" height="422" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2E3340" stroke-width="1.2"/>
+  <text x="286" y="90" class="font-mono zone-label">MAINBOARD SUBSYSTEM</text>
+
+  <line x1="214" y1="258" x2="264" y2="258" class="bus-teal" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+  <text x="241" y="246" class="font-mono bus-label" fill="#00C1BC">UART</text>
+  <text x="241" y="276" class="font-mono bus-label" fill="#00C1BC">USB</text>
+
+  <g transform="translate(286, 112)">
+    <rect width="136" height="48" class="card"/>
+    <rect width="3.5" height="48" rx="2" fill="#00C1BC"/>
+    <text x="70" y="21" class="font-sans card-title">Wi-Fi 2.4G</text>
+    <text x="70" y="37" class="font-mono card-sub">802.11 b/g/n</text>
+  </g>
+  <g transform="translate(286, 170)">
+    <rect width="136" height="48" class="card"/>
+    <rect width="3.5" height="48" rx="2" fill="#00C1BC"/>
+    <text x="70" y="21" class="font-sans card-title">LTE Cat-M1</text>
+    <text x="70" y="37" class="font-mono card-sub">Quectel BG96</text>
+  </g>
+  <g transform="translate(286, 228)">
+    <rect width="136" height="48" class="card"/>
+    <rect width="3.5" height="48" rx="2" fill="#00C1BC"/>
+    <text x="70" y="21" class="font-sans card-title">RAM / Flash</text>
+    <text x="70" y="37" class="font-mono card-sub">128MB + 32MB</text>
+  </g>
+  <g transform="translate(286, 286)">
+    <rect width="136" height="42" class="card"/>
+    <rect width="3.5" height="42" rx="2" fill="#64748B"/>
+    <text x="70" y="21" class="font-sans card-title">SIM Slot</text>
+    <text x="70" y="37" class="font-mono card-sub">Nano SIM</text>
+  </g>
+  <g transform="translate(286, 338)">
+    <rect width="136" height="42" class="card"/>
+    <rect width="3.5" height="42" rx="2" fill="#64748B"/>
+    <text x="70" y="21" class="font-sans card-title">LEDs</text>
+    <text x="70" y="37" class="font-mono card-sub">RF / Battery</text>
+  </g>
+
+  <path d="M 422 136 L 442 136 L 442 359 L 422 359" class="bus-line"/>
+  <line x1="422" y1="194" x2="442" y2="194" class="bus-line"/>
+  <line x1="422" y1="252" x2="442" y2="252" class="bus-line"/>
+  <line x1="422" y1="307" x2="442" y2="307" class="bus-line"/>
+  <line x1="442" y1="258" x2="488" y2="258" class="bus-line" marker-end="url(#arrow)"/>
+  <text x="466" y="246" class="font-mono bus-label">USB</text>
+  <text x="466" y="274" class="font-mono bus-label">UART</text>
+
+  <g transform="translate(454, 108)">
+    <rect width="110" height="46" class="card"/>
+    <text x="55" y="27" class="font-sans card-title" font-size="11.5">Smart Home Hub</text>
+  </g>
+  <g transform="translate(574, 108)">
+    <rect width="110" height="46" class="card"/>
+    <text x="55" y="27" class="font-sans card-title" font-size="11.5">BLE2MQTT</text>
+  </g>
+  <g transform="translate(694, 108)">
+    <rect width="110" height="46" class="card"/>
+    <text x="55" y="27" class="font-sans card-title" font-size="11.5">Cloud OTA</text>
+  </g>
+  <path d="M 509 154 L 509 172 L 749 172 L 749 154" class="bus-line"/>
+  <line x1="629" y1="154" x2="629" y2="198" class="bus-line" marker-end="url(#arrow)"/>
+
+  <g transform="translate(494, 202)" filter="url(#socShadow)">
+    <rect width="262" height="118" rx="12" fill="url(#socGrad)"/>
+    <rect x="4" y="4" width="254" height="110" rx="9" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+    <text x="131" y="44" class="font-mono" fill="#FFFFFF" font-size="21" font-weight="800" text-anchor="middle">MT7620A</text>
+    <text x="131" y="68" class="font-sans" fill="rgba(255,255,255,0.95)" font-size="12.5" font-weight="600" text-anchor="middle">MIPS24KEc 580 MHz</text>
+    <rect x="26" y="82" width="210" height="22" rx="11" fill="rgba(17,19,24,0.28)"/>
+    <text x="131" y="96.5" class="font-mono" fill="#FFF3E8" font-size="10" font-weight="600" text-anchor="middle">OpenWrt · LTE Cat-M1 + Battery</text>
+  </g>
+
+  <g transform="translate(796, 204)">
+    <rect width="124" height="54" class="card"/>
+    <rect width="3.5" height="54" rx="2" fill="#F6940B"/>
+    <text x="64" y="24" class="font-sans card-title">Ethernet</text>
+    <text x="64" y="41" class="font-mono card-sub">10/100M RJ45</text>
+  </g>
+  <g transform="translate(796, 272)">
+    <rect width="124" height="54" class="card"/>
+    <rect width="3.5" height="54" rx="2" fill="#F6940B"/>
+    <text x="64" y="24" class="font-sans card-title">Backup Battery</text>
+    <text x="64" y="41" class="font-mono card-sub">Li-ion Built-in</text>
+  </g>
+  <path d="M 796 229 L 778 229 L 778 299 L 796 299" class="bus-line"/>
+  <line x1="778" y1="261" x2="760" y2="261" class="bus-line" marker-end="url(#arrow)"/>
+
+  <g transform="translate(286, 412)">
+    <rect width="114" height="56" class="card"/>
+    <rect y="52.5" width="114" height="3.5" rx="2" fill="#F6940B"/>
+    <text x="57" y="25" class="font-sans card-title" font-size="12">DC 5V / 2A</text>
+    <text x="57" y="42" class="font-mono card-sub">Power Input</text>
+  </g>
+  <g transform="translate(412, 412)">
+    <rect width="118" height="56" class="card"/>
+    <rect y="52.5" width="118" height="3.5" rx="2" fill="#64748B"/>
+    <text x="59" y="25" class="font-sans card-title" font-size="12">PMIC</text>
+    <text x="59" y="42" class="font-mono card-sub">Auto Failover</text>
+  </g>
+  <g transform="translate(542, 412)">
+    <rect width="114" height="56" class="card"/>
+    <rect y="52.5" width="114" height="3.5" rx="2" fill="#64748B"/>
+    <text x="57" y="25" class="font-sans card-title" font-size="12">Reset Key</text>
+    <text x="57" y="42" class="font-mono card-sub">Pin Hole</text>
+  </g>
+  <g transform="translate(668, 412)">
+    <rect width="114" height="56" class="card"/>
+    <rect y="52.5" width="114" height="3.5" rx="2" fill="#ED6C00"/>
+    <text x="57" y="25" class="font-sans card-title" font-size="12">Debug UART</text>
+    <text x="57" y="42" class="font-mono card-sub">Internal TTL</text>
+  </g>
+  <g transform="translate(794, 412)">
+    <rect width="124" height="56" class="card"/>
+    <rect y="52.5" width="124" height="3.5" rx="2" fill="#64748B"/>
+    <text x="62" y="25" class="font-sans card-title" font-size="12">OpenWrt</text>
+    <text x="62" y="42" class="font-mono card-sub">Full SDK</text>
+  </g>
+  <path d="M 343 412 L 343 392 L 856 392 L 856 412" class="bus-line"/>
+  <line x1="471" y1="392" x2="471" y2="412" class="bus-line"/>
+  <line x1="599" y1="392" x2="599" y2="412" class="bus-line"/>
+  <line x1="725" y1="392" x2="725" y2="412" class="bus-line"/>
+  <line x1="625" y1="392" x2="625" y2="324" class="bus-line" marker-end="url(#arrow)"/>
+</svg>

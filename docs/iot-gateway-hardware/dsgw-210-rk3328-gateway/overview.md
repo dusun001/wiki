@@ -47,7 +47,7 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 </div>
 
 ## Hardware Block Diagram  
-![Hardware Block Diagram of DSGW-210 RK3328 Gateway Hub board](https://www.dusuniot.com/wp-content/uploads/2022/07/dsgw-210-Hardware-Block-Diagram.png)  
+![Hardware Block Diagram of DSGW-210 RK3328 Gateway Hub board](/img/block-diagrams/dsgw-210-block-diagram.svg)  
 
   
 ## Resources of DSGW-210 RK3328 Gateway Hub
