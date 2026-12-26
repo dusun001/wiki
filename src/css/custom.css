@@ -132,6 +132,10 @@ code {
   transition: filter 0.2s ease, border-color 0.2s ease;
 }
 
+.markdown a img {
+  cursor: pointer !important;
+}
+
 [data-theme='dark'] .markdown img {
   border-color: var(--ifm-toc-border-color);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
