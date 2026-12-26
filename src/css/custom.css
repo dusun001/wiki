@@ -117,23 +117,24 @@ code {
   color: var(--ifm-color-primary);
 }
 
-/* Balanced reading proportions + dark-mode glare softening + click-to-zoom */
+/* Compact reading proportions (click any image to zoom full-screen) + dark-mode glare softening */
 .markdown img {
-  display: block;
-  max-width: min(100%, 660px);
-  max-height: 460px;
-  width: auto;
-  height: auto;
+  display: inline-block;
+  max-width: min(100%, 520px) !important;
+  max-height: 320px !important;
+  width: auto !important;
+  height: auto !important;
   object-fit: contain;
   border-radius: 8px;
-  margin: 0.9rem 0;
-  border: 1px solid var(--ifm-toc-border-color);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+  margin: 0.75rem 0;
+  border: 1px solid rgba(0, 0, 0, 0.06);
   cursor: zoom-in;
   transition: filter 0.2s ease, border-color 0.2s ease;
 }
 
 [data-theme='dark'] .markdown img {
+  border-color: var(--ifm-toc-border-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
   filter: brightness(0.92);
 }
 
