@@ -31,8 +31,8 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
 ### Board of DSGW-081 i.MX6 ULL Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-positively-1024x713.jpg.webp" alt="Top of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-back-1024x713.jpg.webp" alt="Bottom of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-positively.jpg" alt="Top of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-back.jpg" alt="Bottom of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ### Hardware Block Diagram  

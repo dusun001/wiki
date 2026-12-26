@@ -25,7 +25,7 @@ DSOM-080M MediaTek MT7628AN Linux OpenWrt SoM System on Module is a cost-effecti
 ### Blcok Diagram  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/WechatIMG578-1024x839.png.webp" alt="Main Chip of DSOM-080M MT7628AN SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/WechatIMG578.png" alt="Main Chip of DSOM-080M MT7628AN SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/WechatIMG579.png.webp" alt="Core Board of DSOM-080M MT7628AN SoM" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 

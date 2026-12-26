@@ -41,8 +41,8 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 ### Board of DSGW-014 PX30K Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-back-1024x713.jpg.webp" alt="Top of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-positively-1024x713.jpg.webp" alt="Bottom of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-back.jpg" alt="Top of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-positively.jpg" alt="Bottom of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ### Hardware Block Diagram  

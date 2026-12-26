@@ -28,7 +28,7 @@ DSGW-092 ESP32 Gateway is based on the ESP32 platform with built-in FreeRTOS and
 ### Mechanical Design and Packaging List
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions-1024x557.png.webp" alt="Mechanical Design of DSGW-092 ESP32 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions.png" alt="Mechanical Design of DSGW-092 ESP32 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-090-package-list.jpg.webp" alt="Packaging List of DSGW-092 ESP32 Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 

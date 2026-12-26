@@ -27,7 +27,7 @@ DSGW-120V2 PX30 Gateway is a feature-rich, all-in-one hub designed specifically 
 ***
 ## Features of DSGW-120 PX30 Touch Screen Control Panel Gateway
 <div style={{ textAlign: 'center' }}>
-    <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/%E5%9B%BE%E7%89%874-3-1024x576.jpg.webp" alt="DSGW-120V2 smart home control panel" />
+    <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/%E5%9B%BE%E7%89%874-3.jpg" alt="DSGW-120V2 smart home control panel" />
 </div>
 
 - **High Performance**: Powered by a Rockchip PX30 Quad Core ARM Cortex-A35 processor, DSGW-120V2 offers powerful performance and versatility for optimizing your home automation experience.   
@@ -40,8 +40,8 @@ All in all, with the DSGW-120V2, IoT gateway developers can efficiently control 
 ## Board of DSGW-120V2 PX30 Touch Screen Contral Panel Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/120-positively-1024x636.jpg.webp" alt="Top of DSGW-120V2 PX30 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/120-back-1024x713.jpg.webp" alt="Bottom of DSGW-120V2 PX30 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/120-positively.jpg" alt="Top of DSGW-120V2 PX30 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/120-back.jpg" alt="Bottom of DSGW-120V2 PX30 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ## Hardware Block Diagram  

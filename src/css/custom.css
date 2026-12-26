@@ -179,17 +179,18 @@ code {
   transition: filter 0.2s ease, border-color 0.2s ease;
 }
 
-/* Keep side-by-side flex PCBA/board photos strictly inside the article column */
+/* Stack side-by-side PCBA callout diagrams cleanly at crisp 640px width (zero overflow, 2x sharper text) */
 .markdown div[style*="flex"] {
-  flex-wrap: wrap;
-  gap: 12px;
+  flex-direction: column !important;
+  align-items: center;
+  gap: 14px;
   max-width: 100%;
   overflow: hidden;
 }
 
 .markdown div[style*="flex"] img {
-  max-width: calc(50% - 8px) !important;
-  max-height: 280px !important;
+  max-width: min(100%, 640px) !important;
+  max-height: 340px !important;
   margin: 0 !important;
 }
 

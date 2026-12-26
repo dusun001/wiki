@@ -28,7 +28,7 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 ### Mechanical Design and Dimension  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions-1024x557.png.webp" alt="Mechanical Design of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions.png" alt="Mechanical Design of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/interfaces-of-zigbee-ethernet-bridge.jpg.webp" alt="External Interfaces of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 

@@ -31,7 +31,7 @@ Dusun IoT gateway hardware offers customers a complete set of **ready-made platf
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware"><b>Get Started NOW!</b></a>
 </p>
 
-[![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2-1024x573.png)](https://wiki.dusuniot.com/iot-gateway-hardware)
+[![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2.png)](https://wiki.dusuniot.com/iot-gateway-hardware)
 ***
 
 #### 2. IoT Gateway with Applications

@@ -32,8 +32,8 @@ DSGW-201 MT7621A Gateway is built on the MT7621A processor and features 512MB DD
 ### Board of DSGW-201 MT7621A Gateway  
  
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/201-positively-1024x713.jpg.webp" alt="Top of DSGW-201 MT7621A board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/201-back-1024x713.jpg.webp" alt="Bottom of DSGW-201 MT7621A board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/201-positively.jpg" alt="Top of DSGW-201 MT7621A board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/201-back.jpg" alt="Bottom of DSGW-201 MT7621A board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ### Hardware Block Diagram  

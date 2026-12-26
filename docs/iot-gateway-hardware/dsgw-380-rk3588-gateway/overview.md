@@ -33,7 +33,7 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 - **Industrial-grade Design**: DSGW-380 also features a rugged aluminum alloy design and a fan active cooling system, ensuring durability and reliable operation in demanding industrial environments. It offers a range of interfaces, including two I/Os, two HDMI ports, one RS485 port, one RS232 port, and two USB3.0 ports, allowing for versatile device connectivity.  
 
 ### Board of DSGW-380 RK3588 Gateway  
-![DSGW-380 RK3588 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-inner-board-1024x461.jpg)     
+![DSGW-380 RK3588 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-380-inner-board.jpg)     
 
 ### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-380 RK3588 Gateway](/img/block-diagrams/dsgw-380-block-diagram.svg)   

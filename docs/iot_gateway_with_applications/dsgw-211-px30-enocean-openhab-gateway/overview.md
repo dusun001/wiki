@@ -34,7 +34,7 @@ The DSGW-211 PX30 EnOcean OpenHAB Gateway is a specialized gateway designed for 
 ### Dimension and Packaging List
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsgw-210-Dimension-1024x429.png.webp" alt="Sizes of DSGW-211 EnOcean OpenHAB Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsgw-210-Dimension.png" alt="Sizes of DSGW-211 EnOcean OpenHAB Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/Package-List.jpg.webp" alt="Packages of DSGW-211 EnOcean OpenHAB Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 

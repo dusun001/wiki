@@ -17,7 +17,7 @@ Dusun IoT Gateway Hardware is dedicated to supporting IoT developers by offering
 
 Our IoT gateway hardware includes streamlined operating systems and BSP (Board Support Packages), simplifying and expediting IoT product and solution development.   
 
-![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2-1024x573.png)
+![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2.png)
 ***  
 ### Choose Your IoT Gateway Hardware for Development  
 Our IoT gateway hardware, built based on different SoCs, caters to diverse applications, from smart home automation and IoT-based healthcare to industrial edge computing, etc. Start exploring now!  

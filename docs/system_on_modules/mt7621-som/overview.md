@@ -25,7 +25,7 @@ DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clo
 ### Blcok Diagram  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/0001-1024x593.png.webp" alt="Main Chip of DSOM-090M MT7621A SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/0001.png" alt="Main Chip of DSOM-090M MT7621A SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/10/360bc50d612731f30dfd21100f3699d.png.webp" alt="Core Board of DSOM-090M MT7621A SoM" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 

@@ -23,8 +23,8 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
 ***
 ### Board of DSGW-030 MTK7688 Gateway
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-front-option-1024x713.jpg" alt="Top of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-behind-new-1024x713.jpg" alt="Bottom of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-front-option.jpg" alt="Top of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-030-hardware-behind-new.jpg" alt="Bottom of DSGW-030 MTK7688 gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ### Hardware Block Diagram  

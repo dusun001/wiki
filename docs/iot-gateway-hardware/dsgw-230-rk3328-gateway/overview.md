@@ -34,8 +34,8 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 ### Board of DSGW-230 RK3328 Gateway Hub  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-230-hardware-font-1024x713.jpg" alt="Top of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
-  <img src="https://www.dusuniot.com/wp-content/uploads/2023/04/230-back-1024x713.jpg.webp" alt="Bottom of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-230-hardware-font.jpg" alt="Top of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/04/230-back.jpg" alt="Bottom of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
 ### Hardware Block Digram   
