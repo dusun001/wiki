@@ -117,11 +117,11 @@ code {
   color: var(--ifm-color-primary);
 }
 
-/* Keep documentation images crisp and well-proportioned to 15px typography */
+/* Balanced reading proportions + dark-mode glare softening + click-to-zoom */
 .markdown img {
   display: block;
-  max-width: min(100%, 600px);
-  max-height: 400px;
+  max-width: min(100%, 660px);
+  max-height: 460px;
   width: auto;
   height: auto;
   object-fit: contain;
@@ -129,6 +129,48 @@ code {
   margin: 0.9rem 0;
   border: 1px solid var(--ifm-toc-border-color);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+  cursor: zoom-in;
+  transition: filter 0.2s ease, border-color 0.2s ease;
+}
+
+[data-theme='dark'] .markdown img {
+  filter: brightness(0.92);
+}
+
+[data-theme='dark'] .markdown img:hover {
+  filter: brightness(1);
+  border-color: var(--ifm-color-primary);
+}
+
+.dusun-img-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(9, 10, 14, 0.88);
+  backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  cursor: zoom-out;
+}
+
+.dusun-img-lightbox img {
+  max-width: 94vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 6px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+
+.dusun-img-lightbox-hint {
+  font-size: 12px;
+  color: #b0b3bc;
 }
 
 .header-shop-link:hover {
