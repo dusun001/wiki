@@ -56,7 +56,7 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 
 | Debian OS Development | Resources |
 |-----|-----|
-| Debian Firmware Packaging | [Download](https://drive.google.com/file/d/1x-8DAzvVepfEaxCmXx6PI-bN3sQHPmt-/view) |
+| Debian Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Debian SDK | [Download](https://drive.google.com/file/d/1m6Wx-GVyvAP8dgnCXifymO-pYcP4rsWs/view) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
@@ -65,8 +65,8 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 | Ubuntu OS Development | Resources |
 |-----|-----|
 | Quick Start Guide | [Download](https://drive.google.com/file/d/1Vh_KMz24UfC93CNsCdVUoOhZd3UFcR1V/view) |
-| Ubuntu Firmware Packaging | [Download](https://drive.google.com/file/d/1i1gZl6JOMwTnBoJEWrPr00nOgEiZ2pRQ/view) |
-| Ubuntu SDK | [Download](https://drive.google.com/file/d/1NmUuKUEguMVxOQfWGyjAQtACm5HgV5Dx/view) |
+| Ubuntu Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Ubuntu SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1EsSlYPoo3sobR2fjGW-7dpIRZty6pToG/view) |
@@ -79,8 +79,8 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
-| BLE2MQTT | [Download](https://drive.google.com/file/d/1KptreJ1ia3MCavzLcpWJiclR_h7vtcCM/view) |
-| Zigbee2MQTT | [Download](https://drive.google.com/file/d/1dC-1jHkZxDA0hMAxHlBIxipioy-BF-iS/view) |
+| BLE2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Zigbee2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
 | OpenThread for OTBR | [Download](https://drive.google.com/file/d/1roK7tqAJO1-1PvFuKcUTJpnwSYSPF6cu/view) |
 | Matter Development | [Download](https://drive.google.com/file/d/1y2lsBK_368xx6XQF_Bb3yiXd_8CrVCBo/view) |

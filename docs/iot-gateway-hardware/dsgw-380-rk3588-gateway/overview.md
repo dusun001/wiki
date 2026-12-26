@@ -53,8 +53,8 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 
 | Firmware | Resources |
 |-----|-----|
-| Debian Image Firmware Packaging | [Download](https://drive.google.com/file/d/13WKaVqAEsfmyyozKLzFdcFjPJKPZAm-p/view) |
-| Debian SDK | [Download](https://drive.google.com/file/d/1dRNIEFEpRUcsQI2o0N0aUCymPj9qXy46/view) |
+| Debian Image Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Debian SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 
 | Flash Tool | Resources |
@@ -66,9 +66,9 @@ DSGW-380 RK3588 Gateway is a flagship AI edge computer gateway offered by Dusun 
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
-| BLE2MQTT | [Download](https://drive.google.com/file/d/1KptreJ1ia3MCavzLcpWJiclR_h7vtcCM/view) |
-| Zigbee2MQTT | [Download](https://drive.google.com/file/d/1ebZTewPkIDaeCXxserJGSMByh5a9wf-j/view) |
-| Z-Wave2MQTT | [Download](https://drive.google.com/file/d/1dC-1jHkZxDA0hMAxHlBIxipioy-BF-iS/view) |
+| BLE2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Zigbee2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Z-Wave2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | OpenThread Border Router | [Download](https://drive.google.com/file/d/1roK7tqAJO1-1PvFuKcUTJpnwSYSPF6cu/view) |
 | Matter | [Download](https://drive.google.com/file/d/16uOJNLMCvWY36V27KdKxZgQW8jWwG0l4/view?usp=share_lin) |  
 

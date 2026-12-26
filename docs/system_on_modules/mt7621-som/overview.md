@@ -43,7 +43,7 @@ DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clo
 
 | Coreboard Development | Resources |
 |-----|-----|
-| Software Quick Start Guide | [Download](https://drive.google.com/file/d/1lA1SfLAfkJ2NgD9dv2vl2NKjYwpIgVBA/view) |
+| Software Quick Start Guide | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Hardware Quick Start | [Download](https://drive.google.com/drive/folders/1KrGvl5JbOQ4E4TsFjx6ayJRH5tBhcNQj) |
 | MT7621A SDK | [Download](https://drive.google.com/file/d/1m8Fjl_NfXq15rmPuTXJ1xFIg-5ByTZNM/view) |
 | Firmware Image | [Download](https://drive.google.com/file/d/1GOs33b46BZ7MdBUgf4CAhxg2TpncxiMa/view) |
@@ -51,7 +51,7 @@ DSOM-090M MediaTek MT7621A SoM(System on Module) is equipped a up to 880 MHz clo
 | Carrier Board Development | Resources |
 |-----|-----|
 | Carrier Board Datasheet | [Download](https://drive.google.com/drive/folders/10rR6Qky3lcfO-UqU1o7S_84SQ00ho4Np) |
-| Carrier Board Schematic | [Download](https://drive.google.com/file/d/1hm5s8kQ8HPkyQtWNVOv48PkzfYJVA18p/view) |
+| Carrier Board Schematic | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Hardware Development Guid | [Download](https://drive.google.com/file/d/13cuOhKy5gbw8p3ELWJ4tRUYF5XrB_mNy/view) |
 
 | Available Tools | Resources |

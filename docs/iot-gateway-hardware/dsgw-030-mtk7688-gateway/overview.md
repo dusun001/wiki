@@ -45,7 +45,7 @@ DSGW-030 MTK7688 gateway serves as a message bridge between Microsoft Azure IoT 
 | Firmware | Resources |
 |-----|-----|
 | MTK7688 Firmware Packaging | [Download](https://drive.google.com/file/d/1J7Pl9wVi600WFled76Ld04G3Avq4KTAl/view) |
-| SDK | [Download](https://drive.google.com/file/d/1zauO1z8IraQgokiZshrWMjNr3KAgzvWZ/view) |
+| SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |

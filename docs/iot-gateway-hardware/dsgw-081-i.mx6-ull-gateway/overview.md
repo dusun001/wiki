@@ -52,15 +52,15 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
 
 | Firmware | Resources |
 |-----|-----|
-| i.MX6 ULL Firmware Packaging | [Download](https://drive.google.com/file/d/11r1K-HV2KOyh42CDS3AMy0KNPgKTqiU1/view) |
-| Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1ubBzHn8WpnLizxs_aoiS1gYEWLh0umqt/view) |
-| BLE Module Firmware | [Download](https://drive.google.com/file/d/19crpASNf0t0Te7yj556_5ULyC38laSJt/view) |
+| i.MX6 ULL Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Zigbee Module Firmware | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| BLE Module Firmware | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |
 
 | Tools | Resources |
 |-----|-----|
-| i.MX6 ULL Complier Toolchain | [Download](https://drive.google.com/file/d/1oAeFltPW3DgGZY9B7YkFavzPoiCtygRA/view) |
-| Burning Tool Download | [Download](https://drive.google.com/file/d/11r1K-HV2KOyh42CDS3AMy0KNPgKTqiU1/view) |
+| i.MX6 ULL Complier Toolchain | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Burning Tool Download | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 
 
 | Available Third-party Software | Resources |

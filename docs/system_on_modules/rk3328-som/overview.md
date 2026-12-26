@@ -47,7 +47,7 @@ DSOM-010R RK3328 SoM is designed based on Rockchip RK3328 processor, supports ri
 | Software Quick Start Guide | [Download](https://drive.google.com/file/d/1ooJsc-D4HAShjgN7NzN40OvxlJk-jYp6/view) |
 | Hardware Quick Start | [Download](https://drive.google.com/drive/folders/1J1QKHlnTy-FP08wGkQ0OxWHqM__ATQPo) |
 | RK3328 SDK | [Download](https://drive.google.com/file/d/1TI_iZeKQXe4HQqoXIx616gi6RZl-ZMPY/view) |
-| Firmware Image | [Download](https://drive.google.com/file/d/1mYO3jNurlbAGwoLvumYwsgSWXby5yMJI/view) |
+| Firmware Image | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 
 | Carrier Board Development | Resources |
 |-----|-----|

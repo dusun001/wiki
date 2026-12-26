@@ -61,8 +61,8 @@ All in all, with the DSGW-120V2, IoT gateway developers can efficiently control 
 
 | Core Development | Resources |
 |-----|-----|
-| Android SDK | [Download](https://drive.google.com/drive/folders/133nDmBorFQO3yiMvkAcHC068C8G0PGQI) |
-| PX30 Firmware Packaging | [Download](https://drive.google.com/file/d/1MC9sXEB-A2s_mH8D371MCfCvyvJtp3hq/view) |
+| Android SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| PX30 Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1EsSlYPoo3sobR2fjGW-7dpIRZty6pToG/view) |
@@ -76,7 +76,7 @@ All in all, with the DSGW-120V2, IoT gateway developers can efficiently control 
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
-| BLE2MQTT | [Download](https://drive.google.com/file/d/1KptreJ1ia3MCavzLcpWJiclR_h7vtcCM/view) |
+| BLE2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee2MQTT | [Download](https://drive.google.com/file/d/1o7p6S60RcKacsq6ariaePoo7g3JaJf7B/view) |
 | Z-Wave JS | [Download](https://drive.google.com/file/d/159EgS0lq78NnbQwnS400cyCKoQrofbGk/view) |
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |

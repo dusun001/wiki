@@ -59,8 +59,8 @@ DSGW-021 Router Gateway is a 4G LTE Wi-Fi Router Gateway based on the MT7628AN W
 
 | Firmware | Resources |
 |-----|-----|
-| MT7628AN Firmware Packaging | [Download](https://drive.google.com/file/d/1oVEe95rvPlrDv7w6sFo_7Q9LobaYnRTC/view) |
-| SDK | [Download](https://drive.google.com/file/d/1GL2v0jHxG7Wn_j5ZzDdlwGR-3w8atU7s/view) |
+| MT7628AN Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1LBzxiZGn5fgwcTvYcb3Lhq0w15NebqGp/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 

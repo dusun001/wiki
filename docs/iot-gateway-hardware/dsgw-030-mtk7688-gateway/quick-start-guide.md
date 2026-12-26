@@ -218,7 +218,7 @@ sysupgrade -n -F /tmp/openwrt-ramips-mt76x8-DSI0177-squashfs-sysupgrade.bin
 
 - connect uart serial tool to the board’s debug uart port  
 
-![image-20240105173046603](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-030/6-1-1.pngg)
+![image-20240105173046603](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-030/6-1-1.png)
 
 - config the serial tools’s uart config  
 
