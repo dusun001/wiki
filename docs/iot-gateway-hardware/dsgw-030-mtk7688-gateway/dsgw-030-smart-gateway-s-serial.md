@@ -7,7 +7,7 @@
 
 </div>
 
-# **Model List**
+## **Model List**
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -27,9 +27,9 @@
 | DSGW-030-4        | 64MB | 16MB  | ●            | ●               | ●         |        |
 | DSGW-030-5        | 64MB | 16MB  | ●            |                 | ●         | ●      |
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1 Purpose and Description**
+### **1.1 Purpose and Description**
 
 DSGW-030 is specifically designed for the IoT developer to customize the firmware logic. The developer can build custom firmware from the bottom layer of the hardware. It aims to accelerate IoT Gateway development with pre-integrated, comprehensive, and fully documented out-of-the-box guidance and support.
 
@@ -48,21 +48,21 @@ Serving various industries such as smart homes, intelligent security, and pensio
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/%E6%A1%86%E5%9B%BE.png)
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1 Drawing**
+### **2.1 Drawing**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/%E5%9B%BE%E7%89%87%201.jpg)
 
-## **2.2. Interface and Dimensions**
+### **2.2. Interface and Dimensions**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/inter.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/dimen.png)
 
-# **3. Specification**
+## **3. Specification**
 
-## **3.1 Technical Specification**
+### **3.1 Technical Specification**
 
 | **Category**          | **Specifications**                                           |
 | --------------------- | ------------------------------------------------------------ |
@@ -80,9 +80,9 @@ Serving various industries such as smart homes, intelligent security, and pensio
 | Operating humidity    | 10%~90%                                                      |
 | IP Rating             | IP 22                                                        |
 
-## **3.2 Communication Performance**
+### **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -133,7 +133,7 @@ Serving various industries such as smart homes, intelligent security, and pensio
 
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-### **3.2.2 Bluetooth Performance**
+#### **3.2.2 Bluetooth Performance**
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -145,7 +145,7 @@ Serving various industries such as smart homes, intelligent security, and pensio
 - E.i.r.p (Equivalent Isotopically Radiated power) (mW) < 10mW
 - Bandwidth (MHz):2MHz Modulation: GFSK
 
-### **3.2.3 Zigbee Performance**
+#### **3.2.3 Zigbee Performance**
 
 * Range: 100 meters maximum, open field
 * Transmit Power:17.5dBm
@@ -159,7 +159,7 @@ Serving various industries such as smart homes, intelligent security, and pensio
 * Bandwidth (MHz):5MHz
 * Modulation: OQPSK
 
-# **4. QA Requirement**
+## **4. QA Requirement**
 
 | **Information Description** | **Standard(Yes) Custom(No)** |
 | --------------------------- | ---------------------------- |
@@ -169,21 +169,21 @@ Serving various industries such as smart homes, intelligent security, and pensio
 | Reliability Testing         | Yes                          |
 | Certification               | FCC,CE                       |
 
-# **5. Software Requirements**
+## **5. Software Requirements**
 
 This software is built on the MTK platform and runs on the OpenWrt system. It supports Wi-Fi, Zigbee 3.0, BLE5.2, Z-Wave, OTA, and MQTT.
 
-## **5.1 Definitions**
+### **5.1 Definitions**
 
-### **5.1.1.   Boot Up**
+#### **5.1.1.   Boot Up**
 
 Upon power insertion, both the green and yellow LEDs light up. Once the yellow LED turns off and the green LED starts blinking and remains lit, the gateway has successfully booted up.
 
-### **5.1.2.   Reset**
+#### **5.1.2.   Reset**
 
 Press and hold the button for 10 seconds to perform a reset. This will erase all matched information.
 
-### **5.1.3.   LED Indicators**
+#### **5.1.3.   LED Indicators**
 
 Green LED: Indicates system startup.
 
@@ -191,27 +191,27 @@ Yellow LED: Signals operation of Zigbee/Z-Wave. When the gateway communicates wi
 
 Red LED: Used to indicate connectivity with the cloud. If the gateway connects successfully, the Red LED turns off. If the connection fails, it remains lit.
 
-### **5.1.4.   Wi-Fi Configuration**
+#### **5.1.4.   Wi-Fi Configuration**
 
 The Wi-Fi supports both AP and client modes, which can be switched as needed. The name of the AP: xxxxxxx. Password: xxxxxxx.
 
-### **5.1.5.   Zigbee Configuration**
+#### **5.1.5.   Zigbee Configuration**
 
 The Zigbee stack, version 3.0, supports ZHA, GreenPower, ZLL, and more. It is compatible with most clusters of ZigBee devices, such as door sensors, leak sensors, motion sensors, temperature and humidity sensors, smart plugs, smart lamps, smoke sensors, curtains, and so on. Devices can be added via the web or command.
 
-### **5.1.6.   BLE Configuration**
+#### **5.1.6.   BLE Configuration**
 
 The gateway supports iBeacon, Eddystone, BLE sensors, and the SIG mesh function.
 
-### **5.1.7.   OTA**
+#### **5.1.7.   OTA**
 
 The gateway's firmware can be upgraded over the network.
 
-### **5.1.8.   MQTT**
+#### **5.1.8.   MQTT**
 
 The gateway supports the MQTT protocol for cloud connectivity.
 
-# **6. Application**
+## **6. Application**
 
 | Application NO | Function Introduction                                    | Model Name                 |
 | -------------- | -------------------------------------------------------- | -------------------------- |
@@ -219,13 +219,13 @@ The gateway supports the MQTT protocol for cloud connectivity.
 | AP-02          | Manage, monitor and control   smart household appliances | DSGW-030-1      DSGW-030-3 |
 | AP-03          | SIG Mesh                                                 | DSGW-030-2                 |
 
-## **6.1.  AP-01 Beacons for Indoor Guidance and Location**
+### **6.1.  AP-01 Beacons for Indoor Guidance and Location**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/AP-01.jpg)
 
 Beacons attached to the assets to be tracked emit BLE signals, which are received by the Smart Gateway installed within the building. The Gateway processes this data and sends it to a server via Wi-Fi or Ethernet. The positions of the assets are then displayed on a map, and motion statistics can be retrieved
 
-## **6.2.  AP-02 Smart Home IoT**
+### **6.2.  AP-02 Smart Home IoT**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/AP-02.png)
 
@@ -255,7 +255,7 @@ Bluetooth mesh offers a variety of network configuration options based on the de
 
 In an effort to support standardization, validate implementation recommendations, and evaluate the performance of a Bluetooth mesh network comprised of hundreds of devices, we conducted a comprehensive stack implementation of the Bluetooth Mesh Profile using a system-level simulator
 
-# **7.  What’s in the Box**
+## **7.  What’s in the Box**
 
 | Item          | Quantity | Note |
 | ------------- | -------- | ---- |
@@ -263,7 +263,7 @@ In an effort to support standardization, validate implementation recommendations
 | Network Cable | 1        |      |
 | Adapter       | 1        |      |
 
-# **8.  Certification List**
+## **8.  Certification List**
 
 | NO   | Certificate Title | Abstract                           |                             |
 | ---- | ----------------- | ---------------------------------- | --------------------------- |
@@ -275,26 +275,26 @@ In an effort to support standardization, validate implementation recommendations
 | 7    | Canada IC         | Technical Acceptance   Certificate | Figure 6 Canada IC          |
 | 8    | KC                |                                    | Figure 7 KC                 |
 
-## **Zigbee**
+### **Zigbee**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/zigbee.jpg)
 
-## **BQB**
+### **BQB**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/BQB.jpg)
 
-## **CE**
+### **CE**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/CE.jpg)
 
-## **FCC**
+### **FCC**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/FCC.jpg)
 
-## **Canada IC**
+### **Canada IC**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/IC.jpg)
 
-## **KC**
+### **KC**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-030/KC.jpg)

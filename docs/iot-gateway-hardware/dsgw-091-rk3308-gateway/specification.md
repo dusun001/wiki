@@ -7,7 +7,7 @@
 
 </div>
 
-## **Model List**
+### **Model List**
 
 | Model      | Wi-Fi 2.4G/5G | Ethernet      | Bluetooth 5.2 | Zigbee3.0 | Z-Wave    | Lora     |
 | ---------- | ------------- | ------------- | ------------- | --------- | --------- | ---------|
@@ -16,16 +16,16 @@
 | DSGW-091-3 | ●             | ●             | ●             | ●         |           |          |
 | DSGW-091-4 | ●             | ●             |               | ●         | ●         | ●        |
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1. Purpose and Description**
+### **1.1. Purpose and Description**
 
 DSGW-091 is an IoT Linux Gateway with multiple wireless protocols. It provides reliable connectivity 
 for a wide range of wireless IoT devices. The gateway’s modular architecture provides the ability to 
 customize many gateway features providing an off-the-shelf solution that meets your exact needs. 
 Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wave, LoRa.
 
-## **1.2.Purpose and Description**
+### **1.2.Purpose and Description**
 
 - OS: Linux
 - USB 5Vtype C Power supply and PoE Power supply
@@ -39,21 +39,21 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 - Support Lora
 - One WAN/LAN variable network port
 
-## **1.3.Hardware Block Diagram**
+### **1.3.Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-1.png)
 
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1.  Drawings**
+### **2.1.  Drawings**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-2.png)
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-091/spec-3.png)
 
-# **3.  Specification**
+## **3.  Specification**
 
-## **3.1.  Technical Specification**
+### **3.1.  Technical Specification**
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -68,9 +68,9 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 | Cooling               | Heat dissipation silicone/aluminum                           |
                                                     |
 
-# **3.2 Communication Performance**
+## **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: 
 - IEEE802.11ac,IEEE802.11a,IEEE802.11n,IEEE802.11g,IEEE802.11b
@@ -113,14 +113,14 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
 
-### **3.2.2 Zigbee3.0 Performance**
+#### **3.2.2 Zigbee3.0 Performance**
 
 - TX Power: 19.5dBm
 - Range: 100 meters maximum, open filed
 - Receiving Sensibility: -94dBm
 - Frequency offset: +/-20KHZ
 
-### **3.2.3 BLE Performance**
+#### **3.2.3 BLE Performance**
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -133,14 +133,14 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 - Bandwidth (MHz):2MHz 
 - Modulation: GFSK
 
-### **3.2.4 Z-WAVE Performance**
+#### **3.2.4 Z-WAVE Performance**
 
 - TX power up to 13dBm
 - RX sensitivity: @100kbps -97.5dBm
 - Range: 100 meters maximum, open filed
 - Default Frequency: 916MHz(Different country with different frequency)
 
-### **3.2.5 LoRa Performance**
+#### **3.2.5 LoRa Performance**
 
 - Frequency band support: EU868,US915
 - TX power up to 20dBm
@@ -153,12 +153,12 @@ Wireless protocol option including Bluetooth, Wi-Fi, Ethernet, USB, ZigBee, Z-wa
 - Omnidirectional
 - Lora working mode:Full/half-duplex(optional)
 
-### **3.2.6 Ethernet Performance**
+#### **3.2.6 Ethernet Performance**
 
 - 10/100Mbps
 <br />
 
-# **4. QA Requirement**
+## **4. QA Requirement**
 
 | **Information Description** | **Standard(Yes) Custom(No)** |
 | --------------------------- | ---------------------------- |

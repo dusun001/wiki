@@ -7,7 +7,7 @@
 
 </div>
 
-## **Model List**
+### **Model List**
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -85,15 +85,15 @@
 
  **DSGW-210       -x**  （Hardware Configuration Information( including RAM eMMC)）**-n**（Wireless Protocol Combination）
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1. Purpose and Description**
+### **1.1. Purpose and Description**
 
 The DSGW-210 is an IoT gateway featuring multiple protocols and edge computing capabilities. It ensures reliable connectivity for a broad array of wireless IoT devices. Its modular architecture allows the gateway to customize various features, delivering an off-the-shelf solution tailored to your specific requirements. Available options include LTE, Bluetooth 5.2 , Wi-Fi 2.4/5G , Ethernet, USB2.0, Zigbee, Z-Wave, and Li-ion battery backup.
 
 The DSGW-210 IoT gateway offers versatile connectivity options and edge computing capabilities, making it suitable for various applications across multiple fields. Key areas include smart homes, industrial IoT, agriculture, energy management, transportation, healthcare, smart cities, and retail. This flexibility allows the DSGW-210 to manage and integrate IoT devices, optimize processes, monitor equipment, and improve efficiency across various scenarios, providing a comprehensive solution for diverse applications.
 
-## **1.2.Purpose and Description**
+### **1.2.Purpose and Description**
 
 - Support 5V USB type-c power supply
 - Support IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE 802.11b Protocol
@@ -103,27 +103,27 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 - One USB2.0 port
 - Backup Li-battery
 
-## **1.3.Hardware Block Diagram**
+### **1.3.Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/%E5%9B%BE%E7%89%87%201.png)
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1.  Drawings**
+### **2.1.  Drawings**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/drawing1.png)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/drawing2.png)
 
-## **2.1.  Interface and Dimension**
+### **2.1.  Interface and Dimension**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/Inter%2BDimen.jpg)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/Inter%2BDimen2.png)
 
-# **3.  Specification**
+## **3.  Specification**
 
-## **3.1.  Technical Specification**
+### **3.1.  Technical Specification**
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
@@ -150,9 +150,9 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 | Operating humidity    | 10%~90%                                                      |
 | IP rating             | IP22                                                         |
 
-# **3.2 Communication Performance**
+## **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -192,7 +192,7 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 - Bandwidth (MHz):20MHz/40MHz
 - Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-### **3.2.2 Bluetooth Performance**
+#### **3.2.2 Bluetooth Performance**
 
 - TX Power: 19.5dBm
 - Range: 150 meters minimum, open filed
@@ -205,7 +205,7 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 - Bandwidth (MHz):2MHz 
 - Modulation: GFSK
 
-### **3.2.3 ZigBee Performance**
+#### **3.2.3 ZigBee Performance**
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -218,21 +218,21 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-### **3.2.4 Z-Wave Performance**
+#### **3.2.4 Z-Wave Performance**
 
 - TX power up to13dBm(20mW)
 - RX sensitivity: @100kbps-97.5dBm
 - Range: 100 meters maximum, open filed
 - Default Frequency: 916MHz(Different country with different frequency)
 
-### **3.2.5 Lte CatM1**
+#### **3.2.5 Lte CatM1**
 
 - Operation Frequency Band: 850/900/1800/1900MHZ
 - Global:LTE:FDD:B1/B2/B3/B4/B5/B8/B12/B13/B18/B19/B20/B26/B28
 - North America: LTETDD:B2/B4/B12/B13
 - LTE TDD:B39(for cat.M1only)
 
-### **3.2.6 Lte Cat4**
+#### **3.2.6 Lte Cat4**
 
 - LTE-FDD: B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28
 - LTE-TDD: B38/B39/B40/B41
@@ -241,7 +241,7 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 
 
 
-### **3.2.7 Lte Cat1**
+#### **3.2.7 Lte Cat1**
 
 - LTE FDD: B2/B4/B5/B12/B13
 - WCDMA:B2/B4/B5
@@ -249,13 +249,13 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 
 
 
-### **3.2.8 WAN/LAN**
+#### **3.2.8 WAN/LAN**
 
 - 10/100Mbps
 
 
 
-# **4. QA Requirement**
+## **4. QA Requirement**
 
 | Information Description |  Standard(Yes) Custom(No)  |
 | :---------------------: | :------------------------: |

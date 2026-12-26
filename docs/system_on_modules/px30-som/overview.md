@@ -3,7 +3,7 @@ description: DSOM-020R PX30K SoM is a 64-bit industrial-grade power-efficient bo
 title: DSOM-020R Rockchip PX30K SoM System on Module
 ---
 
-# DSOM-020R PX30K SoM  
+## DSOM-020R PX30K SoM  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsom-020r-front.png.webp" alt="DSOM-020R PX30K SoM" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -17,7 +17,7 @@ DSOM-020R Rockchip PX30K 1.3GHz Cortex A53 Quad-core System on Module adopts 64-
 
 ***
 
-## Features
+### Features
 - **Advanced Multimedia Processing**: Rockchip PX30K system on module can finish Hardware Decoding (Dual VOP and multi-format 1080P @60fps video decoding and 1080P encoding) as well as Intelligent Voice Interaction (Compatible with far-field microphone array for AI intelligent voice interaction).   
 - **Rich Interfaces** Rockchip PX30 SoM has rich exploitable interfaces including 8 PWM, 1 SDIO, 6 UART, 4 I2C, 1 I2S, 2 SPI, 2 USB 2.0, 1 MIPI, multiple GPIO, and 3 ADC, as well as 1 10/100 Mbps RMII Ethernet interface (need external PHY chip).   
 - **Versatile Solution for AIoT**: Rockchip PX30K ARM Quad-core Cortex A53 1.3GHz System on Module can be widely used in various AIoT equipment, such as vending machine, vehicle control, game equipment, commercial display, medical equipment, and industrial computer.     
@@ -25,15 +25,15 @@ DSOM-020R Rockchip PX30K 1.3GHz Cortex A53 Quad-core System on Module adopts 64-
 
 This RK3308 SoM’s operation temperature is -20-85°C and powered by industrial-grade low-power processor.  It’s size in about 45mm*45mm. 
 
-## Blcok Diagram  
+### Blcok Diagram  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSOM-020R-Dimensions.png.webp" alt="Main Chip of DSOM-020R PX30K SoM" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSOM-020R-Package.png.webp" alt="Core Board of DSOM-020R PX30K SoM" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Resources
-### Basic Documents  
+### Resources
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/specification">Specification</a>
@@ -41,7 +41,7 @@ This RK3308 SoM’s operation temperature is -20-85°C and powered by industrial
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/quick-start-guide">Quick Start Guide</a>
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/faqs">FAQs</a> 
 </div>
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Coreboard Development | Resources |
 |-----|-----|
@@ -59,7 +59,7 @@ This RK3308 SoM’s operation temperature is -20-85°C and powered by industrial
 | Flash Tool | [Download](https://drive.google.com/file/d/1mn0I_zx5Nm5TjAWFV1NpNv1ZS10Muv1v/view) |
 | Driver Assistant | [Download](https://drive.google.com/file/d/1SHFY5v_j1Yzl1yUVCnz4lPKqKlaj4p8j/view) |
  
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -82,7 +82,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

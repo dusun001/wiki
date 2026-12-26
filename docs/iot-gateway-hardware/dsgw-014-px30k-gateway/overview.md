@@ -12,7 +12,7 @@ tags:
 ---
 
 
-# DSGW-014 PX30K Gateway Intro  
+## DSGW-014 PX30K Gateway Intro  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/DSGW-014-4.jpg.webp" alt="DSGW-014 PX30K Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,7 +25,7 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 </div>
 
 ***  
-## Features of DSGW-014 PX30K Gateway  
+### Features of DSGW-014 PX30K Gateway  
 
 <div style={{ textAlign: 'center' }}>
     <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-014-Multi-Protocol-ip66.png.webp" alt="DSGW-014 PX30K Gateway" />
@@ -38,18 +38,18 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 
 ***
 
-## Board of DSGW-014 PX30K Gateway  
+### Board of DSGW-014 PX30K Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-back-1024x713.jpg.webp" alt="Top of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/014-positively-1024x713.jpg.webp" alt="Bottom of DSGW-014 PX30K Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-014 PX30K Gateway](https://www.dusuniot.com/wp-content/uploads/2023/02/DSGW-014-3-1024x605.png.webp)   
 
-## Resources of DSGW-014 PX30K Gateway  
-### Basic Documents
+### Resources of DSGW-014 PX30K Gateway  
+#### Basic Documents
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-014-px30k-gateway/specification">Specification</a>
@@ -58,7 +58,7 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-014-px30k-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Core Development | Resources |
 |-----|-----|
@@ -70,14 +70,14 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 | Burning Tool | [Download](https://drive.google.com/file/d/1CYM9ey8GB-ZnZ-rpbUxq7TCjShNKgawO/view) |  
 | Driver Assistant | [Download](https://drive.google.com/file/d/19rEtH-u8_8wTNEcffrH5ISgsF_VTIWa6/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
 | Zigbee2MQTT | [Download](https://drive.google.com/file/d/1o7p6S60RcKacsq6ariaePoo7g3JaJf7B/view) |
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -100,7 +100,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

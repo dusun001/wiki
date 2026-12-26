@@ -72,7 +72,7 @@ All in all, with the DSGW-120V2, IoT gateway developers can efficiently control 
 | Android Burning Tool | [Download](https://drive.google.com/file/d/1CYM9ey8GB-ZnZ-rpbUxq7TCjShNKgawO/view) |
 | Driver Assistant Upgrade Tool | [Download](https://drive.google.com/file/d/1CH0o4f-HvvJwYiH-Ub2Da42_sEMWCasm/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |

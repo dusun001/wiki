@@ -11,12 +11,12 @@ tags:
 ---
 
 
-# IoT Gateway with Applications  
+## IoT Gateway with Applications  
 At Dusun IoT, we understand that not everyone is enthusiastic about **[programmable gateways](https://www.dusuniot.com/landing-pages/iot-programmable-gateway/)**.** That's why we offer a hassle-free solution with our **[smart gateways](https://www.dusuniot.com/landing-pages/smart-gateways/)**, which come with pre-installed user-friendly applications and certified cloud platform software. With this convenient setup, you can easily add devices to your smart automation system without the need for any programming knowledge.  
 
 ![iot gateway hardware with software](https://www.dusuniot.com/wp-content/uploads/2023/10/iot-gateway-hardware-with-software.jpg)  
 
-## Enjoy Plug & Play Convenience with Pre-installed Software/Applications  
+### Enjoy Plug & Play Convenience with Pre-installed Software/Applications  
 With Dusun IoT, setting up your smart home automation system is a breeze. Our smart gateways come equipped with pre-installed software like Home Assistant and OpenHAB, enabling you to automate your home without the complexities of configuration or programming. Simply plug in your devices and experience the convenience of a smart experience at your fingertips.  
 
 <div class="iot-list">
@@ -115,7 +115,7 @@ With Dusun IoT, setting up your smart home automation system is a breeze. Our sm
 
 ***
 
-## Seamless Integration with Pre-certified IoT Cloud Platforms  
+### Seamless Integration with Pre-certified IoT Cloud Platforms  
 To ensure seamless connectivity, our IoT gateways are designed to integrate effortlessly with popular cloud platforms such as AWS, Azure, and Thingsboard. These platforms have pre-certified our gateways, guaranteeing smooth and reliable free-code integration. Now you can effortlessly connect and manage your devices across multiple platforms, enhancing the functionality of your smart home system.
 
 <div style={{alignItems: 'center'}}>
@@ -124,7 +124,7 @@ To ensure seamless connectivity, our IoT gateways are designed to integrate effo
   </a>
 </div>   
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -148,7 +148,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
 </table>
 
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

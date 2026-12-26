@@ -12,7 +12,7 @@ tags:
 ---
 
 
-# DSGW-090 MTK7628 Gateway Intro  
+## DSGW-090 MTK7628 Gateway Intro  
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-090-gray-front.png.webp" alt="DSGW-090 MTK7628 Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
 </div>
@@ -25,21 +25,21 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 
 ***
 
-## Mechanical Design and Dimension  
+### Mechanical Design and Dimension  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/08/dsgw-090-Dimensions-1024x557.png.webp" alt="Mechanical Design of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/interfaces-of-zigbee-ethernet-bridge.jpg.webp" alt="External Interfaces of DSGW-090 MTK7628 Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-090 MTK7628 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-090-hardware-block-diagram.jpg.webp)  
 
-## Packaging List
+### Packaging List
 ![Packaging List of DSGW-090 MTK7628 Gateway board](https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-090-package-list.jpg.webp)  
 
-## Resources of DSGW-090 MTK7628 Gateway
-### Basic Documents  
+### Resources of DSGW-090 MTK7628 Gateway
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-090-mtk7628-gateway/specification">Specification</a>
@@ -48,7 +48,7 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-090-mtk7628-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Core Development | Resources |
 |-----|-----|
@@ -58,7 +58,7 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Blufi BLE Beacon | [Download](https://drive.google.com/file/d/1hsI4kKU-JlkuX17M8tJWvgcb-M8j_ECv/view) |
@@ -66,7 +66,7 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 | Zigbee2MQTT | [Download](https://drive.google.com/file/d/1ebZTewPkIDaeCXxserJGSMByh5a9wf-j/view) |
 | Z-Wave2MQTT | [Download](https://drive.google.com/file/d/1dC-1jHkZxDA0hMAxHlBIxipioy-BF-iS/view) |  
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -90,7 +90,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
 </table>
 
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

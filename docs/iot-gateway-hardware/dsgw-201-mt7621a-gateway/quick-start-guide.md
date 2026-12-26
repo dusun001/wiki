@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-# 1.  **Introduction**
+## 1.  **Introduction**
 
 This Quick Start Guide explains the basics: 
 
@@ -10,9 +10,9 @@ This Quick Start Guide explains the basics:
 
 The Linux Software Developer’s Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on DSGW-201 gateway. and leveraging existing open source software, the SDK simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre- defined configuration profiles, and sample applications are all in included.
 
-# **2.** Gateway Information
+## **2.** Gateway Information
 
-## 2.1  Basic information
+### 2.1  Basic information
 
 Embedded MIPS1004Kc(880 MHz) with 32 KB I-Cache and 32 KB D-Cache for each core
 
@@ -40,7 +40,7 @@ RGMll iNIC Driver: Linux 2.4/2.6
 
  
 
-# **3.** **Target Setup**
+## **3.** **Target Setup**
 
   This section describes how to connect the gateway into your host computer and network. 
 
@@ -58,25 +58,25 @@ RGMll iNIC Driver: Linux 2.4/2.6
 2. Connect the other end of network cable to the network port on the gateway. 
 3. SSH login gateway  ip address，username is root passwd is admin.
 
-# **4.** **Compile the Environment to Build**
+## **4.** **Compile the Environment to Build**
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-## 4.1 Virtual Machine
+### 4.1 Virtual Machine
 
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine. 
 
-## 4.2 Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 
 The use of physical machine compilation users can use a ubuntu PC.
 
-# **5.** **SDK Acquisition** **a**nd Preparation
+## **5.** **SDK Acquisition** **a**nd Preparation
 
-## 5.1 Download the source code from the Dusun FTP
+### 5.1 Download the source code from the Dusun FTP
 
 The source package name will be openwrt_MT7621.tar.gz, get it from Dusun FTP.
 
-## 5.2 Code Compression Package Check
+### 5.2 Code Compression Package Check
 
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
@@ -84,7 +84,7 @@ The next step can be taken only after generating the MD5 value of the source com
  $ md5sum openwrt_MT7621.tar.gz
  ```
 
-## 5.3 The Source Compression Package is Unzipped
+### 5.3 The Source Compression Package is Unzipped
 
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
@@ -95,9 +95,9 @@ Copy the source code to the corresponding directory and unzip the source code co
  $ cd 7621_test/
  ```
 
-# **6. Code Compilation**
+## **6. Code Compilation**
 
-## 6.1 Getting started,
+### 6.1 Getting started,
 
 We have improved the compilation script so that you only need to execute the command ". /all_files/shell/release_all.sh"
 
@@ -234,11 +234,11 @@ If you do not use dusun's extension code, you can access the page through the ga
 
  ![image-20240106151030885](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106151030885.png)
 
-# 7. Simple test
+## 7. Simple test
 
 ​                             
 
-## 7.1Eth_test
+### 7.1Eth_test
 
 ```
 ifconfig eth0 2>/dev/null | grep UP | wc -l
@@ -251,7 +251,7 @@ ifconfig eth0 2>/dev/null | grep inet | grep -v inet6 | wc -l
 
 
 
-## 7.2 Emmc_test                           
+### 7.2 Emmc_test                           
 
 ```
 df -h | grep mmcblk | awk '{print $2}'     | head -n1        
@@ -259,7 +259,7 @@ df -h | grep mmcblk | awk '{print $2}'     | head -n1
 
 ​                      
 
-## 7.3 wifi24_test
+### 7.3 wifi24_test
 
  ```
  ifconfig ra0 2>/dev/null |grep UP |wc -l
@@ -267,7 +267,7 @@ df -h | grep mmcblk | awk '{print $2}'     | head -n1
  ifconfig ra0 2>/dev/null |grep RUNNING |wc -l
  ```
 
-## 7.4 wifi50_test
+### 7.4 wifi50_test
 
 ```
 &
@@ -279,13 +279,13 @@ ifconfig rai0 2>/dev/null |grep RUNNING |wc -l
 
 
 
-## 7.5 network
+### 7.5 network
 
 Run the command "cat /etc/config/network" to view the network configuration
 
 ![image-20240106151241022](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106151241022.png)
 
-## 7.6 ZWAVE TEST
+### 7.6 ZWAVE TEST
 
 The ZWAVE process is started by default due to the existence of the daemon, run the command "/etc/init.d/zwave stop", then run the test command "find /sys/devices/platform/ -name "ttyUSB*" | grep "1-2" | grep "1-2\.3:1\.0" | grep -v "tty\/", this command can be used to find the port used by the zwave process.
 
@@ -295,7 +295,7 @@ After finding the port, you can run the command "zwutil /dev/ttyUSB0 2>/dev/null
 
  ![image-20240106151301634](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106151301634.png)
 
-## 7.7 ZIGBEE TEST
+### 7.7 ZIGBEE TEST
 
 Because of the daemon, the zigbee process is started by default, so first execute the command "/etc/init.d/amber stop", run the command "/usr/bin/AmberGwZ3 -n1 -p /dev/ttyS2 -b115200 -T 2>/dev/null"
 
@@ -303,7 +303,7 @@ Because of the daemon, the zigbee process is started by default, so first execut
 
  ![image-20240106151318273](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106151318273.png)
 
-## 7.8 BLE TEST
+### 7.8 BLE TEST
 
 Because of the daemon, bluetooth process is started by default, so you have to execute the command "/etc/init.d/beacond stop", run the command "bflash -d /dev/ttyS1 -b115200 -r1 2>/dev/null".and then type "echo $?". , if the output is 0, it means the operation is successful
 

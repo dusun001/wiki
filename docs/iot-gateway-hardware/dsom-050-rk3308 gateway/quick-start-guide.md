@@ -190,6 +190,10 @@ Go back to the SDK root directory execute build.sh to select the configuration f
 ````
 The configuration file will be linked to device/rockchip/. BoardConfig.mk. Check the file to verify whether the configuration is successful
 Related configurations：
+
+<details>
+<summary>Click to expand full log / output (59 lines)</summary>
+
 ````
 	#!/bin/bash
 
@@ -251,6 +255,9 @@ Related configurations：
 	# PRODUCT MODEL
 	export RK_PRODUCT_MODEL=ROC_3308B_CC_PLUS
 ````
+
+</details>
+
 
 ###  4.2 Download Debian Root File System
 Download the root file system: debian root file system (64 bit), and put it under the SDK

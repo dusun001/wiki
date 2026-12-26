@@ -12,7 +12,7 @@ tags:
 ---
 
 
-# DSGW-211 PX30 EnOcean OpenHAB Gateway Intro
+## DSGW-211 PX30 EnOcean OpenHAB Gateway Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-210b-pic.jpg.webp" alt="DSGW-211 PX30 EnOcean OpenHAB Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -26,20 +26,20 @@ The DSGW-211 PX30 EnOcean OpenHAB Gateway is a specialized gateway designed for 
 
 ***
 
-## Features 
+### Features 
 ![DSGW-211 EnOcean OpenHAB Gateway](https://www.dusuniot.com/wp-content/uploads/2023/10/enocean-gateway.jpg)
 **Energy Efficiency**:The key feature of the DSGW-211 is its support for EnOcean technology. With this energy-harvesting technology, there is no need for batteries or additional wiring, making it a convenient, versatile, limitless and hassle-free gateway solution.   
 **Building Automation**: DSGW-211 enables the connection with various EnOcean devices such as occupancy sensors, switches, and window sensors, facilitating the implementation of energy-efficient building automation solutions.  
 
-## Dimension and Packaging List
+### Dimension and Packaging List
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsgw-210-Dimension-1024x429.png.webp" alt="Sizes of DSGW-211 EnOcean OpenHAB Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/Package-List.jpg.webp" alt="Packages of DSGW-211 EnOcean OpenHAB Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Resources  
-### Basic Documents  
+### Resources  
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/specification">Specification</a>
@@ -48,7 +48,7 @@ The DSGW-211 PX30 EnOcean OpenHAB Gateway is a specialized gateway designed for 
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/faqs">FAQs</a> 
 </div>
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -71,7 +71,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

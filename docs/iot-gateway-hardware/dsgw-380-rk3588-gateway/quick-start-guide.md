@@ -1,15 +1,15 @@
 # Quick Start Guide
 
-# 1. Introduction
+## 1. Introduction
 
 This Quick Start Guide explains the basics: how to connect and set up your target on the network.
 The Linux Software Developer’s Kit is an embedded hardware and software suite that
 enables Linux developers to create applications on Dusun’s DSGW-380 gateway.
 Base on the 4.4 Linux kernel, and leveraging existing open source software, simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre- defined configuration profiles, and sample applications are all in included.
 
-# 2. Gateway Information
+## 2. Gateway Information
 
-## 2.1 Basic information
+### 2.1 Basic information
 
 - OS: Debian
 
@@ -33,13 +33,13 @@ Base on the 4.4 Linux kernel, and leveraging existing open source software, simp
 
 - One WAN/LAN variable network port
 
-## 2.2  Interface
+### 2.2  Interface
 
  ![image-20240106171425709](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171425709.png)
 
 
 
-# 3.  Target Setup
+## 3.  Target Setup
 
 This section describes how to connect the gateway into your host computer and network.
 
@@ -71,9 +71,9 @@ If you want to debug the gateway, you can open the shell, Connect the PC to the 
 
 ![5cd0eb605fe8c36dfd0912d7abba512](https://dusunprj.oss-us-west-1.aliyuncs.com/clip_image011.gif)
 
-# 4.  Start board
+## 4.  Start board
 
-## 4.1 Getting started
+### 4.1 Getting started
 
 Run The Image on the board 
 
@@ -95,35 +95,35 @@ Power UP the board, you can see the boot log on console:
 
  ![image-20240106171811469](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171811469.png)
 
-## 4.2 Download SDK and compile 
+### 4.2 Download SDK and compile 
 
-### 4.2.1 Download SDK
+#### 4.2.1 Download SDK
 
  You can get the SDK from https://drive.google.com/file/d/1dRNIEFEpRUcsQI2o0N0aUmPj9qXy46/view?usp=drive_link
 
-### 4.2.2 Untar file
+#### 4.2.2 Untar file
 
 ```
 tar -zxvf DSGW-380-Debian_sdk_RV1.1.1.tar.gz
 ```
 
-### 4.2.3 Compile
+#### 4.2.3 Compile
 
 Goto the untar folder then execute ./build.sh
 
-### 4.2.4 Firmware Location
+#### 4.2.4 Firmware Location
 
 The firmware will be generated to location: rockdev/pack/AIO-3588Q_xxxxxx.img
 
-# 5.  Test hardware components
+## 5.  Test hardware components
 
 The following testing are done by the UI.
 
-## 5.1 Test Wi-Fi as AP
+### 5.1 Test Wi-Fi as AP
 
  ![image-20240106171820877](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171820877.png)
 
-## 5.2 Test LTE
+### 5.2 Test LTE
 
 ![image-20240106171831667](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106171831667.png)
 
@@ -135,7 +135,7 @@ The following testing are done by the UI.
 
 ![image-20240106173946205](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106173946205.png)
 
-## 5.3 Test LED
+### 5.3 Test LED
 
 ```
 control wifi led
@@ -149,7 +149,7 @@ control wifi led
 # echo 0 > /sys/class/leds/pwr_led/brightness //off
 ```
 
-## 5.4 Test I2C
+### 5.4 Test I2C
 
  ```
  # i2cdetect -y 0
@@ -167,7 +167,7 @@ control wifi led
 
 
 
-# 6.  Wireless development (BLE, LoRaWAN)
+## 6.  Wireless development (BLE, LoRaWAN)
 
 Please build a debian system to do the following steps. The code will be compiled on the board, not on host.
 
@@ -184,7 +184,7 @@ root@linaro-alip:~# apt-get install libjson-c-dev
 
  
 
-## 6.1  BLE
+### 6.1  BLE
 
 BLE interface is /dev/ttyS0.
 
@@ -196,7 +196,7 @@ root@linaro-alip:~#
 
  ![image-20240106174123086](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106174123086.png)
 
-## 6.2  LoRaWAN
+### 6.2  LoRaWAN
 
 Choose the correct interface for LoRaWAN, for example /dev/spidev1.0.
 
@@ -222,7 +222,7 @@ root@linaro-alip:~/sx1302_hal/packet_forwarder# ./test_loragw_hal_tx -c 0 -k 0 -
 
 ![image-20240106174308857](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106174308857.png)
 
-## *6.3* key
+### *6.3* key
 
 ```
 root@DUSUN:~# echo 28 > /sys/class/gpio/export
@@ -235,13 +235,13 @@ root@DUSUN:~# cat /sys/class/gpio/gpio28/value
 0
 ```
 
-## 6.4 USB
+### 6.4 USB
 
 Plugin USB disk
 
 ![image-20240106174330531](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106174330531.png)
 
-## 6.5 IO
+### 6.5 IO
 
 ```
 root@DUSUN:~# echo 154 > /sys/class/gpio/export 
@@ -261,27 +261,27 @@ root@DUSUN:~# echo 0 /sys/class/gpio/gpio154/value
 IO port is low
 ```
 
-## 6.6 RS232
+### 6.6 RS232
 
 Port: /dev/ttyS5
 
-## 6.7 RS485
+### 6.7 RS485
 
 Port: /dev/ttyS1
 
-## 6.8 Can
+### 6.8 Can
 
 ![image-20240106174502623](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106174502623.png)
 
-# 7. Image Upgrade
+## 7. Image Upgrade
 
 
 
-## **7.1** Upgrade Tool
+### **7.1** Upgrade Tool
 
 Upgrade tool：AndroidTool_Release_v2.69
 
-## **7.2** Go into Upgrade Mode
+### **7.2** Go into Upgrade Mode
 
 1. Connect the OTG port to the burning computer USB port, it's also act as 5V power supply
 2. Press the factory reset button and hold on, then plugin power when you see 
@@ -294,6 +294,6 @@ RKTool show Found one MASKROM Device can release the button
 
 The Entire Package of Firmware "update.img" Upgrade          
 
-## 7.3  Upgrade the Firmware Separately
+### 7.3  Upgrade the Firmware Separately
 
 ![image-20240106172220769](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106172220769.png)

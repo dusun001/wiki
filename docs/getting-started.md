@@ -10,7 +10,7 @@ tags:
 ---
 
 
-# Dusun IoT Wiki Center  
+## Dusun IoT Wiki Center  
 Greetings! You've stepping into the Dusun IoT Wiki Center, and we're here to guide you through our comprehensive resources hub for development! Here, you'll find essential materials such as product specifications, user manuals, quick start guides (QSG), and more, tailored to all of Dusun IoT's embedded hardware products.
 
 <div class="center">
@@ -18,12 +18,12 @@ Greetings! You've stepping into the Dusun IoT Wiki Center, and we're here to gui
 </div>
 
 
-## Dusun IoT's Embedded System Hardware Portfolio
+### Dusun IoT's Embedded System Hardware Portfolio
 
 [Dusun IoT](https://www.dusuniot.com/) is committed to delivering a diverse range of embedded hardware solutions, spanning from SoMs to pure IoT gateway hardware, and IoT gateways with integrated applications. Our extensive product portfolio is designed to cater to businesses of all types, diverse development capabilities, and varying levels of technical expertise.
 ![Dusun IoT embedded system hardware](https://www.dusuniot.com/wp-content/uploads/2023/10/dusuniot-embedded-system-hardware.jpg)
 
-### 1. [IoT Gateway Hardware](https://wiki.dusuniot.com/iot-gateway-hardware)
+#### 1. [IoT Gateway Hardware](https://wiki.dusuniot.com/iot-gateway-hardware)
 
 Dusun IoT gateway hardware offers customers a complete set of **ready-made platforms** to streamline the development process and expedite the deployment of applications. Once development is complete, these gateway hardware will facilitate device access, data management, and connections to cloud platforms, enabling remote monitoring and viewing, among other functionalities. 
 
@@ -34,7 +34,7 @@ Dusun IoT gateway hardware offers customers a complete set of **ready-made platf
 [![IoT gateway Development](https://www.dusuniot.com/wp-content/uploads/2023/08/image-2-1024x573.png)](https://wiki.dusuniot.com/iot-gateway-hardware)
 ***
 
-### 2. IoT Gateway with Applications
+#### 2. IoT Gateway with Applications
 
  Dusun IoT also provides gateways with integrated applications for quick and user-friendly deployment. Some  have incorporated **built-in integration with well-known platforms like AWS, Azure, Thingsboard, etc.**, offering free-code integration. Some comes with **pre-installed applications like Home Assistant** for effortless plug-and-play home automation, eliminating the need for complex configuration or programming.  
 
@@ -44,7 +44,7 @@ Dusun IoT gateway hardware offers customers a complete set of **ready-made platf
 
  ***
 
-### 3. System on Module
+#### 3. System on Module
 
 Dusun IoT offers a diverse selection of SoMs featuring **ARM-based CPUs known for their energy efficiency and high performance**. The **modular design** allows for flexible configuration, ideal for a broad spectrum of IoT projects. Users can also **develop their projects directly based on the existing BSP**, focusing more on application and function development, rather than the need to build an entire system from the ground up. **All SoMs undergo rigorous testing** to ensure outstanding reliability.  
 
@@ -54,7 +54,7 @@ Dusun IoT offers a diverse selection of SoMs featuring **ARM-based CPUs known fo
 
  ***
 
-## How to Get Started?
+### How to Get Started?
 
 Dusun IoT's embedded system hardware is developed based on a wide range of SoCs from different companies, including NXP, Rockchip, MediaTek, and more. You can **easily select the specific products you're interested in from the left sidebar**.
 
@@ -66,7 +66,7 @@ Each product comes with essential **specifications, user manuals, and quick star
 If you need any technical assistance or have ideas to exchange, do not hesitate to visit our **[online forum](https://community.dusuniot.com/)**. We have FAE engineers to answer your questions within 24 hours，and a group of gateway developers to share thoughts together.
 
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! Our priority is to ensure that your experience with our products is hassle-free and enjoyableMore. We provide a range of communication options for developers to easily reach us. Do not hesitate to contact us!   
 
@@ -95,7 +95,7 @@ Thank you for selecting our products! Our priority is to ensure that your experi
 - **[Hackster](https://www.hackster.io/dusun-iot)**: Showcase your IoT projects using Dusun IoT’ hardware. Engage with like-minded innovators, and inspire others with your creative solutions.  
 - **[Contact](https://www.dusuniot.com/contact-us/)**: Get expert suggestions by simply filling our forms or email us. Our team is readily available to provide the technical consultation you need for your projects. 
 
-## What's More
+### What's More
 If you're interested in **purchasing [IoT hardware products](https://www.dusuniot.com/shop/)**, we invite you to explore  [Dusun IoT official website](https://www.dusuniot.com/) for  pricing, and welcome to discover the solutions that suit your needs. 
 
 We also keep our **LinkedIn, YouTube, Facebook, and Twitter profiles** updated with the latest company news, product releases, case studies, and valuable industrial insights. Feel free to follow us for the most recent updates. 

@@ -3,7 +3,7 @@ description: The DSOM-130N NXP i.MX 8M Plus SoM (System on Module) is a powerful
 title: DSOM-130N NXP i.MX 8m plus SoM System on Module
 ---
 
-# DSOM-130N i.MX8M Plus SoM  
+## DSOM-130N i.MX8M Plus SoM  
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/dsom-130n-nxp-imx8m-plus.jpg)
 
@@ -16,19 +16,19 @@ The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring e
 
 ***
 
-## Features
+### Features
 - **High-Performance Heterogeneous Multi-core Architecture**: At the heart of the DSOM-130N NXP iMX8M Plus SoM lies a powerful combination of quad-core Cortex-A53 processors and a Cortex-M7 microcontroller. The Cortex-A53 cores operate at up to 1.8GHz, delivering robust processing power for complex computations and multitasking. 
 - **2.3 Tops NPU AI Capabilities for Machine Learning** The integrated Neural Processing Unit (NPU) in the DSOM-130N NXP iMX8M Plus SoM provides up to 2.3 TOPS of dedicated AI computational power, which significantly accelerates machine learning inference, enabling advanced AI applications such as object recognition, facial detection, and natural language processing at the edge. 
 - **Rich and High Speed Communication Interfaces**: The DSOM-130N NXP iMX8M Plus SoM comes with a plethora of I/O interfaces including multiple USB ports (USB 3.1 Gen 1), Ethernet, PCIe, and various serial interfaces such as I2C, SPI, and UART. These interfaces ensure seamless connectivity and integration with a wide range of peripherals. 
 - **High Reliability & Low Power Design for Industrial Application**:Designed for industrial applications, the DSOM-130N NXP iMX8M Plus SoM boasts a high reliability with an operating temperature range of -40°C to +85°C, making it suitable for harsh environments. The module is optimized for low power consumption, ensuring efficient operation that is crucial for battery-powered and energy-sensitive applications. 
 
-## Blcok Diagram  
+### Blcok Diagram  
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/oss://dusunprj/DSOM/spec/DSOM-130N/20240817105759.png)
 
 
-## Resources
-### Basic Documents  
+### Resources
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/specification">Specification</a>
@@ -37,7 +37,7 @@ The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring e
   <a href="https://wiki.dusuniot.com/system_on_modules/px30-som/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Coreboard Development | Resources |
 |-----|-----|
@@ -55,7 +55,7 @@ The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring e
 |-----|-----|
 | Flash Tool | [Download](https://drive.google.com/drive/folders/1KljPM21AbMEw2dlnQpGjs1fPjHlEjPuw?usp=drive_link) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -78,7 +78,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

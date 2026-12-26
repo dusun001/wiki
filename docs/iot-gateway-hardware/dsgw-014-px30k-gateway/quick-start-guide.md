@@ -1,14 +1,14 @@
 # Quick Start Guide 
-# 1 Introduction
+## 1 Introduction
 
 This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; and how to build the firmware images.
 The Linux Software Developer’s Kit (SDK) is an embedded hardware and software suite that
 enables Linux developers to create applications on Dusun’s DSGW-014 gateway.
 Base on the 4.4 Linux kernel, and leveraging existing open source software, the SDK simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre- defined configuration profiles, and sample applications are all in included.
 
-# 2 Gateway Information
+## 2 Gateway Information
 
-## 2.1 Basic information
+### 2.1 Basic information
 SOC: RockChip PX30
 Quad-core ARM Cortex-A35 Mali-G31 GPU
 Power Supply: POE
@@ -17,13 +17,13 @@ Wi-Fi module: 6221A (Wi-Fi chip: RTL8821CS)
 Lora: SX1302 
 eMMC: 16GB
 SDRAM: 2GB
-## 2.2 Interface
+### 2.2 Interface
 
 ![DSGW-014-QSG-interface](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/014/DSGW-014-1.png)
 
 
 
-# 3 Target Setup
+## 3 Target Setup
 
 This section describes how to connect the gateway into your host computer and network.
 
@@ -49,23 +49,23 @@ Figure3-2. Connecting a PCBA via Serial-USB tool
 
 
 
-# 4 Compile the Environment to Build
+## 4 Compile the Environment to Build
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
-## 4.1 Virtual Machine
+### 4.1 Virtual Machine
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine.
 
-## 4.2 Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 The use of physical machine compilation users can use a ubuntu PC.
 
 
 
-# 5 SDK Acquisition and Preparation
+## 5 SDK Acquisition and Preparation
 
-## 5.1 Download the source code from the Dusun FTP
+### 5.1 Download the source code from the Dusun FTP
 The source package name will be px30_linux-*.tar.gz, get it from Dusun FTP.
 
-## 5.2 Code Compression Package Check
+### 5.2 Code Compression Package Check
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
 ```
@@ -77,7 +77,7 @@ MD5.txt
 058e13da1e4212dba0faf5666c0303b2  px30_linux.tar.gz
 ```
 
-## 5.3 The Source Compression Package is Unzipped
+### 5.3 The Source Compression Package is Unzipped
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
 ```
@@ -90,10 +90,10 @@ $ cd px30_linux
 
 
 
-# 6 Code Compilation
+## 6 Code Compilation
 
-## 6.1 Getting started, global Compilation
-### 6.1.1 Start Compiling
+### 6.1 Getting started, global Compilation
+#### 6.1.1 Start Compiling
 
 ```
 $ ./build.sh
@@ -103,7 +103,7 @@ Build a complete directory of firmware files: out/update-linux.img and other sep
 The build will take a long time, please wait patiently.
 After update.img is built, burn it to the board according to chapter 7.
 
-### 6.1.2 Prepare the Root File System base
+#### 6.1.2 Prepare the Root File System base
 You can build buildroot,  debian rootfs image.This section is for building  debian file system. 
 
 If you want to build the buildroot  file system, skip this section.
@@ -135,7 +135,7 @@ build_buildroot()
 }
 ```
 
-### 6.1.3 Run The Image on the board
+#### 6.1.3 Run The Image on the board
 Connect the PX30 board serial port to the PC via a USB to UART Bridge. Use Putty or other Terminal software as your console tool,
 SERIAL CONSOLE SETTINGS:
 
@@ -152,39 +152,39 @@ Power UP the board, you can see the boot log on console:
 
 There is  default password  (root) for  system login.
 
-## 6.2 Compiled Each Image Part Separately
-### 6.2.1 The build system and the image structure
+### 6.2 Compiled Each Image Part Separately
+#### 6.2.1 The build system and the image structure
 The update-linux.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.
 uboot.img contains bootloader uboot
 boot.img contains the device tree .dtb image, Linux kernel image recovery.img: The system can boot up to recovery mode, recovery.img is the rootfs used in recovery mode.
 rootfs.img: The normal rootfs image. In normal mode, system boot and mount this rootfs image.
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
-### 6.2.2 Build Uboot only
+#### 6.2.2 Build Uboot only
 
 ```
 $ ./mk.sh -u
 ```
 
-### 6.2.3 Build Linux Kernel Only
+#### 6.2.3 Build Linux Kernel Only
 
 ```
 $ ./mk.sh -k
 ```
 
-### 6.2.4 Build Recovery File System Only
+#### 6.2.4 Build Recovery File System Only
 
 ```
 $ ./mk.sh -r
 ```
 
-### 6.2.5 Build File System Only
+#### 6.2.5 Build File System Only
 
 ```
 $ ./mk.sh -b
 ```
 
-### 6.2.6 Final Image Packaging
+#### 6.2.6 Final Image Packaging
 
 ```
 $ ./build.sh -U
@@ -194,12 +194,12 @@ This command making output/*.img scatter firmware packaging builds in the direct
 
 
 
-# 7 More about  system and hardware
+## 7 More about  system and hardware
 
 If you use configuration of system and hardware peripherals,please refer to the following
-## 7.1 Test hardware components
+### 7.1 Test hardware components
 The following testing are done under the system.
-### 7.1.1 Test Wi-Fi as AP
+#### 7.1.1 Test Wi-Fi as AP
 The "ds_conf_ap.sh" script is for setting up Wi-Fi AP, SSID is "dsap", password is "12345678".
 
 ```
@@ -234,7 +234,7 @@ inet addr:127.0.0.1  Mask:255.0.0.0 inet6 addr: ::1/128 Scope:Host
 UP LOOPBACK RUNNING  MTU:65536  Metric:1
 ```
 
-### 7.1.2 Test Wi-Fi as STA
+#### 7.1.2 Test Wi-Fi as STA
 
 Config /etc/wpa_supplicant.conf
 
@@ -276,8 +276,12 @@ wlan1     unassociated  Nickname:"<WIFI@REALTEK>"
 #udhcpc -i wlan1
 ```
 
-### 7.1.3 Test LTE
+#### 7.1.3 Test LTE
 /usr/bin/bg96_dial.sh  is used for LTE dial.
+
+
+<details>
+<summary>Click to expand full log / output (36 lines)</summary>
 
 ```
 # ifconfig eth0 down
@@ -318,8 +322,15 @@ RX bytes:5077398 (4.8 MiB)  TX bytes:78164665 (74.5 MiB)
 #
 ```
 
+</details>
+
+
 You need to configure APN, username/password for EG91, in quectel-chat-
 connect and quectel-ppp file. Before you run the test.
+
+
+<details>
+<summary>Click to expand full log / output (44 lines)</summary>
 
 ```
 #cat /etc/ppp/peers/quectel-chat-connect
@@ -368,14 +379,17 @@ cat /dev/ttyUSB1
 
 ```
 
-### 7.1.4 Test LED
+</details>
+
+
+#### 7.1.4 Test LED
 
 ```
 # dsled b  on
 # dsled  g blink_fast
 ```
 
-### 7.1.5 Test I2C
+#### 7.1.5 Test I2C
 
 ```
 # i2cdetect -y 0
@@ -391,7 +405,7 @@ cat /dev/ttyUSB1
 ```
 
 Actually LED controlled is I2C interface.
-## 7.2 BLE
+### 7.2 BLE
 BLE interface is /dev/ttyS1.
 
 ```
@@ -411,7 +425,7 @@ hci0:   Type: Primary  Bus: UART
 
 
 
-## 7.3 LoRaWAN
+### 7.3 LoRaWAN
 Choose the correct interface for LoRaWAN, for example /dev/spidev0.0.
 The configuration file for it is in /root/sx1302_hal/packet_forwarder/global_conf.json.
 Download "sx1302_hal_0210.tar.gz" from Dusun FTP, and copy it to board, under /root.
@@ -424,7 +438,7 @@ root@linaro-alip:~# cd sx1302_hal/
 untar it and you can get ./sx1302_hal
 build LoRaWAN sample code sx1302_hal and run:
 More information about the LoRaWAN code, please visit https://www.semtech.com/products/wireless-rf/lora-core/sx1302 for more information. 
-## 7.4 System management configuration
+### 7.4 System management configuration
 The battery management chip Dusun  to optimize CPU power consumption is listed,
 
 - Adjust cpufreq parameter.
@@ -485,9 +499,9 @@ echo 5000 > /dev/cpuctl/mygroup/cpu.cfs_period_us
 /dev/cpuctl/mygroup/cpu.shares
 ```
 
-# 8 Image Upgrade
+## 8 Image Upgrade
 
-## 8.1 Upgrade Tool
+### 8.1 Upgrade Tool
 Upgrade tool：AndroidTool_Release_v2.69
 
 Upgrade driver：DriverAssitant_v4.91
@@ -496,14 +510,14 @@ use the upgrade tool, must first exe DriverInstall.exe in DriverAssitant_v4.91
 
 ![img](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/RKTools/rktools-1.png)
 
-## 8.2 Go into Upgrade Mode by ADB Switch
+### 8.2 Go into Upgrade Mode by ADB Switch
 
 1. Connect the OTG port to the burning computer USB port, it's also act as POE power supply
 2. click ADB switch in  AndroidTool
 
 ![DSGW-014-QSG-upgrade-1](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/RKTools/rktools-2.png)
 
-## 8.3 Go into Upgrade Mode by Serial
+### 8.3 Go into Upgrade Mode by Serial
 
 1. Connect the OTG port to the burning computer USB port, it's also act as POE power supply
 2. Press "Ctrl+C" when uboot is booting up, to enter uboot:
@@ -518,15 +532,15 @@ use the upgrade tool, must first exe DriverInstall.exe in DriverAssitant_v4.91
 
 ![DSGW-014-QSG-loader-mode](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/RKTools/rktools-5.png)
 
-## 8.4 The Entire Package of Firmware "update-linux.img" Upgrade
+### 8.4 The Entire Package of Firmware "update-linux.img" Upgrade
 
  ![DSGW-014-QSG-upgrade-2](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/RKTools/rktools-6.png)
 
-## 8.5 Upgrade the Firmware Separately
+### 8.5 Upgrade the Firmware Separately
 
  ![DSGW-014-QSG-upgrade-3](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/RKTools/rktools-7.png)
 
-# 9 Read firmware image from gateway
+## 9 Read firmware image from gateway
 
 Steps for read firmware image from the gateway by Serial is shared below.
 

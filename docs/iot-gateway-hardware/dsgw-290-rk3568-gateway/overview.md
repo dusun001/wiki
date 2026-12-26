@@ -11,7 +11,7 @@ tags:
 ---
 
 
-# DSGW-290 RK3568 Gateway Intro  
+## DSGW-290 RK3568 Gateway Intro  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/02/DSGW-290-New-1.png" alt="DSGW-290 programmable RK3568 Gateway Controller" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,7 +25,7 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 
 ***
 
-## Features of DSGW-290 RK3568 Gateway  
+### Features of DSGW-290 RK3568 Gateway  
 
 <div style={{ textAlign: 'center' }}>
     <img src="https://www.dusuniot.com/wp-content/uploads/2023/09/dsgw-290-smart-home-hub-hardware-structure.jpg" alt="Structure of DSGW-290 Gateway Controller" />
@@ -36,18 +36,18 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 - **Onboard multiple protocols**: DSGW-290 features a diverse range of wireless connectivity modules including Zigbee 3.0, Wi-Fi2.4G/5G, LTE Cat4, Bluetooth5.2, Z-wave, Sub-G, allowing for flexible integration with a wide array of IoT devices and ensuring compatibility in building a connected ecosystem.   
 - **Off-the-shelf Host Controller**: DSGW-290 includes an HDMI interface and a 3.5mm audio port, allowing easy connection to a wide range of displays and audio devices. Additionally, it retains the MIPI CSI interface, which supports camera access of up to 800 million pixels. This versatility enables users to utilize the DSGW-290 as a SBC for secondary development purposes, and is suitable for application scenarios with screen display.  
 
-## Board of DSGW-290 RK3568 Gateway  
+### Board of DSGW-290 RK3568 Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram-2-1-1024x561.png" alt="Top of DSGW-290 RK3568 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram-1-1-1024x490.png" alt="Bottom of DSGW-290 RK3568 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-290 RK3568 Gateway board](https://www.dusuniot.com/wp-content/uploads/2022/09/Hardware-Block-Diagram.png)  
 
-## Resources of DSGW-290 RK3568 Gateway
-### Basic Documents  
+### Resources of DSGW-290 RK3568 Gateway
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-290-rk3568-gateway/specification">Specification</a>
@@ -56,7 +56,7 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-290-rk3568-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Firmware | Resources |
 |-----|-----|
@@ -70,7 +70,7 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 |-----|-----|
 | RK DEV Tool | [Download](https://drive.google.com/file/d/16XllOc3KVeHIRj9a_e09blkC1_5DsWdM/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
@@ -81,7 +81,7 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 | Matter | [Download](https://drive.google.com/file/d/16uOJNLMCvWY36V27KdKxZgQW8jWwG0l4/view?usp=share_link) |
 
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -104,7 +104,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

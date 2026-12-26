@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-# **1.** **Introduction**
+## **1.** **Introduction**
 
 This Quick Start Guide explains the basics: 
 
@@ -14,9 +14,9 @@ Base on the 4.19.232 Linux kernel, and leveraging existing open source software,
 
  
 
-# **2.** Gateway Information
+## **2.** Gateway Information
 
-## 2.1  Basic information 
+### 2.1  Basic information 
 
 SOC: RK3568
 
@@ -30,7 +30,7 @@ eMMC: 64GB
 
 SDRAM: 8GB
 
-## 2.2  Interface
+### 2.2  Interface
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/%E5%9B%BE%E7%89%871.png)
 
@@ -38,7 +38,7 @@ SDRAM: 8GB
 
 
 
-# **3.** Target Setup
+## **3.** Target Setup
 
   This section describes how to connect the gateway into your host computer and network. 
 
@@ -61,27 +61,27 @@ SDRAM: 8GB
 
  
 
-# **4.** **Compile the Environment to Build**
+## **4.** **Compile the Environment to Build**
 
 Please use ubuntu 18.04 .iso image to setup your build environment. You can use a virtual machine or a physical PC to install ubuntu 18.04.
 
-## 4.1 Virtual Machine
+### 4.1 Virtual Machine
 
 It is recommended that novice users use virtual machines, install ubuntu 18.04 to the virtual machine, and leave enough disk space (at least 100G) for the virtual machine. 
 
-## 4.2 Ubuntu PC Compile the Environment to Build
+### 4.2 Ubuntu PC Compile the Environment to Build
 
 The use of physical machine compilation users can use a ubuntu PC.
 
  
 
-# **5.** **SDK Acquisition** **a****nd Preparation**
+## **5.** **SDK Acquisition** **a****nd Preparation**
 
-## 5.1 Download the source code from the Dusun FTP
+### 5.1 Download the source code from the Dusun FTP
 
 The source package name will be DSOM-110R.tar.gz*, get it from Dusun FTP.
 
-## 5.2 Code Compression Package Check
+### 5.2 Code Compression Package Check
 
 The next step can be taken only after generating the MD5 value of the source compression package and comparing the MD5 value of the MD5 .txt text to confirm that the MD5 value is the same, and if the MD5 value is not the same, the energy code pack is damaged, please download it again.
 
@@ -89,7 +89,7 @@ The next step can be taken only after generating the MD5 value of the source com
  $ md5sum DSOM-110R.tar.gz*       
  ```
 
-## 5.3 The Source Compression Package is Unzipped
+### 5.3 The Source Compression Package is Unzipped
 
 Copy the source code to the corresponding directory and unzip the source code compression package.
 
@@ -102,11 +102,11 @@ Copy the source code to the corresponding directory and unzip the source code co
    $ cd RK3568
   ```
 
-# **6. Code Compilation**
+## **6. Code Compilation**
 
-## 6.1 Getting started, global Compilation
+### 6.1 Getting started, global Compilation
 
-### 6.1.1 Prepare the Root File System base
+#### 6.1.1 Prepare the Root File System base
 
 This section is for building  debian file system. If you want to build the *buildroot* file system, skip this section.
 
@@ -138,7 +138,7 @@ $ export RK_ROOTFS_SYSTEM=debian
 ```
 
 
-###  6.1.2 Start Compiling
+####  6.1.2 Start Compiling
 
 Build a complete directory of firmware files: rockdev/pack/AIO-3568J_Rk356x*.img and other separate images, AIO-3568J_Rk356x*.img includes all firmware for full upgrade.
 
@@ -150,7 +150,7 @@ The build will take a long time, please wait patiently.
 
 After update.img is built, burn it to the board according to **chapter 7**.
 
-### 6.1.3 Run The Image on the board
+#### 6.1.3 Run The Image on the board
 
 Connect the RK3568 board serial port to the PC via a USB to UART Bridge.
 
@@ -170,9 +170,9 @@ Power UP the board, you can see the boot log on console:
 
 There is no default password for system login.
 
-## 6.2 Compiled Each Image Part Separately
+### 6.2 Compiled Each Image Part Separately
 
-### 6.2.1 The build system and the image structure
+#### 6.2.1 The build system and the image structure
 
 The AIO-3568J_Rk356x*.img is composed of several parts. Main parts are uboot.img, boot.img, recovery.img, rootfs.img.
 
@@ -188,31 +188,31 @@ rootfs.img: The normal rootfs image. In normal mode, system boot and mount this 
 
 You may need to build the images separately, especially when you focus on single module (e.g. uboot or kernel driver) development. Then you can build only that part of image and update that partition in flash.
 
-### 6.2.2 Build Uboot only
+#### 6.2.2 Build Uboot only
 
  ```
  $ ./build.sh uboot 
  ```
 
-### 6.2.3 Build Linux Kernel Only
+#### 6.2.3 Build Linux Kernel Only
 
  ```
  $ ./build.sh kernel 
  ```
 
-### 6.2.4 Build Recovery File System Only
+#### 6.2.4 Build Recovery File System Only
 
  ```
  $ ./build.sh recovery
  ```
 
-### 6.2.5 Build File System Only
+#### 6.2.5 Build File System Only
 
  ```
  $ ./build.sh rootfs 
  ```
 
-### 6.2.6 Final Image Packaging
+#### 6.2.6 Final Image Packaging
 
 ```
 $ ./build.sh updateimg
@@ -222,20 +222,20 @@ This command making rockdev/*.img scatter firmware packaging builds in the direc
 
 
 
-# 7. Driver development
+## 7. Driver development
 
-## 7.1 ADC
+### 7.1 ADC
 
-### 7.1.2 Introduction
+#### 7.1.2 Introduction
 The RK3568 development board has two kinds of AD interface, respectively: Temperature Sensor and Successive Approximation Register. Among them:
 TS-ADC (Temperature Sensor): Supports two-channel, clock frequency must be less than 800KHZ.
 SAR-ADC (Successive Approximation Register): Supports six-channel single-ended 10-bit SAR-ADC. Must have a clock frequency less than 13MHZ.
 The kernel uses the industrial I/O subsystem to control the ADC, which is mainly designed for AD conversion or DA conversion sensor. The following is an example of SAR-ADC using ADC fan to introduce the basic configuration method of ADC.
  
  
-### 7.1.2  DTS configuration
+#### 7.1.2  DTS configuration
  
-#### 7.1.2.1 Configure DTS nodes
+##### 7.1.2.1 Configure DTS nodes
 The SAR-ADC nodes of AIO-3568J defined 
 in kernel/arch/arm64/boot/dts/rockchip   file, as showm below: 
 ```
@@ -251,17 +251,17 @@ saradc: saradc@fe720000 {
     status = "disabled";};
 ```
 
-## 7.2 Camera
+### 7.2 Camera
 
-### 7.2.1 MIPI CSI
+#### 7.2.1 MIPI CSI
 RK3566/RK3568 platform only has one physical mipi csi2 dphy, it can work in two modes: full mode and split mode; and split into three logical dphy: csi2_dphy0, csi2_dphy1, csi2_dphy2 
 
-#### 7.2.1.1  Full Mode
+##### 7.2.1.1  Full Mode
 Only use csi2_dphy0 (csi2_dphy0 and csi2_dphy1/csi2_dphy2 cannot be used at the same time);
 Maximum 4 data lanes;
 Maximum speed 2.5Gbps/lane;
 
-#### 7.2.1.2  Split Mode
+##### 7.2.1.2  Split Mode
 Use csi2_dphy1 and/or csi2_dphy2, cannot use csi2_dphy0 at this mode;
 csi2_dphy1 and csi2_dphy2 can be used at the same time;
 csi2_dphy1 and csi2_dphy2 both have maximum 2 data lanes;
@@ -273,12 +273,12 @@ Maximum speed 2.5Gbps/lane
 
 In short, if we use single-camera, we can set dphy to full mode, if we use dual-camera, we can set dphy to split mode.
 
-### 7.2.2 Full Mode Configuration
+#### 7.2.2 Full Mode Configuration
 Link path: sensor->csi2_dphy0->isp
 
-#### 7.2.2.1  Full Mode DTS Configuration Key Points
+##### 7.2.2.1  Full Mode DTS Configuration Key Points
 
-#### 7.2.2.2  Configure Sensor
+##### 7.2.2.2  Configure Sensor
 We need to check the MIPI CSI interface in schematic to find out which I2C bus is used for camera sensor. And configure the camera under that I2C node, correctly set the properties like I2C device address, pins, etc. For example, there’s a configuration for xc7160 in Core-3568:
 ```
 &i2c4 {
@@ -312,8 +312,12 @@ We need to check the MIPI CSI interface in schematic to find out which I2C bus i
 	};
 ```
 
-#### 7.2.2.3  Configure Logical Dphy
+##### 7.2.2.3  Configure Logical Dphy
 csi2_dphy0 and csi2_dphy1/csi2_dphy2 cannot be used at the same time. In addition, we need to enable csi2_dphy_hw node.
+
+<details>
+<summary>Click to expand full log / output (40 lines)</summary>
+
 ```
 &csi2_dphy0 {
         status = "okay";
@@ -357,7 +361,10 @@ csi2_dphy0 and csi2_dphy1/csi2_dphy2 cannot be used at the same time. In additio
 		};
 ```
 
-#### 7.2.2.4 Configure Isp
+</details>
+
+
+##### 7.2.2.4 Configure Isp
 csi2_dphy0 and csi2_dphy1/csi2_dphy2 cannot be used at the same time. In addition, we need to enable csi2_dphy_hw node.
 The remote-endpoint in rkisp_vir0 node should point to csidphy_out
 ```
@@ -379,17 +386,21 @@ The remote-endpoint in rkisp_vir0 node should point to csidphy_out
    };
 ```
 
-### 7.2.3 Configure Isp
+#### 7.2.3 Configure Isp
 Link path:
 
 sensor1->csi_dphy1->isp_vir0
 sensor2->csi_dphy2->mipi_csi2->vicap->isp_vir1
 
-#### 7.2.3.1 Split Mode DTS Configuration Key Points
+##### 7.2.3.1 Split Mode DTS Configuration Key Points
 
 
-#### 7.2.3.2 Configure Sensor
+##### 7.2.3.2 Configure Sensor
 We need to check the MIPI CSI interface in schematic to find out which I2C bus is used for camera sensor. And configure the camera under that I2C node, correctly set the properties like I2C device address, pins, etc. For example, there’s a configuration for gc2053/gc2093 in Core-3568:
+
+<details>
+<summary>Click to expand full log / output (48 lines)</summary>
+
 ```
 &i2c4 {
             status = "okay";
@@ -441,8 +452,15 @@ We need to check the MIPI CSI interface in schematic to find out which I2C bus i
 };
 ```
 
-#### 7.2.3.3 Configure csi2_dphy1/csi2_dphy2
+</details>
+
+
+##### 7.2.3.3 Configure csi2_dphy1/csi2_dphy2
 csi2_dphy0 and csi2_dphy1/csi2_dphy2 cannot be used at the same time.
+
+<details>
+<summary>Click to expand full log / output (96 lines)</summary>
+
 ```
 &csi2_dphy0 {
          status = "disabled";
@@ -542,7 +560,10 @@ csi2_dphy0 and csi2_dphy1/csi2_dphy2 cannot be used at the same time.
 		};
 ```
 
-#### 7.2.3.4 Configure Isp
+</details>
+
+
+##### 7.2.3.4 Configure Isp
 The remote-endpoint in rkisp_vir0 node should point to dphy1_out
 ```
 &rkisp {
@@ -582,7 +603,7 @@ The remote-endpoint in rkisp_vir0 node should point to dphy1_out
 	};
 ```
 
-### 7.2.4 Related Directory
+#### 7.2.4 Related Directory
 ```
 Linux Kernel-4.19
 |-- arch/arm/boot/dts #DTS configuration file
@@ -613,7 +634,7 @@ Linux Kernel-4.19
 |-- i2
 ```
 
-### 7.2.5 Camera Debug
+#### 7.2.5 Camera Debug
 Use v4l2-ctl to capture camera frame data
 ```
 v4l2-ctl --verbose -d /dev/video0 --set-fmt-video=width=1920,height=1080,pixelformat='NV12' --stream-mmap=4 --set-selection=target=crop,flags=0,top=0,left=0,width=1920,height=1080 --stream-to=/data/out.yuv
@@ -623,20 +644,20 @@ Copy file out.yuv to debian to play
 ffplay -f rawvideo -video_size 1920x1080 -pix_fmt nv12 out.yuv
 ```
 
-### 7.2.6 IQ Files
+#### 7.2.6 IQ Files
 Supported raw camera iq files are under external/camera_engine_rkaiq/iqfiles/isp21. What’s different from before is that iq files will no longer use .xml files but .json files. Although there is a xml to json transfer tool, isp20 xml configuration are not suitable for isp21 even after transfer.
 If you need to use raw sensor camera, please be careful about is there a matchable iq file under isp21 directory.
 
 
-## 7.3  CAN
+### 7.3  CAN
 
-### 7.3.1 Introduction
+#### 7.3.1 Introduction
 Controller area network (can) is a kind of serial communication network which can effectively support distributed control or real-time control. Can bus is a bus protocol widely used in automobile, which is designed as the communication of microcontroller in automobile environment.
 Notices：The CAN FD bit filling function of RK3568 is different from the CAN FD standard protocol, and CAN FD is not recommended.
-### 7.3.2 Hardware Connection
+#### 7.3.2 Hardware Connection
 Connection between two CAN devices, only need CAN_H to CAN_H, CAN_L to CAN_L.
 
-### 7.3.3 DTS Configuration
+#### 7.3.3 DTS Configuration
 Common config in arch/arm64/boot/dts/rockchip/
 ```
 &can1 {
@@ -673,8 +694,8 @@ CAN2(H2、L2):can0
 CAN1(H1、L1):can1
 ```
 
-### 7.3.4 Communication
-#### 7.3.4.1 CAN communication test
+#### 7.3.4 Communication
+##### 7.3.4.1 CAN communication test
 Use the “candump” and “cansend” tools directly to send and receive messages, push tool into /usr/bin/ . Tools “candump/cansend” download from Officail link or github.
 ```
 #Close the can0 device at the transceiver
@@ -691,7 +712,7 @@ candump can0
 cansend can0 123#1122334455667788
 ```
 
-### 7.3.5 More Command
+#### 7.3.5 More Command
 ```
 1、 ip link set canX down 		//turn off CAN device
 2、 ip link set canX up   		//turn on CAN device
@@ -709,12 +730,12 @@ cansend can0 123#1122334455667788
 14、candump canX --filter=ID:mask 	//Use the filter to receive ID matching data
 ```
 
-### 7.3.6  FAQS
+#### 7.3.6  FAQS
 Summarize several problems and solutions encountered during debugging.
-#### 7.3.6.1 Check if the CAN_H and CAN_L lines of the bus are loose or connected in reverse.
+##### 7.3.6.1 Check if the CAN_H and CAN_L lines of the bus are loose or connected in reverse.
 The receiving end only successfully received the message once, and then no longer received the message.
-#### 7.3.6.2. Configuration about clock rate
-#### 7.3.6.2.1. CAN
+##### 7.3.6.2. Configuration about clock rate
+##### 7.3.6.2.1. CAN
 If the bitrate of CAN is 1M, it is recommended to modify the CAN clock rate to 300M to make the signal more stable. If the bitrate is lower than 1M, the clock rate can be set to 200M.
 
 ####7.3.6.3 Change clock rate
@@ -743,9 +764,9 @@ Note:
 ip -d link show can1
 ```
 
-## 7.4  I2C
+### 7.4  I2C
 
-### 7.4.1 Introduction
+#### 7.4.1 Introduction
 AIO-3568J have 6 on-chip I2C controllers on the development board, and the usage of each I2C is shown in the table below::
 
 This article mainly describes how to configure I2C on the development board.
@@ -755,7 +776,7 @@ Configuring I2C can be divided into two steps:
 
 Let’s take configuring GSL3680 as an example.
 
-### 7.4.2 Define and register I2C devices
+#### 7.4.2 Define and register I2C devices
 When registering an I2C device, the i2c_client structure is required to describe the I2C device. However, in standard Linux, users only need to provide the corresponding I2C device information, and Linux will construct the i2c_client structure based on the information provided.
 The I2C device information provided by the user is written to the DTS file in the form of nodes, as shown below:
 ```
@@ -779,8 +800,8 @@ The I2C device information provided by the user is written to the DTS file in th
 	};
 ```
 
-### 7.4.3 Define and register I2C drivers
-#### 7.4.3.1 Define I2C drivers
+#### 7.4.3 Define and register I2C drivers
+##### 7.4.3.1 Define I2C drivers
 Before defining the I2C driver, the user first defines the variables of_device_id and i2c_device_id.
 of_device_id is used to call the device information defined in the DTS file in the driver, which is defined as follows:
 ```
@@ -816,13 +837,13 @@ i2c_driver is shown as follows:
 
 Note: id_table indicates the devices supported by the driver.
 
-#### 7.4.3.2 Register I2C drivers
+##### 7.4.3.2 Register I2C drivers
 Register the I2C driver with the i2c_add_driver() function.
 ```
 i2c_add_driver(&gsl_ts_driver);
 ```
 When i2c_add_driver() is called to register the I2C driver, the I2C device is traversed, and the probe function of the driver is called if the driver supports the device being traversed.
-#### 7.4.3.3 Send and receive data through I2C
+##### 7.4.3.3 Send and receive data through I2C
 After registering the I2C driver, I2C communication can be carried out.
 Send information to slave machine:
 ```
@@ -866,15 +887,15 @@ EXPORT_SYMBOL(i2c_master_recv);
 ```
 
 
-### 7.4.4 FAQs
-#### 7.4.4.1 Q1: Communication failed. How do you debug ‘log: “timeout, ipd: 0x00, state: 1”’?
+#### 7.4.4 FAQs
+##### 7.4.4.1 Q1: Communication failed. How do you debug ‘log: “timeout, ipd: 0x00, state: 1”’?
 A1 : Please check whether the hardware pull-up is powered.
-#### 7.4.4.2 Q2: Call i2c_transfer and return -6?
+##### 7.4.4.2 Q2: Call i2c_transfer and return -6?
 A2 : A return value of -6 indicates an NACK error, that is, there is no response from the other device. This is generally a peripheral problem, which is common in the following situations:
 I2C address error, the solution is to measure the I2C waveform, confirm whether I2C device address is wrong.
 I2C slave device is not in normal working state, such as no power supply, wrong power on the timing sequence;
 Timing does not comply with the requirements of I2C slave device will also generate Nack signal.
-#### 7.4.4.3 Q3: What happens when a peripheral requires a stop signal in the middle of a read sequence rather than a repeat start signal?
+##### 7.4.4.3 Q3: What happens when a peripheral requires a stop signal in the middle of a read sequence rather than a repeat start signal?
 A3 : At this point, i2c_transfer needs to be called twice, and I2C read needs to be split into two times. The modification is as follows:
 ```
 static int i2c_read_bytes(struct i2c_client *client, u8 cmd, u8 *data, u8 data_len) {
@@ -908,18 +929,18 @@ static int i2c_read_bytes(struct i2c_client *client, u8 cmd, u8 *data, u8 data_l
 }
 ```
 
-## 7.5 IR
-### 7.5.1 Infrared remote control configuration
+### 7.5 IR
+#### 7.5.1 Infrared remote control configuration
 The configuration steps can be divided into two parts:
 modify the kernel driver: kernel space changes, Linux and Android will modify this part of the content.
 modify key-value mapping: user-space changes (Android system only).
 
-### 7.5.2 Kernel driver
+#### 7.5.2 Kernel driver
 In the Linux kernel, the IR driver only supports NEC encoding format. Here’s how to configure the infrared remote control in the kernel.
 The documents involved:
 kernel/arch/arm64/boot/dts/rockchip/rk3568-evb.dtsi
 kernel/drivers/input/remotectl/rockchip_pwm_remotectl.c
-#### 7.5.2.1 Define related data structures
+##### 7.5.2.1 Define related data structures
 Here are the steps to define the data structure:
 ```
 &pwm7 {
@@ -952,7 +973,7 @@ Here are the steps to define the data structure:
 };
 ```
 Note : the first column is the key value, and the second column is the key code to be responded to.
-#### 7.5.2.2  How to get user code and IR key
+##### 7.5.2.2  How to get user code and IR key
 Get the user code and key values from remotectl_do_something:
 ```
     case RMC_USERCODE: {
@@ -983,7 +1004,7 @@ DBG_CODE printing can be enabled by using the following command:
 echo 1 > /sys/module/rockchip_pwm_remotectl/parameters/code_print
 ```
 
-#### 7.5.2.3 Compile IR driver into kernel
+##### 7.5.2.3 Compile IR driver into kernel
 The steps to compile IR driver into the kernel are as follows:
 (1). add the following configuration to the configuration file drivers/input/remotectl/Kconfig:
 file drivers/input/remotectl/Kconfig:
@@ -1004,13 +1025,13 @@ Device Drivers
 ```
 
 After saving, execute the make command to weave the driver into the kernel.
-### 7.5.3 IR use
+#### 7.5.3 IR use
 The diagram below, it is through the waveform generated by the infrared remote Control button, mainly consists of four parts: head, Control, information, signed free, specific can consult RC6 Protocol.
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/%E5%9B%BE%E7%89%875.jpg)
 
-##  7.6 LCD
-### 7.6.1. Config Configuration
+###  7.6 LCD
+#### 7.6.1. Config Configuration
 Under 3568 SDK, the default configuration file: kernel/arch/arm64/configs/rockchip_defconfig of Core-3568 has already set the LCD-related configuration. If you modify it yourself, please pay attention to it. The following configuration is added:
 ```
 CONFIG_DRM_ROCKCHIP=y
@@ -1018,10 +1039,14 @@ CONFIG_ROCKCHIP_DW_MIPI_DSI=y
 CONFIG_DRM_PANEL_SIMPLE=y
 ```
 
-### 7.6.2 MIPI DTS Configuration
+#### 7.6.2 MIPI DTS Configuration
 3568 SDK has MIPI DSI DTS file:kernel/arch/arm64/boot/dts/rockchip/rk3568-aioj-mipi101_M101014_BE45_A1.dts, this file is a MIPI_DSI0+HDMI screen configration, MIPI_DSI1 is disabled by default, we would take the dsi0 configuration as an example to introduce the related LCD driver.
-#### 7.6.2.1 Pin Configuration
+##### 7.6.2.1 Pin Configuration
 we can see the following statement from the DTS file:
+
+<details>
+<summary>Click to expand full log / output (81 lines)</summary>
+
 ```
 / {
     model = "AIO-3568J MIPI M101014-BE45-A1 + HDMI(Android)";
@@ -1105,6 +1130,9 @@ we can see the following statement from the DTS file:
 };
 ...
 ```
+
+</details>
+
 The power control pins of the LCD are defined here:
 
 NAME					GPIO		GPIO_ACTIVE
@@ -1112,8 +1140,12 @@ enable-gpios(LCD_EN)	GPIO0_C7	GPIO_ACTIVE_HIGH
 reset_gpios(LCD_RST)	GPIO0_C5	GPIO_ACTIVE_LOW
 On the hardware signal, the LCD_EN is active at high level and LCD_RST is active at low levle. Please refer to the section “GPIO Usage” for specific pin configuration. It should be noted that AIO-3568J dsi1’s LCD_EN(PCA_IO0_7), this GPIO was from PCA9555 expansion chip, which can only be controlled when the drive is running.
 
-#### 7.6.2.2  Backlight Configuration
+##### 7.6.2.2  Backlight Configuration
 The backlight information is configured in the DTS file, as follows:
+
+<details>
+<summary>Click to expand full log / output (41 lines)</summary>
+
 ```
 backlight: backlight {
         status = "okay";
@@ -1157,6 +1189,9 @@ backlight: backlight {
         default-brightness-level = <200>;
     };
 ```
+
+</details>
+
 - enable-gpios: backlight enable pin, active high level.
 - pwms property: use to configure pwm. in the example, default used pwm4, which period is 50000ns(20KHz), and pwm is negative.
 - brightness-levels property: Generally take the value 255 as a scale, so the “general brightness-levels” is an array of 256 elements. When the PWM is set to positive polarity, the back-light is positive from 0 to 255, and the duty cycle is changed from 0% to 100%. The negative polarity of 255 to 0 bits is changed from 100% to 0%. When the PWM is set to negative polarity, the opposite is also conversed.
@@ -1164,8 +1199,8 @@ backlight: backlight {
 
 For details, please refer to the documentation in the kernel: kernel/Documentation/devicetree/bindings/leds/backlight/pwm-backlight.txt
 
-### 7.6.2.3  Display Timing Configuration
-#### 7.6.2.3.1. Power On/Off Sequence
+#### 7.6.2.3  Display Timing Configuration
+##### 7.6.2.3.1. Power On/Off Sequence
 Usually, the power on/off sequence of MIPI screen is in the chapter “Power on/off sequence” of screen specifications. You can modify the dts according to the power on/off sequence of screen specifications. The panel node has the following attributes:
 ```
 &dsi0 {
@@ -1187,6 +1222,10 @@ Usually, the power on/off sequence of MIPI screen is in the chapter “Power on/
 };
 ```
 The property mipi-data-delay-ms is time sequence for 10.1 inches M101014-BE45-A1 MIPI Screen, you can configure this property according to the power on / off time sequence. After the MIPI is powered on or off, it needs to send initialization or exit instructions to make it work normally. For the list of initialization and exit instructions, please refer to kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-aioj-mipi101_CZNB101862T.dts, the list is as follows:
+
+<details>
+<summary>Click to expand full log / output (37 lines)</summary>
+
 ```
 &dsi0 {
 	status = "okay";
@@ -1226,7 +1265,14 @@ The property mipi-data-delay-ms is time sequence for 10.1 inches M101014-BE45-A1
     };
 };
 ```
+
+</details>
+
 The init-sequence and exit-sequence in the example DTS are only configured with power on/off instructions. Other initialization instructions have been burned in the IC of M101014_BE45_A1 MIPI screen. DTS does not need to configure these initialization instructions. Next, let’s take a look at the implementation of power on/off timing sequence in the driver. The specific implementation is in kernel/drivers/gpu/drm/panel/panel-simple.c:
+
+<details>
+<summary>Click to expand full log / output (91 lines)</summary>
+
 ```
 static int panel_simple_disable(struct drm_panel *panel)
 {
@@ -1320,9 +1366,12 @@ static int panel_simple_enable(struct drm_panel *panel)
     ...
 }
 ```
+
+</details>
+
 For Uboot, it is implemented in u-boot/drivers/video/drm/rockchip_panel.c. The implementation function is in panel_simple_unprepare、panel_simple_prepare、panel_simple_enable、panel_simple_disable, the specific implementation can be viewed by yourself.
 
-#### 7.6.2.3.2 Display-timings
+##### 7.6.2.3.2 Display-timings
 display-timings are defined in DTS:
 ```
     disp_timings0: display-timings {
@@ -1381,10 +1430,14 @@ static int panel_simple_get_timings(struct drm_panel *panel, unsigned int num_ti
 ```
 For details, please refer to the following attachments: Rockchip DRM Panel Porting Guide.pdf
 
-### 7.6.3  EDP DTS configuration
+#### 7.6.3  EDP DTS configuration
 
-#### 7.6.3.1  Pin Configuration
+##### 7.6.3.1  Pin Configuration
 AIO-3568J SDK has EDP DSI DTS file: kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-aioj-edp_M156X40.dts, we can see the following statement from this file:
+
+<details>
+<summary>Click to expand full log / output (46 lines)</summary>
+
 ```
     vcc3v3_lcd_edp: vcc3v3-lcd-edp {
         compatible = "regulator-fixed";
@@ -1433,6 +1486,9 @@ AIO-3568J SDK has EDP DSI DTS file: kernel/arch/arm64/boot/dts/rockchip/rk3568-f
     };
 };
 ```
+
+</details>
+
 The power control pins of the LCD are defined here:
 
 NAME					GPIO		GPIO_ACTIVE
@@ -1441,10 +1497,10 @@ enable-gpios(BL_EN)		GPIO1_A4	GPIO_ACTIVE_LOW
 hpd-gpios(EDP_HPD)		GPIO0_C2	GPIO_ACTIVE_HIGH
 Please refer to the section “GPIO Usage” for specific pin configuration.
 
-#### 7.6.3.2 Backlight Configuration
+##### 7.6.3.2 Backlight Configuration
 Because the backlight interface is common, you can refer to the above-mentioned MIPI configuration method.
 
-#### 7.6.3.3  Display Timing Configuration
+##### 7.6.3.3  Display Timing Configuration
 Different from Mipi screen, EDP screen does not have such high requirements for power on and power off timing. Of course, the configuration mainly depends on the power on and power off timing diagram of debugging screen. The example EDP screen only needs the following configuration display-timings:
 ```
     edp_panel: edp-panel {
@@ -1492,12 +1548,16 @@ static int panel_simple_get_timings(struct drm_panel *panel, unsigned int num_ti
 
 
 
-## 7.7 Ethernet
+### 7.7 Ethernet
 
-### 7.7.1  DTS configure
+#### 7.7.1  DTS configure
 
-#### 7.7.1.1  Common
+##### 7.7.1.1  Common
 kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-port.dtsi
+
+<details>
+<summary>Click to expand full log / output (51 lines)</summary>
+
 ```
 &gmac0 {
         phy-mode = "rgmii";
@@ -1552,7 +1612,10 @@ kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-port.dtsi
 };
 ```
 
-#### 7.7.1.2  Board
+</details>
+
+
+##### 7.7.1.2  Board
 kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-aioj.dtsi
 ```
 &gmac0 {
@@ -1571,10 +1634,10 @@ kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-aioj.dtsi
 
 
 
-## 7.8 GPIO
-### 7.8.1 Introduction
+### 7.8 GPIO
+#### 7.8.1 Introduction
 GPIO (General-Purpose Input/Output) is a General pin that can be dynamically configured and controlled during software operation.The initial state of all GPIOs after power-on is input mode, which can be set as pull-up or pull-down or interrupt pin by software. The driving intensity is programmable, and the core of which is to fill the methods and parameters of GPIO bank and register them in the kernel by calling gpiochip_add.
-### 7.8.2. GPIO Pin to calculate
+#### 7.8.2. GPIO Pin to calculate
 AIO-3568J have 5 GPIO bank：GPIO0~GPIO4，Each group was numbered A0~A7, B0~B7, C0~C7, and D0~D7, the following formulas are often used to calculate GPIO Pin:
 ```
 GPIO pin calculation formula：pin = bank * 32 + number 
@@ -1623,8 +1686,8 @@ in
 
 
 
-## 7.9. LED
-### 7.9.1  Introduction
+### 7.9. LED
+#### 7.9.1  Introduction
 There are 2 LEDs on the Core-3568J development board, as the following table shows:
 
 LED	   Pin name	  Pin number
@@ -1635,7 +1698,7 @@ PCA_IO1_2 is derived from the GPIO extension chip.
 
 Both LEDs can be controlled by using the LED device subsystem or by directly operating GPIO.
 
-### 7.9.2  Controlling LEDs by device
+#### 7.9.2  Controlling LEDs by device
 Linux has its own LED subsystem for LED devices. In Core-3568J, 2 LEDs are configured as LED class devices.
 
 You can control them via /sys/class/leds/.
@@ -1651,7 +1714,7 @@ You can change the behavior of each LED by using the echo command to write comma
 # echo 1 >/sys/class/leds/firefly:blue:power/brightness  //Blue led on
 ```
 
-### 7.9.3  Using trigger control LED
+#### 7.9.3  Using trigger control LED
 Trigger contains a variety of ways to control the LED, here with two examples to illustrate.
 
 - Simple trigger LED
@@ -1687,7 +1750,7 @@ leds: leds {
 ```
 Note: The value of compatible must match the one in drivers/leds/leds-gpio.c.
 
-#### 7.9.3.1 Simple trigger LED
+##### 7.9.3.1 Simple trigger LED
 It is a simple trigger mode to control LEDs, as follows on the default open yellow LED. And Core-3568J’s yellow LED will be turned on after boot.
 
 (1) Defined LED trigger In the kernel/drivers/leds/trigger/led-firefly-demo.c add the following:
@@ -1704,7 +1767,7 @@ led_trigger_event(ledtrig_default_control, LED_FULL);     #yellow led on
 ```
 
 
-#### 7.9.3.2  Complex trigger LED
+##### 7.9.3.2  Complex trigger LED
 The following is the trigger mode control LED complex example, timer trigger is to let the LED to achieve constant light off effect.
 
 We need to configure the timer trigger on the kernel.
@@ -1730,16 +1793,16 @@ ir-user-click [timer] heartbeat backlight default-on rfkill0 mmc2 rfkill1 rfkill
 
 
 
-## 7.10 PWM
-### 7.10.1 Introduction
+### 7.10 PWM
+#### 7.10.1 Introduction
 This chapter describes how to configure PWM.
 
 The PWM driver of AIO-3568J is kernel/drivers/pwm/pwm-rockchip.c
 
-### 7.10.2  DTS configure
+#### 7.10.2  DTS configure
 There are three main steps to configure PWM: configure PWM DTS node, configure PWM kernel driver and control PWM device.
 
-#### 7.10.2.1  Configure PWM DTS node
+##### 7.10.2.1  Configure PWM DTS node
 Add the PWM DTS configuration in the DTS source file in kernel/arch/arm64/boot/dts/rockchip/, as shown below:
 ```
 pwm_demo: pwm_demo {
@@ -1753,7 +1816,7 @@ pwms : number of PWM channels to be applied.
 
 duty_ns : duty cycle activation time of PWM, unit ns.
 
-### 7.10.3  Interface specification
+#### 7.10.3  Interface specification
 Users can use the PWM nodes generated by the above steps in other driver files. The specific methods are as follows:
 
 (1) The following header files are included in the device driver files that need to be controlled by PWM :
@@ -1813,14 +1876,14 @@ function: Ban PWM
 void pwm_disable(struct pwm_device *pwm);
 ```
 
-### 7.10.4 Debug method
+#### 7.10.4 Debug method
 Check PWM registration status through the rich debug interface of the kernel, adb shell or serial port to enter the android terminal and execute:
 ```
 cat /sys/kernel/debug/ PWM
 ```
 To see if the registration was successful, the interface name and register address are returned.
 
-### 7.10.5  FAQs
+#### 7.10.5  FAQs
 Q1: Pwm could not register successfully ?
 
 A1:
@@ -1829,8 +1892,8 @@ A1:
 - whether the IO port where PWM is located is occupied by other resources, you can check the reason according to the error return value.
 
 
-## 7.11 RTC
-### 7.11.1 Introduction
+### 7.11 RTC
+#### 7.11.1 Introduction
 AIO-3568J development BOARD uses HYM8563 as RTC(Real Time Clock), HYM8563 is a low power CMOS real-time Clock/calendar chip, it provides a programmable Clock output, an interrupt Output and a power down detector, all addresses and data are passed serially through the I2C bus interface.The maximum bus speed is 400Kbits/s, after each read and write data, the embedded word address register will automatically increment
 
 - Timing can be based on 32.768kHz crystals in seconds, minutes, hours, weeks, days, months and years
@@ -1839,16 +1902,16 @@ AIO-3568J development BOARD uses HYM8563 as RTC(Real Time Clock), HYM8563 is a l
 - Internal integrated oscillating capacitor
 - drain open circuit interrupt pin
 
-### 7.11.2  RTC driver
+#### 7.11.2  RTC driver
 
-### 7.11.3  Interface usage
+#### 7.11.3  Interface usage
 Linux provides three user-space call interfaces. The corresponding path in the AIO-3568J development board is:
 
 - SYSFS Interface : /sys/class/rtc/rtc0/
 - PROCFS Interface : /proc/driver/rtc
 - IOCTL Interface : /dev/rtc0
 
-#### 7.11.3.1 SYSFS Interface
+##### 7.11.3.1 SYSFS Interface
 You can directly use the interface below cat and echo operations /sys/class/rtc/rtc0/.
 
 For example, check the date and time of the current RTC:
@@ -1868,7 +1931,7 @@ cat /sys/class/rtc/rtc0/wakealarm
 reboot -p
 ```
 
-#### 7.11.3.2 PROCFS Interface
+##### 7.11.3.2 PROCFS Interface
 Print RTC related information:
 ```
 # cat /proc/driver/rtc
@@ -1886,19 +1949,19 @@ max user IRQ frequency  : 64
 ```
 
 
-#### 7.11.3.3  IOCTL Interface
+##### 7.11.3.3  IOCTL Interface
 You can use ioctl to control /dev/rtc0.
 
 Please refer to the document kernel/Documentation/rtc.txt for detailed instructions.
 
-### 7.11.4. FAQs
-#### 7.11.4.1. Q1: The time is out of sync after the development board is powered on ?
+#### 7.11.4. FAQs
+##### 7.11.4.1. Q1: The time is out of sync after the development board is powered on ?
 A1 : Check that the RTC battery is properly connected
 
 
 
-## 7.12  UART
-## 7.12.1 Introduction
+### 7.12  UART
+### 7.12.1 Introduction
 AIO-3568J supports UART、RS232、RS485 interfaces
 
 - UARTx2
@@ -1918,7 +1981,7 @@ The serial interface diagram of the AIO-3568J development board is as follows:
 
   _images/uart_interface.jpg
 
-## 7.12.2  DTS configuration
+### 7.12.2  DTS configuration
 File kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-port.dtsi has the definition of spi to uart related nodes:
 ```
 &spi1 {
@@ -1967,7 +2030,7 @@ UART2：    /dev/ttysWK3
 RS232_1 :  /dev/ttyS3
 RS232_2:   /dev/ttyS4
 ```
-## 7.12.3  PINs Definition
+### 7.12.3  PINs Definition
 RS232_images/AIO-3568J_RS232_pins.jpg
 
 
@@ -1975,7 +2038,7 @@ RS485_images/AIO-3568J_RS485_pins.jpg
 
 UART _images/AIO-3568J_uart_pins.jpg
 
-## 7.12.4  Debug method
+### 7.12.4  Debug method
 Users can send and receive data to the serial port of the development board by using the USB to serial port adapter of different host according to different interfaces. For example, the debugging steps of RS485 are as follows:
 
 (1) Connected hardware
@@ -2022,13 +2085,13 @@ OK to exit? ok
 
 
 
-# 9. Image Upgrade
+## 9. Image Upgrade
 
-## 9.1 Upgrade Tool
+### 9.1 Upgrade Tool
 
 Upgrade tool：AndroidTool_Release_v2.84.
 
-## 9.2 Go into Upgrade Mode
+### 9.2 Go into Upgrade Mode
 
 1. Connect the OTG port to the burning computer USB port, it's also act as 12V power supply
 2. Press "reboot loader" when ssh login:
@@ -2041,11 +2104,11 @@ root@dusun:~# reboot loader
 
 ![image-20240125133936212](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125133936212.png)
 
-## 9.3 The Entire Package of Firmware "XXX*.img" Upgrade
+### 9.3 The Entire Package of Firmware "XXX*.img" Upgrade
 
  ![image-20240125133942022](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125133942022.png)
 
-## 9.4 Upgrade the Firmware Separately
+### 9.4 Upgrade the Firmware Separately
 
  ![image-20240125133947890](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125133947890.png)
 

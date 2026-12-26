@@ -11,7 +11,7 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 
 ## 2.Baseboard Information
 
-This section describes the baseboard’s basic resource infomation and interfaces.<br />
+This section describes the baseboard’s basic resource information and interfaces.<br />
 
 ### 2.1 Peripherals & Interfaces
 
@@ -105,7 +105,7 @@ Hardware flow control: None <br />
 
 ## 4.SDK Download And Compile 
 This section describes how to download the sdk and compile it. <br /> 
-### 4.1 SDK Envirment Prepare 
+### 4.1 SDK Environment Prepare 
 Compilation environment: Linux system Ubuntu20.04  <br />
 
 ### 4.2 SDK Download 
@@ -401,7 +401,7 @@ $ nmcli connection showCheck the connection status .
 
 
 ## 9.Support 
-Please contact our sell to get more support.<br /> 	
+Please contact our sales to get more support.<br /> 	
 - Tel
 +86-571-86769027/88810480 <br />
 - Website:  <br />

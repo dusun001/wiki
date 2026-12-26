@@ -12,7 +12,7 @@ tags:
 ---
 
 
-# DSGW-230 RK3328 Gateway Hub Intro  
+## DSGW-230 RK3328 Gateway Hub Intro  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/DSGW-230-front.jpg" alt="DSGW-230 RK3328 Gateway Hub" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,25 +25,25 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 </div>
 
 ***
-## Features of DSGW-230 RK3328 Gateway  
+### Features of DSGW-230 RK3328 Gateway  
 - **Gigabit Port**: One notable addition of DSGW-230 is the Gigabit EWAN/LAN variable network port, allowing for efficient data transfer and connectivity in various network environments.   
 - **Dual SIM Card Slots**: DSGW-230 also includes dual SIM card slots with link backup capability and single standby mode, ensuring uninterrupted operation even during SIM card switching.   
 - **Easy Installation**: In terms of installation, DSGW-230 is designed with a ceiling-mountable bracket and PoE (Power over Ethernet) power supply, enabling users to elegantly install the gateway on the ceiling without exposed wires. 
 - **LoRaWAN**: Another notable feature of the DSGW-230 is the SX1302 LoRaWAN module. This module enables users to implement LoRa-based smart home solutions.  
 
-## Board of DSGW-230 RK3328 Gateway Hub  
+### Board of DSGW-230 RK3328 Gateway Hub  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/08/dsgw-230-hardware-font-1024x713.jpg" alt="Top of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/04/230-back-1024x713.jpg.webp" alt="Bottom of DSGW-230 RK3328 Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Digram   
+### Hardware Block Digram   
 
 ![Hardware Block Diagram of DSGW-239 RK3328 Gateway Hub](https://www.dusuniot.com/wp-content/uploads/2022/08/DSGW-230-2-600x342.png.webp)  
 
-## Resources of DSGW-230 RK3328 Gateway Hub  
-### Basic Documents  
+### Resources of DSGW-230 RK3328 Gateway Hub  
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-230-rk3328-gateway/specification">Specification</a>
@@ -52,7 +52,7 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-230-rk3328-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Debian OS Development | Resources |
 |-----|-----|
@@ -75,7 +75,7 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 |-----|-----|
 | Burning Tool | [Download](https://drive.google.com/file/d/1CYM9ey8GB-ZnZ-rpbUxq7TCjShNKgawO/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
@@ -86,7 +86,7 @@ DSGW-230 RK3328 Gateway is an upgraded version of the **[DSGW-210 RK3328 Gateway
 | Matter Development | [Download](https://drive.google.com/file/d/1y2lsBK_368xx6XQF_Bb3yiXd_8CrVCBo/view) |
 | Matter Chip Tool Document | [Download](https://drive.google.com/file/d/1AVfyN4ono0cKEOsvI5S5_Av2Rd_Fj_oi/view) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -109,7 +109,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

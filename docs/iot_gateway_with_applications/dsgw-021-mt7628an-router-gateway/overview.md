@@ -11,7 +11,7 @@ tags:
 ---
 
 
-# DSGW-021 4G LTE Wi-Fi Router Gateway  Intro
+## DSGW-021 4G LTE Wi-Fi Router Gateway  Intro
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/DSGW-021.jpg.webp" alt="DSGW-021 MT7628AN 4G LTE Wi-Fi Router Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -25,7 +25,7 @@ DSGW-021 Router Gateway is a 4G LTE Wi-Fi Router Gateway based on the MT7628AN W
 
 ***
 
-## Features  
+### Features  
 
 <div style={{ textAlign: 'center' }}>
     <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/021-ac-1200-dual-band.jpg.webp" alt="DSGW-021 4G LTE Wi-Fi Router Gateway" />
@@ -38,15 +38,15 @@ DSGW-021 Router Gateway is a 4G LTE Wi-Fi Router Gateway based on the MT7628AN W
 
 ***  
 
-## Dimension and Packaging List
+### Dimension and Packaging List
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/06/dsgw-021-Dimension.png.webp" alt="Sizes of DSGW-021 4G LTE Wi-Fi Router Gateway" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/dsgw-021-package-list.jpg.webp" alt="Packages of DSGW-021 4G LTE Wi-Fi Router Gateway" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Resources  
-### Basic Documents  
+### Resources  
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-021-mt7628an-router-gateway/specification">Specification</a>
@@ -55,7 +55,7 @@ DSGW-021 Router Gateway is a 4G LTE Wi-Fi Router Gateway based on the MT7628AN W
   <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-021-mt7628an-router-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Firmware | Resources |
 |-----|-----|
@@ -64,11 +64,11 @@ DSGW-021 Router Gateway is a 4G LTE Wi-Fi Router Gateway based on the MT7628AN W
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1LBzxiZGn5fgwcTvYcb3Lhq0w15NebqGp/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -91,7 +91,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">

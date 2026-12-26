@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-# 1. Introduction
+## 1. Introduction
 
 This Quick Start Guide explains the basics: 
 
@@ -12,11 +12,11 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 
 
 
-# 2. Gateway Information
+## 2. Gateway Information
 
-This section describes the gateway’s basic resource infomation and interfaces.
+This section describes the gateway’s basic resource information and interfaces.
 
-## 2.1 Basic information
+### 2.1 Basic information
 
 - Processor: MTK7628 (MIPS24KEc(580MHZ))
 
@@ -36,7 +36,7 @@ This section describes the gateway’s basic resource infomation and interfaces.
 
 
 
-## 2.2 Interface
+### 2.2 Interface
 
 ![image-20240108141412099](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108141412099.png)
 
@@ -44,11 +44,11 @@ This section describes the gateway’s basic resource infomation and interfaces.
 
 
 
-# 3. Debug Setup
+## 3. Debug Setup
 
 This section describes how to connect the gateway into your host computer and network to debug for development.
 
-## 3.1 Power
+### 3.1 Power
 
 - Make sure that the power adapter is 5V/2A.
 
@@ -58,13 +58,13 @@ This section describes how to connect the gateway into your host computer and ne
 
 
 
-## 3.2 Wire Connect
+### 3.2 Wire Connect
 
 Connect gateway to a router for login  
 
 ![image-20240108141507509](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108141507509.png)
 
-## 3.3 Debug Uart Connect
+### 3.3 Debug Uart Connect
 
 - Before you set up your development test bed, please connect the PCB serial port to your develop PC via USB-to-serial bridge.
 
@@ -80,11 +80,11 @@ Bits: 8
 Stop Bits: 1
 Hardware flow control: None
 
-# 4. SDK Download And Compile
+## 4. SDK Download And Compile
 
 This section describes how to download the sdk and compile it.
 
-## 4.1 SDK Envirment Prepare
+### 4.1 SDK Environment Prepare
 
 
 
@@ -104,7 +104,7 @@ sudo yum install ncurses-devel
 sudo yum install perl-Thread-Queue
 ```
 
-## 4.2 SDK Download
+### 4.2 SDK Download
 
 Get the source code from Dusun FTP server uncompress it under your work directory. For example:
 
@@ -114,7 +114,7 @@ tar zxvf DSGW-021_sdk_AV4.8.314.4317008.tar.gz -C /workdir/op040
 cd ~/workdir/op021
 ```
 
-## 4.3 SDK Compile
+### 4.3 SDK Compile
 
 cd ~/workdir/op021
 
@@ -122,7 +122,7 @@ cd ~/workdir/op021
  ./build.sh
 ```
 
-## 4.4 SDK Output
+### 4.4 SDK Output
 
 openwrt-ramips-mt76x8-DSGW021-squashfs-sysupgrade.bin is the system upgrade bin.
 
@@ -140,11 +140,11 @@ drwxr-xr-x 2 au au 12K Mar 24 17:12 packages
 -rw-r--r-- 1 au au  18 Mar 24 17:40 version.buildinfo
 ```
 
-# 5. Firmware Program And Program
+## 5. Firmware Program And Program
 
-## 5.1 Firmware Program
+### 5.1 Firmware Program
 
-### 5.1.1 SPI Programer
+#### 5.1.1 SPI Programmer
 
 To Firmware The Program, you must use the spi flash programer to program the spi nor flash. But Wo don't suggest you do this by your self
 
@@ -158,7 +158,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 ![image-20240108141750303](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108141750303.png)
 
-- select the corrent flash.bin and import it. please contact our sell to get the flash.bin  
+- select the corrent flash.bin and import it. please contact our sales to get the flash.bin  
 
 ![image-20240108141800304](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108141800304.png)
 
@@ -176,7 +176,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 
 
-### 5.2.2 Uboot Web Upgrade
+#### 5.2.2 Uboot Web Upgrade
 
 - Press and hold the small hole button on the gateway to power on.
 
@@ -190,7 +190,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 ![image-20240108141952553](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108141952553.png)
 
-### 5.2.3 System Web Upgrade
+#### 5.2.3 System Web Upgrade
 
 - Browser input gateway IP address, account root, password root  
 
@@ -208,7 +208,7 @@ To Firmware The Program, you must use the spi flash programer to program the spi
 
 ![image-20240108142037706](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108142037706.png)
 
-### 5.2.4 System Command Upgrade
+#### 5.2.4 System Command Upgrade
 
 - use scp or winscp tool to put the fw.bin to the board’s tmp
 
@@ -222,9 +222,9 @@ scp openwrt-ramips-mt76x8-DSGW021-squashfs-sysupgrade.bin root@192.168.xxx.xxx:/
 sysupgrade -n -F /tmp/openwrt-ramips-mt76x8-DSGW021-squashfs-sysupgrade.bin
 ```
 
-# 6. Gateway Login
+## 6. Gateway Login
 
-## 6.1 Login Through Debug Uart
+### 6.1 Login Through Debug Uart
 
 - connect uart serial tool to the board’s debug uart port  
 
@@ -235,6 +235,10 @@ sysupgrade -n -F /tmp/openwrt-ramips-mt76x8-DSGW021-squashfs-sysupgrade.bin
 ![image-20240108142240054](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108142240054.png)
 
 - power on the gateway
+
+
+<details>
+<summary>Click to expand full log / output (40 lines)</summary>
 
 ```
  CFG_LOAD_ADDR=0x80100000, WIFI_EEPROM_OFFSET=0x40000, WIFI_EEPROM_LEN=0x200MAC address is: 30:AE:7B:E4:2B:70
@@ -279,7 +283,10 @@ _______           ________    __
  root@DSGW-021:~# 
 ```
 
-## 6.2 Login Through Network(SSH)
+</details>
+
+
+### 6.2 Login Through Network(SSH)
 
 - config the ssh connection parameters  
 
@@ -301,7 +308,7 @@ _______           ________    __
  root@DSGW-021:~#  
 ```
 
-# 7. Easy Function Test Script
+## 7. Easy Function Test Script
 
 - download the test script
 
@@ -310,6 +317,10 @@ rm -rf /tmp/tools/;wget http://114.215.195.44:8080/au/gwtest/DSGW-021-Std.tar.gz
 ```
 
 - run the test script
+
+
+<details>
+<summary>Click to expand full log / output (64 lines)</summary>
 
 ```
  root@DSGW-021:~# /tmp/tools/test.sh
@@ -378,7 +389,10 @@ rm -rf /tmp/tools/;wget http://114.215.195.44:8080/au/gwtest/DSGW-021-Std.tar.gz
      Test Result : OK
 ```
 
-# 8. Luci Web Function Description
+</details>
+
+
+## 8. Luci Web Function Description
 
 - For a detailed description see [DSGW-Luci-Web Description](http://47.88.94.141:4999/web/#/p/87695a34d1a81e47b2017951ce23a940)
 
@@ -459,27 +473,27 @@ rm -rf /tmp/tools/;wget http://114.215.195.44:8080/au/gwtest/DSGW-021-Std.tar.gz
 
 
 
-# 9. Application Layer Development
+## 9. Application Layer Development
 
-## 9.1 Led
+### 9.1 Led
 
 This board has three leds can be controlled by software, they are pwrled, zigbee, errled
 
-### 9.1.1 on led
+#### 9.1.1 on led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 1 > /sys/class/leds/pwrled/brightness
 ```
 
-### 9.1.2 off led
+#### 9.1.2 off led
 
 ```
 echo none > /sys/class/leds/pwrled/trigger
 echo 0 > /sys/class/leds/pwrled/brightness
 ```
 
-### 9.1.3 blink led
+#### 9.1.3 blink led
 
 ```
 echo timer > /sys/class/leds/pwrled/trigger
@@ -487,7 +501,7 @@ echo 500 > /sys/class/leds/pwrled/delay_on
 echo 500 > /sys/class/leds/pwrled/delay_off
 ```
 
-## 9.2 Button
+### 9.2 Button
 
 This board has one button can used by software, when pressed, the system will auto call the button script in the /etc/rc.button/BTN_0
 
@@ -498,6 +512,10 @@ here are two incomming parameters
 - ACTION: this is the action, it will we pressed or release
 
 see the example has one function in the button script - firts is the long pressed 15 seconds to factory reset
+
+
+<details>
+<summary>Click to expand full log / output (37 lines)</summary>
 
 ```
 root@DSGW-021:~# cat /etc/rc.button/BTN_0 
@@ -539,11 +557,18 @@ root@DSGW-021:~# cat /etc/rc.button/BTN_0
  }
 ```
 
-## 9.3 Ethernet
+</details>
+
+
+### 9.3 Ethernet
 
 this gateway has two ehternet port - wan port eth0.2 - lan port eth0.1 bridge at the br-lan
 
 see the config
+
+
+<details>
+<summary>Click to expand full log / output (65 lines)</summary>
 
 ```
 root@DSGW-021:~# cat /etc/config/network 
@@ -613,9 +638,12 @@ root@DSGW-021:~# cat /etc/config/network
      option ports '4 6t'
 ```
 
+</details>
 
 
-## 9.4 wifi
+
+
+### 9.4 wifi
 
 This gateway have a 2.4 radio(mt7603) and a 5.0 radio(mt7613e), when startup, it worked at ap mode. The Default AP’s SSID is Dusun-XXXXXX-2.4G and Dusun-XXXXXX-5.0G where XXXXXX is the mac’s last three bytes. And the AP’s Password is XXXXXXXX, the mac’s last four bytes.
 
@@ -661,7 +689,7 @@ root@DSGW-021:~# cat /etc/config/wireless
 
 
 
-## 9.5 Zigbee
+### 9.5 Zigbee
 
 This Gateway Has a Zigbee Module EFR32MG1B232
 
@@ -679,7 +707,7 @@ For detailed information to flash image to the zigbee module, please refer to do
 
 ![image-20240108143216466](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108143216466.png)
 
-## 9.6 Bluetooth
+### 9.6 Bluetooth
 
 This Gateway Has a Bluetooth Module EFR32BG21
 
@@ -695,7 +723,7 @@ Find the correct BLE module in simplicity studio, then follow the same guide in 
 
 
 
-## 9.7 LTE
+### 9.7 LTE
 
 This Gateway Has a LTE Module BG96 We use the pppd to dial and manage the bg96. here is some config and steps about the lte module
 
@@ -760,6 +788,10 @@ echo 0 > /sys/class/gpio/gpio40/value
 
 4. pppd dial
 
+
+<details>
+<summary>Click to expand full log / output (53 lines)</summary>
+
 ```
 root@DSGW-021:~# pppd call dial
  timeout set to 3 seconds
@@ -816,11 +848,14 @@ root@DSGW-021:~# pppd call dial
  expect (READY)
 ```
 
-# 10. Kernel Development DTS Description
+</details>
+
+
+## 10. Kernel Development DTS Description
 
 This Gateway’s dts file is the ./target/linux/ramips/dts/DSI021.dts
 
-## 10.1 Led
+### 10.1 Led
 
 ```
 gpio-leds {
@@ -845,7 +880,7 @@ gpio-leds {
 
  
 
-## 10.2 Button
+### 10.2 Button
 
 ``` 
  gpio-keys-polled {
@@ -871,7 +906,7 @@ gpio-leds {
 
 
 
-## 10.3 Ethernet
+### 10.3 Ethernet
 
 ```
 eernet {
@@ -879,7 +914,7 @@ eernet {
  };
 ```
 
-## 10.4 wifi
+### 10.4 wifi
 
 ```
 &wmac {
@@ -902,7 +937,7 @@ eernet {
 
 
 
-## 10.5 Zigbee
+### 10.5 Zigbee
 
 ```
 &uart1 {
@@ -910,7 +945,7 @@ eernet {
  };
 ```
 
-## 10.6 Bluetooth
+### 10.6 Bluetooth
 
 Bluetooth use the tty->usb device
 

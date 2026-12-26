@@ -7,7 +7,7 @@
 
 </div>
 
-## **Model List**
+### **Model List**
 
 **Category A ( In Stock, Lead Time: 1~2 Weeks )**
 
@@ -27,15 +27,15 @@
 | ----------- | --------------- | --------------- | ------------ | ------ | ---- | ---------- |
 | DSGW-230-11 | ●               | ●               | ●            | ●      | ●    | ●          |
 
-# **1. Product Introduction**
+## **1. Product Introduction**
 
-## **1.1 Purpose and Description**
+### **1.1 Purpose and Description**
 
 The DSGW-230 is a multi-protocol IoT gateway with edge computing capabilities. This intelligent gateway can be powered via PoE (Power over Ethernet) or a USB Type-C connection. It provides reliable connectivity for a wide range of wireless IoT devices. 
 
 With its modular architecture, the DSGW-230 allows for extensive customization of its features, providing an off-the-shelf solution tailored to your needs. Connectivity options include LTE, Bluetooth, Wi-Fi, Ethernet, Zigbee, Z-Wave, and LoRa.
 
-## **1.2. Product Feature Summary**
+### **1.2. Product Feature Summary**
 
 * Support IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE 802.11b Protocol
 * Support 4G LTE CAT1
@@ -44,23 +44,23 @@ With its modular architecture, the DSGW-230 allows for extensive customization o
 * One Gigabit WAN/LAN variable network port
 * One USB 2.0
 
-## **1.3.Hardware Block Diagram**
+### **1.3.Hardware Block Diagram**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211315775.png)
 
-# **2. Mechanical Requirement**
+## **2. Mechanical Requirement**
 
-## **2.1.  Drawings**
+### **2.1.  Drawings**
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211318166.png)
 
-## **2.1.  Interface **
+### **2.1.  Interface **
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211319135.png)
 
-# **3.  Specification**
+## **3.  Specification**
 
-## **3.1.  Technical Specification**
+### **3.1.  Technical Specification**
 
 | **Category**           | **Specifications**                                           |
 | ---------------------- | ------------------------------------------------------------ |
@@ -88,9 +88,9 @@ With its modular architecture, the DSGW-230 allows for extensive customization o
 | Operating  Humidity    | 10%~90%                                                      |
 | IP Rating              | IP22                                                         |
 
-## **3.2 Communication Performance**
+### **3.2 Communication Performance**
 
-### **3.2.1 Wi-Fi Performance**
+#### **3.2.1 Wi-Fi Performance**
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
@@ -154,7 +154,7 @@ IEEE 802.11b: 18dBm @11MHz
 
 Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 
-### **3.2.2 Bluetooth Performance**
+#### **3.2.2 Bluetooth Performance**
 
 - TX Power: 19.5dBm
 - Range: 100 meters minimum, open filed
@@ -167,7 +167,7 @@ Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 - Bandwidth (MHz):2MHz 
 - Modulation: GFSK
 
-### **3.2.3 ZigBee Performance**
+#### **3.2.3 ZigBee Performance**
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed
@@ -180,14 +180,14 @@ Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-### **3.2.4 Z-Wave Performance**
+#### **3.2.4 Z-Wave Performance**
 
 - TX power up to13dBm(20mW)
 - RX sensitivity: @100kbps-97.5dBm
 - Range: 100 meters maximum, open filed
 - Default Frequency: 916MHz(Different country with different frequency)
 
-### **3.2.5 LoRaWAN Performance**
+#### **3.2.5 LoRaWAN Performance**
 
 * Frequency band support: RU864, IN865, EU868, US915, AU915, KR920, AS923, CN470
 * TX power up to 27dBm, RX sensitivity down to -139dBm @SF12, BW125kHz
@@ -197,17 +197,17 @@ Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 * LoRa Antenna Type： Omnidirectional
 * LoRa working mode： Full/half-duplex (optional)
 
-### **3.2.6 Lte Cat1**
+#### **3.2.6 Lte Cat1**
 
 - LTE FDD: B2/B4/B5/B12/B13
 - WCDMA:B2/B4/B5
 - LTE FDD Data rate:10(DL)/5(DL)
 
-### **3.2.7 WAN/LAN**
+#### **3.2.7 WAN/LAN**
 
 - 100/1000Mbps
 
-# **4. QA Requirement**
+## **4. QA Requirement**
 
 | Information Description | Standard(Yes) Custom(No) |
 | :---------------------: | :----------------------: |
@@ -217,7 +217,7 @@ Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 |   Reliability Testing   |           Yes            |
 |      Certification      |    FCC, CE, RoHS,BQB     |
 
-# **5. QA Requirement**
+## **5. QA Requirement**
 
 | System         | System/Driver    | Support            |
 | -------------- | ---------------- | ------------------ |

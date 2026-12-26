@@ -6,7 +6,7 @@
 
 </div>
 
-## Model List
+### Model List
 
 **Category A (In Stock, Lead Time: 1~2 Weeks)**
 
@@ -30,16 +30,16 @@
 | DSGW-081-6 | ●            | ●         | ●       | ●       | ●           |            | ●             | ●                  | ●             | ●       |
 | DSGW-081-7 | ●            | ●         | ●       | ●       | ●           | ●          |               | ●                  | ●             |         |
 
-# 1. Product Introduction
+## 1. Product Introduction
 
-## 1.1. Purpose and Description
+### 1.1. Purpose and Description
 The DSGW-081 Industry Edge Computing Gateway, employing the NXP i.MX6ULL, as its processor, provides uninterrupted internet access for end devices over a ubiquitous 4G LTE Cat 1/Cat M1, Wi-Fi 2.4 wireless network, and a wired network.
 
 The DSGW-081 features powerful edge computing capabilities, allowing for data optimization, real-time response, agile connection, and intelligent analysis on the IoT edge. This significantly reduces the data flow between field sites and data centers, avoiding bottlenecks in cloud-end computing.
 
 Moreover, the DSGW-081 is designed to support multiple wireless protocols, such as Bluetooth 5.2 and Zigbee3.0, enabling seamless connectivity and communication among devices. This makes it an ideal solution for various applications, including industrial automation, smart city infrastructure, and remote monitoring.
 
-## 1.2. Product Feature Summary 
+### 1.2. Product Feature Summary 
 - Supports 4G LTE CAT 1/CAT M1
 - Rich interfaces including RS485, CAN, I/O, and Ethernet  
 - Built-in redundancies: 2 * SIM card slot, link backup, VRRP hot standby, ensuring uninterrupted network communications
@@ -51,20 +51,20 @@ Moreover, the DSGW-081 is designed to support multiple wireless protocols, such 
 - Fully industrial-grade design, ready for challenging conditions
 - Supports multiple wireless protocols: Zigbee 3.0, Bluetooth 5.2, Wi-Fi 2.4
 
-## 1.3. Hardware Block Diagram
+### 1.3. Hardware Block Diagram
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-081/block.png)
 
-# 2. Mechanical Requirement 
+## 2. Mechanical Requirement 
 
-## 2.1. Drawing
+### 2.1. Drawing
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-081/draw.jpg)
 
-## 2.2. Dimension
+### 2.2. Dimension
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-081/dimen.png)
 
-# 3. Specification
+## 3. Specification
 
-## 3.1. Technical Specification
+### 3.1. Technical Specification
 | Item                    |  Parameter                                                                                                    |
 |-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | CPU                     | ARM NXP i.MX6ULL, Cortex-A7,800Mhz                                                                                                                                                                                                                       |
@@ -87,9 +87,9 @@ Moreover, the DSGW-081 is designed to support multiple wireless protocols, such 
 | Storage Temperature     | -40℃~85℃                                                                                                                                                                                                                                                 |
 | Operating Temperature   | -40℃~70℃                                                                                                                                                                                                                                                 |
 | Ambient Humidity        | 5~95%                                                                                                                                                                                                                                                    |
-## 3.2. Performance
+### 3.2. Performance
 
-# 4. QA Requirements
+## 4. QA Requirements
 | Information Description | Standard(Yes) Custom(No) |
 |:-----------------------:|:------------------------:|
 | ESD Testing             | Yes                      |

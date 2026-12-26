@@ -9,7 +9,7 @@ const config = {
   title: 'Dusun wiki',
   tagline: 'Dusun wiki',
   favicon: 'img/favicon.png',
-  noIndex: true,
+  noIndex: false,
   // Set the production url of your site here
   url: 'https://wiki.dusuniot.com',
   // Set the /<baseUrl>/ pathname under which your site is served
@@ -23,6 +23,8 @@ const config = {
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
+
+  clientModules: [require.resolve('./src/clientModules/imageZoom.js')],
 
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
@@ -63,7 +65,7 @@ const config = {
       navbar: {
         title: '',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'Dusun IoT Wiki',
           src: 'img/logo.png',
         },
         items: [
@@ -143,7 +145,7 @@ const config = {
             ],
           },
           {
-            title: 'Guick Guide',
+            title: 'Quick Guide',
             items: [
               {
                 label: 'Dusun IoT Website',

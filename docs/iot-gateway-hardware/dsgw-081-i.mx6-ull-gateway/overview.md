@@ -11,7 +11,7 @@ tags:
 - DSGW-081 PLC IoT Gateway
 ---
 
-# DSGW-081 i.MX6 ULL Gateway  
+## DSGW-081 i.MX6 ULL Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2022/09/DSGW-081-New-1.png" alt="DSGW-081 i.MX6 ULL Gateway" width="320" height="320" style={{ marginBottom: '20px' }} />
@@ -24,22 +24,22 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
 </div>
 
 ***  
-## Features of DSGW-081 i.MX6 ULL Gateway
+### Features of DSGW-081 i.MX6 ULL Gateway
 - **IoT Edge Cpmputing**: DSGW-081 serves as an excellent choice for an edge computing gateway. It utilizes NXP's i.MX 6ULL processor with Arm® Cortex®-A7 Core, delivering high-performance processing capabilities (up to 900 MHz) for edge computing tasks. This enables efficient data optimization, real-time response, agile connection, and intelligent analysis at the IoT edge. As a result, it significantly reduces the volume of data transmitted between field sites and data centers, thereby avoiding bottlenecks in cloud-end computing.  
 - **Docker Support**: DSGW-081 also supports Docker for simplified application installation. In terms of security, DSGW-081 incorporates a TPM module to enhance the security and protect against potential threats or unauthorized access.    
 
-## Board of DSGW-081 i.MX6 ULL Gateway  
+### Board of DSGW-081 i.MX6 ULL Gateway  
 
 <div style={{ display: 'flex', justifyContent: 'center' }}>
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-positively-1024x713.jpg.webp" alt="Top of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginRight: '10px' }} />
   <img src="https://www.dusuniot.com/wp-content/uploads/2023/03/081-back-1024x713.jpg.webp" alt="Bottom of DSGW-081 i.MX6 ULL Gateway board" style={{ maxWidth: '50%', height: 'auto', marginLeft: '10px' }} />
 </div>
 
-## Hardware Block Diagram  
+### Hardware Block Diagram  
 ![Hardware Block Diagram of DSGW-081 i.MX6 ULL Gateway](https://www.dusuniot.com/wp-content/uploads/2022/09/DSGW-081-1-1024x707.png.webp)  
 
-## Resources of DSGW-081 i.MX6 ULL Gateway
-### Basic Documents  
+### Resources of DSGW-081 i.MX6 ULL Gateway
+#### Basic Documents  
 
 <div class="custom-links">
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-081-i.mx6-ull-gateway/specification">Specification</a>
@@ -48,7 +48,7 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
   <a href="https://wiki.dusuniot.com/iot-gateway-hardware/dsgw-081-i.mx6-ull-gateway/faqs">FAQs</a> 
 </div>
 
-### Other Documents That May Help You  
+#### Other Documents That May Help You  
 
 | Firmware | Resources |
 |-----|-----|
@@ -63,11 +63,11 @@ DSGW-081 i.MX6 ULL Gateway is an industrial gateway that offers a wide range of 
 | Burning Tool Download | [Download](https://drive.google.com/file/d/11r1K-HV2KOyh42CDS3AMy0KNPgKTqiU1/view) |
 
 
-| Avaliable Third-party Software | Resources |
+| Available Third-party Software | Resources |
 |-----|-----|
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
 
-## Technical Support and Product Discussion
+### Technical Support and Product Discussion
 
 Thank you for selecting our products! To ensure that your experience with our products is hassle-free and enjoyable, please use the following communication options to reach us.   
 
@@ -90,7 +90,7 @@ Thank you for selecting our products! To ensure that your experience with our pr
   </tr>
 </table>
 
-## What's More
+### What's More
 Purchase **[IoT hardware products](https://www.dusuniot.com/shop/)** at [Dusun IoT official website](https://www.dusuniot.com/), or get the latest info from our **[LinkedIn](https://www.linkedin.com/company/dusun-electron-ltd/), [YouTube](https://www.youtube.com/channel/UCyb4PpqVgvKgC9KpkByZaaQ), [Facebook](https://www.facebook.com/DUSUN-IoT-101398069457701), and [Twitter](https://twitter.com/Dusunelectron) profiles**. 
 
 <ul class="social-media-list">
