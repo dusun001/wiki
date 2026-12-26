@@ -226,8 +226,9 @@ code {
   margin-right: auto !important;
 }
 
-/* Stack side-by-side PCBA callout diagrams cleanly left-aligned at crisp 640px width */
-.markdown div[style*="flex"] {
+/* Stack side-by-side PCBA callout diagrams cleanly left-aligned at crisp 640px width
+   Scoped strictly to multi-image flex containers so product cards & CTA rows stay horizontal */
+.markdown div[style*="flex"]:has(> img + img) {
   flex-direction: column !important;
   align-items: flex-start;
   gap: 14px;
@@ -235,7 +236,7 @@ code {
   overflow: hidden;
 }
 
-.markdown div[style*="flex"] img {
+.markdown div[style*="flex"]:has(> img + img) img {
   max-width: min(100%, 640px) !important;
   max-height: 340px !important;
   margin: 0 !important;

@@ -28,17 +28,9 @@ With Dusun IoT, setting up your smart home automation system is a breeze. Our sm
         <p>DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and could help users set up a smart home automation system just in few minutes, with zero code. It provides an easy-to-use interface and empowers the local control of smart home devices without anything in the cloud.</p>
     </div>
 </div>
-<div class="iot-list">
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://www.dusuniot.com/product/dsgw-210-home-assistant-zigbee-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px', marginRight: '10px' }}>Buy It Now</a>
-        </div>
-    </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-210-rk3328-home-assistant-gateway/overview" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Get Started</a>
-        </div>
-    </div>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210-home-assistant-zigbee-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-210-rk3328-home-assistant-gateway/overview">Get Started</a>
 </div>
 
 ***
@@ -52,17 +44,9 @@ With Dusun IoT, setting up your smart home automation system is a breeze. Our sm
         <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-210b-pic.jpg.webp" alt="DSGW-211 EnOcean OpenHAB Gateway" style={{maxWidth:'280px'}}/>
     </div> 
 </div>
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://www.dusuniot.com/product/dsgw-210e-enocean-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px', marginRight: '10px' }}>Buy It Now</a>
-        </div>
-    </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/overview" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px'}}>Get Started</a>
-        </div>
-    </div>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210e-enocean-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/overview">Get Started</a>
 </div>
 
 ***  
@@ -76,17 +60,9 @@ With Dusun IoT, setting up your smart home automation system is a breeze. Our sm
         <p>DSGW-040 MT7620 Router Gateway is widely used as a multi-in-one network router for connecting various electronic products, as well as wireless IoT devices. It supports multi-mode router including LAN / Wi-Fi / 4G LTE, and has BLE and Zigbee function.</p>
     </div>
 </div>
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://www.dusuniot.com/product/dsgw-040-bluetooth-cellular-lte-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px', marginRight: '10px' }}>Buy It Now</a>
-        </div>
-    </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-040-mt7620-router-gateway/overview" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Get Started</a>
-        </div>
-    </div>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-040-bluetooth-cellular-lte-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-040-mt7620-router-gateway/overview">Get Started</a>
 </div>
 
 *** 
@@ -100,17 +76,9 @@ With Dusun IoT, setting up your smart home automation system is a breeze. Our sm
         <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/DSGW-021.jpg.webp" alt="DSGW-021 Router Gateway" style={{maxWidth:'280px'}}/>
     </div> 
 </div>
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://www.dusuniot.com/product/dsgw-021-4g-lte-wifi-router-gateway/" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px', marginRight: '10px' }}>Buy It Now</a>
-        </div>
-    </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 'auto'}}>
-            <a href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-021-mt7628an-router-gateway/overview" style={{ display: 'inline-block', backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', textDecoration: 'none', borderRadius: '4px' }}>Get Started</a>
-        </div>
-    </div>
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-021-4g-lte-wifi-router-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-021-mt7628an-router-gateway/overview">Get Started</a>
 </div>
 
 ***
@@ -118,11 +86,9 @@ With Dusun IoT, setting up your smart home automation system is a breeze. Our sm
 ### Seamless Integration with Pre-certified IoT Cloud Platforms
 To ensure seamless connectivity, our IoT gateways are designed to integrate effortlessly with popular cloud platforms such as AWS, Azure, and Thingsboard. These platforms have pre-certified our gateways, guaranteeing smooth and reliable free-code integration. Now you can effortlessly connect and manage your devices across multiple platforms, enhancing the functionality of your smart home system.
 
-<div style={{alignItems: 'center'}}>
-  <a href="https://www.dusuniot.com/landing-pages/iot-app-gateway/" style={{textDecoration: 'none'}}>
-    <button style={{backgroundColor: '#F6940B', color: '#ffffff', padding: '10px 20px', border: 'none', borderRadius: '4px', cursor: 'pointer'}}>Explore All IoT Cloud Gateways here </button>
-  </a>
-</div>   
+<div className="dusun-cta-row">
+  <a className="dusun-cta-primary" href="https://www.dusuniot.com/landing-pages/iot-app-gateway/" target="_blank" rel="noopener noreferrer">Explore All IoT Cloud Gateways</a>
+</div>
 
 ### Technical Support and Product Discussion
 
