@@ -1,6 +1,6 @@
 
 ## 1.Introduction
-This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; how to build the firmware images，and how to use gateway。
+This Quick Start Guide explains the basics: how to connect and set up your target on the network; how to install the SDK; how to build the firmware images, and how to use gateway.
 The Linux Software Developer’s Kit (SDK) is an embedded hardware and software suite that enables Linux developers to create applications on Dusun’s DSGK-061 gateway.
 Base on the 4.19.232 Linux kernel, and leveraging existing open source software, the SDK simplifies the process of adding custom applications. Device drivers, GNU toolchain, Pre-defined configuration profiles, and sample applications are all in included. 
 
@@ -46,7 +46,7 @@ The use of physical machine compilation users can use a ubuntu PC.
 ### 5.1Download the source code from the Dusun FTP
 
 The source package name will be rk356x_linux-*.tar.gz, get it from Dusun FTP.
-- Google driver URL：
+- Google driver URL:
 https://drive.google.com/drive/folders/1jx_tjzgsouQT8lE8_OgguQDlGUt95Qqq?usp=drive_link
 
 ### 5.2Code Compression Package Check
@@ -64,7 +64,7 @@ Copy the source code to the corresponding directory and unzip the source code co
 
 ### 5.4 Image Downloads
 
-- Get Image Url：
+- Get Image Url:
 https://drive.google.com/drive/folders/1TltWhG_QSg4emOgspspTGvJZZ4Ce1AJD?usp=drive_link
 
 
@@ -213,8 +213,8 @@ Open VNC client on PC,enter IP address and port. Ip is the gateway IP,port is 59
 
 ## 9. Image Upgrade
 ### 9.1 Upgrade Tool
-Upgrade tool：AndroidTool_Release_v2.84.
-Upgrade driver：DriverAssitant_v5.12
+Upgrade tool: AndroidTool_Release_v2.84.
+Upgrade driver: DriverAssitant_v5.12
 
 use the upgrade tool,  must first  exe DriverInstall.exe in DriverAssitant_v5.12
 

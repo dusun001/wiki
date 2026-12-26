@@ -63,9 +63,9 @@ Designed for easy installation using wall mounting, which provides a clean and s
 | TF Card       | Up to 128GB                                                  |
 | OS            | Android 11                                                   |
 | Power Supply  | AC 12~24V/2A, DC Type C 5V/3A                                |
-| Interface     | 1* 10/100 Mbps WLAN/LAN port，1*RS485                        |
+| Interface     | 1* 10/100 Mbps WLAN/LAN port, 1*RS485                        |
 | SIM           | 1 * Micro SIM   slot                                         |
-| Camera        | 5 million   pixels， Panoramic depth camera                  |
+| Camera        | 5 million   pixels, Panoramic depth camera                  |
 | TF Card       | 1 * TF Card slot                                             |
 | Speaker       | 1                                                            |
 | Microphone    | 1                                                            |
@@ -82,7 +82,7 @@ Designed for easy installation using wall mounting, which provides a clean and s
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 

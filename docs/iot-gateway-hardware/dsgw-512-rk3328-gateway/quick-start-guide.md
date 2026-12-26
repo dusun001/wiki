@@ -214,7 +214,7 @@ root@DUSUN:~#
 
 ### 6.2 Login Through Network(SSH)
 
-- config the ssh connection parameters， ip address xx.xx.xx.xx,dhcp<br />
+- config the ssh connection parameters, ip address xx.xx.xx.xx,dhcp<br />
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW512/DSGW-512-QSG-14.png)<br />
 
 - connect success

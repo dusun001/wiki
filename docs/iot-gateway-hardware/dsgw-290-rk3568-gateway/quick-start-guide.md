@@ -66,7 +66,7 @@ SDRAM: 8GB
 
 1. Connect one end of the  network cable to the network port on the laptop or desktop
 2. Connect the other end of network cable to the network port on the gateway. 
-3. SSH login gateway  ip address，username is root passwd is root.
+3. SSH login gateway  ip address, username is root passwd is root.
 
 ![image-20240125130428756](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240125130428756.png)
 
@@ -128,7 +128,7 @@ This section is for building ubuntu or debian file system. If you want to build 
 
 Download the root file system compression package ubuntu.tar.gz
 
-The Root file system compresses the package directory：
+The Root file system compresses the package directory:
 
 Unzip the compression package
 
@@ -757,7 +757,7 @@ Close beeper: echo 1 > /sys/class/leds/firefly\:beeper/brightness
 
 ### 9.1 Upgrade Tool
 
-Upgrade tool：AndroidTool_Release_v2.84.
+Upgrade tool: AndroidTool_Release_v2.84.
 
 ### 9.2 Go into Upgrade Mode
 

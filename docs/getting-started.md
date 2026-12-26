@@ -63,7 +63,7 @@ Each product comes with essential **specifications, user manuals, and quick star
 - **User Manual**: thoughtfully designed to help users know what’s in the box, interpret what the LED lights on the device mean, comprehend the functions of each interface, and provide the using guidance. 
 - **Quick Start Guide**: provides step-by-step instructions for network setup, targeting device configuration, Linux SDK installation, and firmware image modification for advanced application development. 
 
-If you need any technical assistance or have ideas to exchange, do not hesitate to visit our **[online forum](https://community.dusuniot.com/)**. We have FAE engineers to answer your questions within 24 hours，and a group of gateway developers to share thoughts together.
+If you need any technical assistance or have ideas to exchange, do not hesitate to visit our **[online forum](https://community.dusuniot.com/)**. We have FAE engineers to answer your questions within 24 hours, and a group of gateway developers to share thoughts together.
 
 
 ### Technical Support and Product Discussion

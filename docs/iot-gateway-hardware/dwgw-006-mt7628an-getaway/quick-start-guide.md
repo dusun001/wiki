@@ -127,7 +127,7 @@ make kernel_menuconfig
 
 2) Change network configuration
 
-i.   Change LAN configuration to avoid the conflict vi package/base-files/files/bin/config_generate In line 104， change the IP to 192.168.66.1
+i.   Change LAN configuration to avoid the conflict vi package/base-files/files/bin/config_generate In line 104, change the IP to 192.168.66.1
 
  ![image-20240106163634577](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240106163634577.png)
 

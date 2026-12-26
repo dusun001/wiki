@@ -94,7 +94,7 @@ With its modular architecture, the DSGW-230 allows for extensive customization o
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 
@@ -193,9 +193,9 @@ Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
 * TX power up to 27dBm, RX sensitivity down to -139dBm @SF12, BW125kHz
 * Range: 10KM maximum, open field
 * Protocol: V1.0 Class A/Class C and V1.0.2 Class A/Class C
-* LoRa Antenna gain：3/5dBi optional
-* LoRa Antenna Type： Omnidirectional
-* LoRa working mode： Full/half-duplex (optional)
+* LoRa Antenna gain: 3/5dBi optional
+* LoRa Antenna Type: Omnidirectional
+* LoRa working mode: Full/half-duplex (optional)
 
 #### **3.2.6 Lte Cat1**
 

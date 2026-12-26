@@ -56,7 +56,7 @@ RGMll iNIC Driver: Linux 2.4/2.6
 
 1. Connect one end of the  network cable to the network port on the laptop or desktop
 2. Connect the other end of network cable to the network port on the gateway. 
-3. SSH login gateway  ip address，username is root passwd is admin.
+3. SSH login gateway  ip address, username is root passwd is admin.
 
 ## **4.** **Compile the Environment to Build**
 

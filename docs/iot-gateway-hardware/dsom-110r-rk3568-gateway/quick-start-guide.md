@@ -52,7 +52,7 @@ SDRAM: 8GB
 
 1. Connect one end of the  network cable to the network port on the laptop or desktop
 2. Connect the other end of network cable to the network port on the gateway. 
-3. SSH login gateway  ip address，username is root passwd is root.
+3. SSH login gateway  ip address, username is root passwd is root.
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/%E5%9B%BE%E7%89%8733.png)
  
@@ -114,7 +114,7 @@ This section is for building  debian file system. If you want to build the *buil
 
 Download the root file system compression package Debian.zip
 
-The Root file system compresses the package directory：
+The Root file system compresses the package directory:
 
 Unzip the compression package
 
@@ -653,7 +653,7 @@ If you need to use raw sensor camera, please be careful about is there a matchab
 
 #### 7.3.1 Introduction
 Controller area network (can) is a kind of serial communication network which can effectively support distributed control or real-time control. Can bus is a bus protocol widely used in automobile, which is designed as the communication of microcontroller in automobile environment.
-Notices：The CAN FD bit filling function of RK3568 is different from the CAN FD standard protocol, and CAN FD is not recommended.
+Notices: The CAN FD bit filling function of RK3568 is different from the CAN FD standard protocol, and CAN FD is not recommended.
 #### 7.3.2 Hardware Connection
 Connection between two CAN devices, only need CAN_H to CAN_H, CAN_L to CAN_L.
 
@@ -1638,7 +1638,7 @@ kernel/arch/arm64/boot/dts/rockchip/rk3568-firefly-aioj.dtsi
 #### 7.8.1 Introduction
 GPIO (General-Purpose Input/Output) is a General pin that can be dynamically configured and controlled during software operation.The initial state of all GPIOs after power-on is input mode, which can be set as pull-up or pull-down or interrupt pin by software. The driving intensity is programmable, and the core of which is to fill the methods and parameters of GPIO bank and register them in the kernel by calling gpiochip_add.
 #### 7.8.2. GPIO Pin to calculate
-AIO-3568J have 5 GPIO bank：GPIO0~GPIO4，Each group was numbered A0~A7, B0~B7, C0~C7, and D0~D7, the following formulas are often used to calculate GPIO Pin:
+AIO-3568J have 5 GPIO bank: GPIO0~GPIO4, Each group was numbered A0~A7, B0~B7, C0~C7, and D0~D7, the following formulas are often used to calculate GPIO Pin:
 ```
 GPIO pin calculation formula：pin = bank * 32 + number 
 GPIO group number calculation formula：number = group * 8 + X
@@ -1650,7 +1650,7 @@ X = 5;       //GPIO4_D5 => 5, X ∈ [0,7]
 
 number = group * 8 + X = 3 * 8 + 5 = 29
 pin = bank*32 + number= 4 * 32 + 29 = 157;
-GPIO4_D5 property of dts is described as :<&gpio4 29 IRQ_TYPE_EDGE_RISING>, by kernel/include/dt-bindings/pinctrl/rockchip.h macro definition ，GPIO4_D5 can also be described as :<&gpio4 RK_PD5 IRQ_TYPE_EDGE_RISING>。
+GPIO4_D5 property of dts is described as :<&gpio4 29 IRQ_TYPE_EDGE_RISING>, by kernel/include/dt-bindings/pinctrl/rockchip.h macro definition, GPIO4_D5 can also be described as :<&gpio4 RK_PD5 IRQ_TYPE_EDGE_RISING>。
 ```
 #define RK_PA0    0
 #define RK_PA1    1
@@ -2089,7 +2089,7 @@ OK to exit? ok
 
 ### 9.1 Upgrade Tool
 
-Upgrade tool：AndroidTool_Release_v2.84.
+Upgrade tool: AndroidTool_Release_v2.84.
 
 ### 9.2 Go into Upgrade Mode
 

@@ -108,7 +108,7 @@ Click Z-Wave JS in the left navigation bar to start Zigbee configuration.
 
 Serial Port：/dev/ttyS1
 
-RF Region：Select the appropriate frequency band for Z-Wave.
+RF Region: Select the appropriate frequency band for Z-Wave.
 
 ![Manual screenshot 22](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/UM/DSGW-210-HA/image20.png)
 
@@ -160,11 +160,11 @@ After powering off the gateway, insert the SIM card. Then power on the gateway �
 
 ## 8. LED Indicator Description
 
-- Red：No network connection，or system starting up.
+- Red: No network connection, or system starting up.
 
-- Blue：Network connected.
+- Blue: Network connected.
 
-- Green：DNS unreachable.
+- Green: DNS unreachable.
 
 ## 9. Battery Operations
 

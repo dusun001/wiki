@@ -60,18 +60,18 @@ The schematic diagram is as follows.<br/>
 | M-Bus         | M-Bus(Phoenix terminal) x 1 |
 | Wireless protocol | Wi-Fi 2.4G/5G <br />Zigbee3.0 |
 | Antenna           | Wi-Fi x 1<br /> Zigbee x 1 |
-| Relay 1 |  6 relay outputs ，each relay can be controlled individually, one by one <br />Connector： Phoenix terminal <br />Electricity meter: Support <br />Maximum voltage 230V AC <br /> Maximum current per channel 2A |
-| Relay 2 |  2 relay outputs ，each relay can be controlled individually, one by one <br />Connector： Phoenix terminal <br />Electricity meter: Support <br />Maximum voltage 230V AC <br /> Maximum current per channel 2A |
+| Relay 1 |  6 relay outputs, each relay can be controlled individually, one by one <br />Connector: Phoenix terminal <br />Electricity meter: Support <br />Maximum voltage 230V AC <br /> Maximum current per channel 2A |
+| Relay 2 |  2 relay outputs, each relay can be controlled individually, one by one <br />Connector: Phoenix terminal <br />Electricity meter: Support <br />Maximum voltage 230V AC <br /> Maximum current per channel 2A |
 | Analog output | AO x 1, 0~10V |
 | Digital input | 5~30V DC (DI port is used for dry contacts such as external switches) |
-| NTC | Supports connection to 1 external NTC ，the NTC is compatible with NTC 10k |
+| NTC | Supports connection to 1 external NTC, the NTC is compatible with NTC 10k |
 | LED |  System LED<br /> Network LED<br /> Warning LED<br /> User LED x 3 |
 | Reset | Short press to restart the device, long press for 5 seconds to restore factory settings |
 | Storage Temperature   | -40℃~85℃ |
 | Operating Temperature | 0~55℃     |
 | AmbientHumidity       | 10~90% |
 | IP rating             | IP30 |
-| Cooling               | Heat dissipation ，silicone/aluminum |
+| Cooling               | Heat dissipation, silicone/aluminum |
 | Size                  | 118*90*58mm |
 
 

@@ -141,7 +141,7 @@ This section is for building ubuntu or debian file system. If you want to build 
 
 - Compile Ubuntu
 
-Download the root file system compression package ubuntu.tar.gz The Root file system compresses the package directory：
+Download the root file system compression package ubuntu.tar.gz The Root file system compresses the package directory:
 
 Unzip the compression package
 
@@ -637,12 +637,12 @@ ls /sys/class/power_supply/bq27546-0/
 ```
  ![image-20240106133900480](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/210/7-5-1.png)
 
-- Set to the startup program upon startup（5000mah）
+- Set to the startup program upon startup(5000mah)
 ```
 echo "i2cset -f  -y 0 0x55 0x26 0x16a8 w" >> /etc/init.d/rcS
 echo "i2cset -f  -y 0 0x55 0x00 0x0041 w" >> /etc/init.d/rcS
 ```
-- Set to the startup program upon startup（6000mah）
+- Set to the startup program upon startup(6000mah)
 ```
 echo "i2cset -f  -y 0 0x55 0x26 0x19a0 w" >> /etc/init.d/rcS
 echo "i2cset -f  -y 0 0x55 0x00 0x0041 w" >> /etc/init.d/rcS
@@ -816,9 +816,9 @@ More information about the LoRaWAN code, please visit https://[www.semtech.com/p
 
 ### 9.1  Upgrade Tool
 
-Upgrade tool：AndroidTool_Release_v2.69
+Upgrade tool: AndroidTool_Release_v2.69
 
-Upgrade driver：DriverAssitant_v4.91
+Upgrade driver: DriverAssitant_v4.91
 
 use the upgrade tool, must first exe DriverInstall.exe in DriverAssitant_v4.91
 

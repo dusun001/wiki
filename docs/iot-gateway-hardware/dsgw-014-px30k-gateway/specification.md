@@ -19,7 +19,7 @@ Besides, the DSGW-014 offers local deployment with public LoRaWAN Network Servic
 - One WAN/LAN variable network port
 - Support the POE Power supply
 - Support BLE 5.2, Wi-Fi 2.4G IEEE 802.11b/g/n
-- Support GPS，GLONASS，Galileo and QZSS
+- Support GPS, GLONASS, Galileo and QZSS
 - Support IP66 waterproof housing
 - Support OTA
 - Support LTE Cat1/Cat M1

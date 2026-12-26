@@ -39,7 +39,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 * Support LTE Cat1
 
-* Support Bluetooth 5.2, Zigbee3.0（Matter）, and EnOcean
+* Support Bluetooth 5.2, Zigbee3.0(Matter), and EnOcean
 
 ### **1.3. Hardware Block Diagram**
 
@@ -89,7 +89,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 
@@ -155,7 +155,7 @@ The DSGW-211 is a versatile smart gateway designed for building automation, home
 - Bandwidth (MHz):2MHz 
 - Modulation: GFSK
 
-#### **3.2.3 ZigBee（Thread） Performance**
+#### **3.2.3 ZigBee(Thread) Performance**
 
 - TX Power: 17.5dBm
 - Range: 100 meters maximum, open filed

@@ -81,7 +81,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 |          SIM           | 1 *  Micro SIM slot                                          |
 |       Interface        | 1 * 10/100Mbps LAN  Port  <br /> 1 * 10/100Mbps WAN  Port    |
 |     Indicator LEDs     | The Zigbee/BLE LED  flashes when a signal is received.<br />The Network LED  indicates RED when no establishing a network connection.<br />The Network LED  indicates GREE when a network connection is established. |
-|        Antenna         | 1 * 4G LTE FPC antenna，2 * 2.4G/5G External  On-Board antenna |
+|        Antenna         | 1 * 4G LTE FPC antenna, 2 * 2.4G/5G External  On-Board antenna |
 |      Installation      | Flat, Ceiling                                                |
 |         Weight         | TBD                                                          |
 | Operating  Temperature | -10℃~55℃                                                     |
@@ -96,7 +96,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 
@@ -164,7 +164,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 - Bandwidth (MHz):5MHz
 - Modulation: OQPSK
 
-#### **3.2.3 Bluetooth Performance（EFR32MG21）**
+#### **3.2.3 Bluetooth Performance(EFR32MG21)**
 
 * TX Power: 19.5dBm
 
@@ -186,7 +186,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 
 * Modulation: GFSK
 
-#### **3.2.3 Bluetooth Performance（NRF52840）**
+#### **3.2.3 Bluetooth Performance(NRF52840)**
 
 * TX Power: 10dBm
 
@@ -218,7 +218,7 @@ Further, with pre-integrated, comprehensive, and fully documented out-of-the-box
 | ------------------ | ------------------------------------------------------------ |
 | Operating Modes    | 3G/4G Router, Wireless Router                                |
 | WAN Type           | Dynamic IP/Static   IP/PPPoE/PPTP(Dual Access)/L2TP(Dual Access) |
-| Management         | Access Control, Local   Management, Remote Management（TR069）reboot schedule |
+| Management         | Access Control, Local   Management, Remote Management(TR069)reboot schedule |
 | DHCP               | Server, Client, DHCP Client   List, Address Reservation      |
 | Port Forwarding    | Virtual Server, Port   Triggering, UPnP, DMZ                 |
 | Dynamic DNS        | DynDns, NO-IP                                                |

@@ -83,7 +83,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 
@@ -146,7 +146,7 @@ DSGW-092, based on ESP32, is designed for smart home systems, the intelligent se
 
 * TX Power: 8dBm
 * Range: 150 meters maximum, open filed
-* Receiving Sensitivity：
+* Receiving Sensitivity:
 
   - 103dBm at 125kbs,
   - 99dBm at 500kbs,

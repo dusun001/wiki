@@ -43,7 +43,7 @@ the overall business functions.
 
 | Category              | Specifications                                               |
 | --------------------- | ------------------------------------------------------------ |
-| CPU                   | RK3568，Cortex-A55 Quad-Core                                 |
+| CPU                   | RK3568, Cortex-A55 Quad-Core                                 |
 | RAM                   | 4GB LPDDR4                                                   |
 | Flash                 | 32GB eMMC                                                    |
 | Power                 | DC 24V: 3-way Phoenix head, wide voltage input 10~28VDC      |
@@ -56,7 +56,7 @@ the overall business functions.
 | HDMI                  | 1xHDMI                                                       |
 | TF                    | 1x TF card slot                                              |
 | Antenna               | 1xSMA, for WiFi 2.4GHz+Bluetooth                             |
-| RS232                 | 1x RS232，B-type square port USB female terminal             |
+| RS232                 | 1x RS232, B-type square port USB female terminal             |
 | GPIO                  | 8                                                            |
 | Recovery button       | Start USB burning function                                   |
 | Size                  | 119x90x28mm                                                  |
@@ -85,8 +85,8 @@ This product is equipped with 1 external antenna, as shown below:
 | Category               | Specifications                          |
 | ---------------------- | --------------------------------------- |
 | Antenna form           | External rubber stick (black)           |
-| Working Freq（MHz）    | 2400～2500、5150~5850                   |
-| Gain（dBi）            | 3.25 @2400～2500MHz，3.56 @5150-5850MHz |
+| Working Freq(MHz)    | 2400～2500、5150~5850                   |
+| Gain(dBi)            | 3.25 @2400～2500MHz, 3.56 @5150-5850MHz |
 | Radiation pattern      | omnidirectional                         |
 | Impedance（Ω）         | 50                                      |
 | Antenna dimensions(mm) | Φ8.0*45                                 |

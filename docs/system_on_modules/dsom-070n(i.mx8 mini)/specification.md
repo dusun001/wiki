@@ -48,7 +48,7 @@ The DSOM-170N Core Board offers a wide range of development documents and softwa
 
 l Featuring a compact form factor and sufficient GPIO interfaces
 
-l Size 60mm*49mm，board to board connector
+l Size 60mm*49mm, board to board connector
 
 l With VPU and GPU
 
@@ -128,7 +128,7 @@ The compatible CPU models of the core board are shown in the table below, and ou
 | CPU                                 | Quad Cortex-A53 processors operation up to 1.6 GHz  Cortex-M4 CPU operating up to 400 MHz |
 | GPU                                 | •  GCNanoUltra for 3D acceleration  • GC320 for  2D acceleration |
 | VPU                                 | Video Decode   • 1080p60 VP9 Profile 0, 2 (10-bit)  • 1080p60 HEVC/H.265 Decoder  • 1080p60 AVC/H.264 Baseline, Main, High decoder  • 1080p60 VP8  • 1080p60 AVC/H.264 Encoder  • TrustZone support |
-| RAM                                 | 2GB（1GB/4GB  optional）                                     |
+| RAM                                 | 2GB(1GB/4GB  optional)                                     |
 | Storage                             | eMMC 16 GB  (8GB / 16GB / 32GB eMMC optional)                |
 | Operating  Voltage                  | Typical  voltage 5V/2.1A                                     |
 | OS                                  | Linux  5.4.3/Linux 4.14.98                                   |
@@ -146,17 +146,17 @@ The compatible CPU models of the core board are shown in the table below, and ou
 | -------- | ------------------------------------------------------------ |
 | USB 2.0  | 2 X USB2.0 OTG                                               |
 | PCIE     | 1 X PCIE, Supports 1-way PCI Express Gen2.0                  |
-| MIPI CSI | 1 X MIPI CSI，Provide a four-lane  MIPI camera serial interfaces, capable of operating up to 1.5 Gbps |
-| MIPI DSI | 1 X MIPI DSI，Provide a four-lane  MIPI display serial interface, capable of operating up to 1.5 Gbps  • 1080 p60 |
+| MIPI CSI | 1 X MIPI CSI, Provide a four-lane  MIPI camera serial interfaces, capable of operating up to 1.5 Gbps |
+| MIPI DSI | 1 X MIPI DSI, Provide a four-lane  MIPI display serial interface, capable of operating up to 1.5 Gbps  • 1080 p60 |
 | Ethernet | 1 X 10/100/1000Mbps PHY                                      |
 | SDIO     | 2 X SDIO                                                     |
 | UART     | 4 X UART , The maximum supported baud rate is 4Mbp           |
 | SPI      | 3 X SPI , the master-slave mode can be configured            |
 | I2C      | 3 X I2C, The maximum speed supported in standard mode is 100Kbit/s;  The maximum supported speed in fast mode is 320Kbit/s |
 | SAI      | 5 X SAI, supporting I2S, AC97, TDM, codec/DSP, and DSD interfaces,  including one SAI with 8 Tx and 8 Rx lanes, one SAI with 4 Tx and 4 Rx lanes,  two SAI with 2 Tx and 2 Rx lanes, and one SAI with 1 Tx and 1Rx lane. Support  over 20 channels of audio subject to I/O limitations |
-| SPDIF    | 1 X SPDIF，A standard  audio file transfer format, developed jointly by the Sony and Phillips  corporations. It supports Transmitter and Receiver functionality. |
-| PWM      | 4 X PWM，The  pulse-width modulator (PWM) has a 16-bit counter and is optimized to generate  sound from stored sample audio images. It can also generate tones. It uses  16-bit resolution and a 4x16 data FIFO to generate sound. |
-| QSPI     | 1 X QSPI，Already  occupied by the core board, connected to 32MB of Nor Flash |
+| SPDIF    | 1 X SPDIF, A standard  audio file transfer format, developed jointly by the Sony and Phillips  corporations. It supports Transmitter and Receiver functionality. |
+| PWM      | 4 X PWM, The  pulse-width modulator (PWM) has a 16-bit counter and is optimized to generate  sound from stored sample audio images. It can also generate tones. It uses  16-bit resolution and a 4x16 data FIFO to generate sound. |
+| QSPI     | 1 X QSPI, Already  occupied by the core board, connected to 32MB of Nor Flash |
 | Upgrade  | supports local firmware upgrades via USB interface           |
 
  
@@ -367,7 +367,7 @@ Note: The parameters in the table are hardware design or CPU theoretical values.
 | 51                  | PDM_CLK       | GPIO                | GPIO3_IO20                                       | 3.3V                             | I/O     | AC15   | Default  configuration as input, internal dropdown           |                                                              |
 | 52                  | PCIe_nRSTLV   | PCIe_nRSTLV         | PCIE Interface reset                             | 1.8V                             | O       | AC19   |                                                              |                                                              |
 | 53                  | PDM_DATA0     | GPIO                | GPIO3_IO21                                       | 3.3V                             | I/O     | AD18   | Default  configuration as input, internal dropdown           |                                                              |
-| 54                  | KEY           | GPIO                | GPIO3_IO19                                       | 3.3V                             | I/O     | AB15   | Default  configuration as input，10K pull up to 3.3V         |                                                              |
+| 54                  | KEY           | GPIO                | GPIO3_IO19                                       | 3.3V                             | I/O     | AB15   | Default  configuration as input, 10K pull up to 3.3V         |                                                              |
 | 55                  | PDM_DATA1     | GPIO                | GPIO3_IO22                                       | 3.3V                             | I/O     | AC14   | Default  configuration as input, internal dropdown           |                                                              |
 | 56                  | SAI1_RXFS     | SAI1_RXFS           | WIFI power control                               | 3.3V                             | I/O     | AG16   |                                                              |                                                              |
 | 57                  | PDM_DATA2     | GPIO                | GPIO3_IO23                                       | 3.3V                             | I/O     | AD13   | Default  configuration as input, internal dropdown           |                                                              |
@@ -1037,7 +1037,7 @@ Note: Please take appropriate heat dissipation measures based on your applicatio
 
 Select modules that can be SMT or in-line packaged according to the customer's PCB design scheme. If the board is designed for SMT packaging, use SMT-packaged modules. If the board is designed for in-line assembly, use in-line assembly. Modules must be soldered within 24 hours of unpacking. If not, place them in a dry cabinet with a relative humidity of no more than 10% or re-pack them in a vacuum and record the exposure time (total exposure time must not exceed 168 hours).
 
-Instruments or equipment required for SMT assembly：
+Instruments or equipment required for SMT assembly:
 
 l SMT Mounter
 

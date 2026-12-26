@@ -279,7 +279,7 @@ Port: /dev/ttyS1
 
 ### **7.1** Upgrade Tool
 
-Upgrade tool：AndroidTool_Release_v2.69
+Upgrade tool: AndroidTool_Release_v2.69
 
 ### **7.2** Go into Upgrade Mode
 

@@ -103,7 +103,7 @@ Otherwise, DSGW-290 supports rich video and audio interfaces, HMDI output and MI
 | -------------------------------- | ------------------------------------------------------------ |
 | **Hardware & System Parameters** |                                                              |
 | CPU                              | RK3568 Quad-core ARM Cortex-A55                              |
-| GPU                              | ARM G52-2EE，Support OpenGL ES 1.1/2.0/3.2，OpenCL  2.0，Vulkan 1.1 |
+| GPU                              | ARM G52-2EE, Support OpenGL ES 1.1/2.0/3.2, OpenCL  2.0, Vulkan 1.1 |
 | VPU                              | Support 4K  VP9 and 4K 10bits H265/H264 video decoding, up to 60fps 1080P multi-format  video decoding (WMV, MPEG-1/2/4, VP8)  1080P video  encoding, support H.264, VP8 format  Video post  processor: de-interlacing, denoising, edge/detail/color optimization |
 | Power Management                 | RK808 PMU Power Management Unit                              |
 | Operating System                 | Debian11                                                     |
@@ -259,7 +259,7 @@ Otherwise, DSGW-290 supports rich video and audio interfaces, HMDI output and MI
 
 ### 5.2 Package
 
-| Packing Quantity | 1 Box（24 pcs）    |
+| Packing Quantity | 1 Box(24 pcs)    |
 | ---------------- | ------------------ |
 | Packing Size     | 465 × 544 × 324 mm |
 | Gross Weight     | /                  |

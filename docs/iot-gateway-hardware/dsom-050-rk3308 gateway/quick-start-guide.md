@@ -189,7 +189,7 @@ Go back to the SDK root directory execute build.sh to select the configuration f
 	./build.sh BoardConfig_RK3308B_dusun.mk
 ````
 The configuration file will be linked to device/rockchip/. BoardConfig.mk. Check the file to verify whether the configuration is successful
-Related configurations：
+Related configurations:
 
 <details>
 <summary>Click to expand full log / output (59 lines)</summary>

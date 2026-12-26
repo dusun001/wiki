@@ -261,7 +261,7 @@ Use dusun SDK to select 1 by default, press Enter.
 The configuration file will be linked to device/rockchip/. BoardConfig.mk. Check the file to verify whether the configuration is successful.
 
 
-Related configurations：
+Related configurations:
 ```
 # Target arch
 export RK_ARCH=arm64

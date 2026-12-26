@@ -18,7 +18,7 @@ The Linux Software Developer's Kit (SDK) is an embedded hardware and software su
 This section describes the baseboard's basic resource information and interfaces.
 
 ### 2.1 Basic information
-- 1 core interface，support I.MX8MP core
+- 1 core interface, support I.MX8MP core
 - 2 1Gbps Ethernet(LAN+WAN)
 - 1 mipi lcd
 - 1 LVDS

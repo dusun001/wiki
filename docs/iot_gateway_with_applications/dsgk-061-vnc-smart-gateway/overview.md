@@ -37,7 +37,7 @@ DSGK-061 is an Intelligent control gateway, and its application is control of fi
 
 
 
-- **High-performance quad-core 64-bit processor**: DSGK-061 integrates  Quad-core ARM Cortex-A55 CPU，built in 1Tops NPU for edge computing
+- **High-performance quad-core 64-bit processor**: DSGK-061 integrates  Quad-core ARM Cortex-A55 CPU, built in 1Tops NPU for edge computing
 - **Flexible implementation of intelligent upgrades for HMI devices**: Equipped with the VNC protocol. HMI devices can connect to the VNC box that has an embedded VNC Server service, and directly access its virtual system via TCP/IP.
 - **Abundant interfaces to meet diverse connectivity requirements**:Including dual Ethernet ports, RS-232, USB3.0, HDMI interfaces, and reserved GPIO expansion
 - **Multiple communication options for stable connections**:Supports dual-band WiFi5, IEEE 802.11a/b/g/n/ac, negotiated rate up to 433Mbps

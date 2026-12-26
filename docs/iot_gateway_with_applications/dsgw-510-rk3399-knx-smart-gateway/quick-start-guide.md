@@ -24,16 +24,16 @@ This section describes the baseboard’s basic resource information and interfac
 | WIFI                     | BL-M8821CU1 Modules                                                 |
 | ZIGBEE/ZWAVE             | USB Type-C 5V/3A                                                    |
 | LTE                      | EC25EUX                                                             |
-| Ethernet                 | 2-way，1000M                                                        |
+| Ethernet                 | 2-way, 1000M                                                        |
 | RS485                    | 2-way                                                               |
 | RS232                    | 1-way                                                               |
 | RS232                    | 1-way                                                               |
 | MBUS                     | 1-way                                                               |
 | KNX                      | 1)Power & battery LED<br /> 2)Wireless LED<br />    3）LTE indicator|
-| USB                      | 3-way，2*USB3.0 TYPEA、1*Micro PRO  ( 1-way USB3.0 TYPEA and Micro PRO Multiplex one USB2.0 bus, default is Micro PRO)                                                 |
+| USB                      | 3-way, 2*USB3.0 TYPEA、1*Micro PRO  ( 1-way USB3.0 TYPEA and Micro PRO Multiplex one USB2.0 bus, default is Micro PRO)                                                 |
 | HDMI                     | 1-way                                                               |
-| KEY                      | 2-way ，1*USER KEY、1*RESET KEY                                     |
-| LED                      | 6*LED（LED_PWR1、LED1、LED_4G、LED_WIFI、LED_ ZIGBEE、KNX_PROG_LED） |
+| KEY                      | 2-way, 1*USER KEY、1*RESET KEY                                     |
+| LED                      | 6*LED(LED_PWR1、LED1、LED_4G、LED_WIFI、LED_ ZIGBEE、KNX_PROG_LED) |
 | RTC                      | 1-way                                                               |
 | Power supply mode        | DC 6 ~ 30V                                                          |
 
@@ -189,7 +189,7 @@ USB OTG: <br />
 connect uart serial tool to the board’s debug uart port <br />
 config the serial tools’s uart config: <br />
 ![pic](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-510-KNX/16.png)
-Login Account：root  , password: root <br />
+Login Account: root  , password: root <br />
 ![pic](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-510-KNX/17.png)
 
 ### 6.2 Login Through Network(SSH) 
@@ -304,7 +304,7 @@ The uart device number used by MBUS is /dev/ttyCH343USB1 <br />
 ### 8.11 Zigbee/ Zwave
 The uart device number used by Zigbee/ Zwave is /dev/ttyS0 <br />
 ### 8.12 KNX
-KNX connects to sub-devices (KNXH1 and KNXG1). After sending a command, the program automatically determines whether it is normal. If normal, it returns "ok"; otherwise, it returns "FAIL". <br />shell commands：test.sh knx_test <br />
+KNX connects to sub-devices (KNXH1 and KNXG1). After sending a command, the program automatically determines whether it is normal. If normal, it returns "ok"; otherwise, it returns "FAIL". <br />shell commands: test.sh knx_test <br />
 ![pic](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW/QSG/DSGW-510-KNX/34.png)
 
 ### 8.13 CAN

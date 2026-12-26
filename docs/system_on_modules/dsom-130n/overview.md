@@ -42,7 +42,7 @@ The i.MX 8M Plus core board utilizes the NXP i.MX 8M Plus processor, featuring e
 | Coreboard Development | Resources |
 |-----|-----|
 | I.MX 8M Plus SDK | [Download](https://drive.google.com/drive/folders/1UQc5YZwDO-eOKIljBnIPpKi_tjfoBu8j?usp=drive_link) |
-| Firmware Image（Debian） | [Download](https://drive.google.com/file/d/1MHXgkVWJApXyL6PQYNGCmExWx5ddM10x/view?usp=sharing) |
+| Firmware Image(Debian) | [Download](https://drive.google.com/file/d/1MHXgkVWJApXyL6PQYNGCmExWx5ddM10x/view?usp=sharing) |
 | Firmware Image | [Download](https://drive.google.com/drive/folders/1exXL87WFU8Nga3IP1cysRUVwize1mdLz?usp=drive_link) |
 
 | Carrier Board Development | Resources |

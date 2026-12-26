@@ -502,9 +502,9 @@ echo 5000 > /dev/cpuctl/mygroup/cpu.cfs_period_us
 ## 8 Image Upgrade
 
 ### 8.1 Upgrade Tool
-Upgrade tool：AndroidTool_Release_v2.69
+Upgrade tool: AndroidTool_Release_v2.69
 
-Upgrade driver：DriverAssitant_v4.91
+Upgrade driver: DriverAssitant_v4.91
 
 use the upgrade tool, must first exe DriverInstall.exe in DriverAssitant_v4.91
 

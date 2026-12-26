@@ -495,7 +495,7 @@ root@linaro-alip:~/sx1302_hal/packet_forwarder# ./lora_pkt_fwd
 ```
 ## 9. Image Upgrade
 ### 9.1 Upgrade Tool
-Upgrade tool：AndroidTool_Release_v2.69
+Upgrade tool: AndroidTool_Release_v2.69
 
 ### 9.2 Go into Upgrade Mode
 1.Connect the OTG port to the burning computer USB port, it's also act as 5V power supply <br />

@@ -55,14 +55,14 @@ For more information on i.MX8M Plus, please visit the NXP official website: http
 
 | **Part Number** | **Device Description** | **Part difference description** | **Number of A53 Cores** | **A53 speed** | **Temp Width** |
 | --------------- | ---------------------- | ------------------------------- | ----------------------- | ------------- | -------------- |
-| MIMX8ML8CVNKZAB | i.MX 8M Plus Quad      | NPU,ISP,VPU,HiFi4， CAN-FD      | 4                       | 1.6 GHz       | Industrial     |
+| MIMX8ML8CVNKZAB | i.MX 8M Plus Quad      | NPU,ISP,VPU,HiFi4, CAN-FD      | 4                       | 1.6 GHz       | Industrial     |
 | MIMX8ML6CVNKZAB | i.MX 8M Plus Quad      | ISP, VPU, CAN-FD                | 4                       | 1.6 GHz       | Industrial     |
 | MIMX8ML4CVNKZAB | i.MX 8M Plus QuadLite  | CAN-FD                          | 4                       | 1.6 GHz       | Industrial     |
-| MIMX8ML3CVNKZAB | i.MX 8M Plus Dual      | NPU,ISP,VPU,HiFi4， CAN-FD      | 2                       | 1.6 GHz       | Industrial     |
-| MIMX8ML8DVNLZAB | i.MX 8M Plus Quad      | NPU,ISP,VPU,HiFi4， CAN         | 4                       | 1.8 GHz       | Consumer       |
+| MIMX8ML3CVNKZAB | i.MX 8M Plus Dual      | NPU,ISP,VPU,HiFi4, CAN-FD      | 2                       | 1.6 GHz       | Industrial     |
+| MIMX8ML8DVNLZAB | i.MX 8M Plus Quad      | NPU,ISP,VPU,HiFi4, CAN         | 4                       | 1.8 GHz       | Consumer       |
 | MIMX8ML6DVNLZAB | i.MX 8M Plus Quad      | ISP, VPU, CAN                   | 4                       | 1.8 GHz       | Consumer       |
 | MIMX8ML4DVNLZAB | i.MX 8M Plus QuadLite  | CAN                             | 4                       | 1.8 GHz       | Consumer       |
-| MIMX8ML3DVNLZAB | i.MX 8M Plus Dual      | NPU,ISP,VPU,HiFi4， CAN         | 2                       | 1.8 GHz       | Consumer       |
+| MIMX8ML3DVNLZAB | i.MX 8M Plus Dual      | NPU,ISP,VPU,HiFi4, CAN         | 2                       | 1.8 GHz       | Consumer       |
 
 ## **3.  Basic Parameters and Interfaces**
 
@@ -84,10 +84,10 @@ For more information on i.MX8M Plus, please visit the NXP official website: http
 | **Item** | **Parameter**                                                |
 | -------- | ------------------------------------------------------------ |
 | USB 2.0  | 2 X USB2.0, two of which is for OTG                          |
-| USB 3.0  | 2 X USB3.0，with intergrated PHY                             |
+| USB 3.0  | 2 X USB3.0, with intergrated PHY                             |
 | PCIE     | 2 X PCIE, Supports 1-way PCI Express Gen3.0                  |
-| MIPI CSI | 2 X MIPI CSI，Provide two 4-lane MIPI camera serial interfaces, capable of operating up to 1.5 Gbps |
-| MIPI DSI | 1 X MIPI DSI，Provide 1 4-lane MIPI display serial interface, capable of operating up to 1.5 Gbps <br/> • 1080 p60 <br/> • WUXGA (1920x1200) at 60 Hz<br/>1920x1440 at 60 Hz <br/> UWHD (2560x1080) at 60 Hz<br/> WQHD (2560x1440) by reduced blanking mode |
+| MIPI CSI | 2 X MIPI CSI, Provide two 4-lane MIPI camera serial interfaces, capable of operating up to 1.5 Gbps |
+| MIPI DSI | 1 X MIPI DSI, Provide 1 4-lane MIPI display serial interface, capable of operating up to 1.5 Gbps <br/> • 1080 p60 <br/> • WUXGA (1920x1200) at 60 Hz<br/>1920x1440 at 60 Hz <br/> UWHD (2560x1080) at 60 Hz<br/> WQHD (2560x1440) by reduced blanking mode |
 | HDMI     | 1X HDMI<br/> • Supports HDMI 2.0a display resolution up to 4Kp30<br/> • Supports HDMI2.1 eARC |
 | LVDS     | 1X LVDS,<br/> • Single channel (4 lanes) support 720p60;<br/> • Dual asynchronous channels (8 data, 2clocks) support 1920x1200p60 |
 | Ethernet | 2 X RGMII, Supports two RGMII interfaces, with one supporting TSN |
@@ -97,10 +97,10 @@ For more information on i.MX8M Plus, please visit the NXP official website: http
 | I2C      | 5 X I2C, The maximum speed supported in standard mode is 100Kbit/s; The maximum supported speed in fast mode is 400Kbit/s |
 | CAN      | 2 X CAN, The communication controller of CAN is implemented using the CAN FD protocol, as well as the CAN protocol that complies with the CAN 2.0B protocol specification. (CAN FD requires CPU version support) |
 | SAI      | 6 X SAI, Synchronous Audio Interface (SAI), a full duplex serial interface that supports frame synchronization, such as I2S, AC97, TDM, and codec/DSP interfaces |
-| SPDIF    | 1 X SPDIF，A standard audio file transfer format jointly developed by Sony and Philips |
-| PWM      | 4 X PWM，With 16 bit counter                                 |
-| QSPI     | 1 X QSPI，Already occupied by the core board, connected to 16MB of No Flash |
-| JTAG     | 1 X JTAG，For debugging                                      |
+| SPDIF    | 1 X SPDIF, A standard audio file transfer format jointly developed by Sony and Philips |
+| PWM      | 4 X PWM, With 16 bit counter                                 |
+| QSPI     | 1 X QSPI, Already occupied by the core board, connected to 16MB of No Flash |
+| JTAG     | 1 X JTAG, For debugging                                      |
 | Upgrade  | supports local firmware upgrades via USB interface           |
 
 ## **4. Pin Definition**

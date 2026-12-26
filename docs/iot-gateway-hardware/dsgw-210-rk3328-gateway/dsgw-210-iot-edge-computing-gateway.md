@@ -79,7 +79,7 @@
 
 **The Explanation on the product model:**
 
- **DSGW-210       -x**  （Hardware Configuration Information( including RAM eMMC)）**-n**（Wireless Protocol Combination）
+ **DSGW-210       -x**  (Hardware Configuration Information( including RAM eMMC))**-n**(Wireless Protocol Combination)
 
 ## **1. Product Introduction**
 
@@ -152,7 +152,7 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 
 - IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
   - IEEE 802.11g Standard Mode:6,9,12,18,24,36,48,54 Mbps 
   - IEEE 802.11n: MCS0~MCS7 @ HT20/ 2.4GHz band

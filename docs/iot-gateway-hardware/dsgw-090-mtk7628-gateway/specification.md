@@ -94,7 +94,7 @@ The DSGW-090 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 

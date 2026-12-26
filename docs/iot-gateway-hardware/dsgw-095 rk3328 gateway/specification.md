@@ -53,18 +53,18 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 | RAM                   | Up to 2GB                                                    |
 | Flash                 | Up to 16GB                                                   |
 | TF Card               | Up to 128                                                    |
-| Power   Supply        | USB   Type-C 5V/3A，PoE                                      |
+| Power   Supply        | USB   Type-C 5V/3A, PoE                                      |
 | Reset                 | Factory reset button. To reset the Gateway to its original factory settings, press and hold it for more than 10 seconds |
 | Network Interface     | 1 * WAN/ LAN 10/100 Mbps variable port                       |
 | SIM                   | SIM Card Slot x 2                                            |
 | TF                    | 1 * TF slot                                                  |
-| WiFi                  | 2.4/5G（BL-M8821）                                           |
-| LTE                   | CAT1（EG91）/CAT M1（BG96）                                  |
-| Wireless              | Bluetooth 5.2（EFR32BG21）Zigbee3.0（EFR32MG21）Z-Wave（ZGM130S） |
+| WiFi                  | 2.4/5G(BL-M8821)                                           |
+| LTE                   | CAT1(EG91)/CAT M1(BG96)                                  |
+| Wireless              | Bluetooth 5.2(EFR32BG21)Zigbee3.0(EFR32MG21)Z-Wave(ZGM130S) |
 | Indicator LEDs        | 1.Power(yellow): The yellow light stays on, that is the gateway is switched on. yellow light is off, that is the gateway is switched off   2.Network(yellow): It stays on after connecting to WIFI or LTE, otherwise it goes off   3.Wireless(yellow): It stays on long after connecting to Zigbee or Z-Wave, otherwise it goes off |
 | RTC                   | Reserve                                                      |
 | Antenna               | FPC Antenna                                                  |
-| Installation method   | Flat，Ceiling                                                |
+| Installation method   | Flat, Ceiling                                                |
 | Operating Temperature | -10℃~55℃                                                     |
 | Storage Temperature   | -20℃~65℃                                                     |
 | Operating humidity    | 10%~90%                                                      |
@@ -78,7 +78,7 @@ The DSGW-095 is a Ceiling-Mounted Gateway utilized in smart home systems, the in
 
 - IEEE Wireless LAN standard: IEEE802.11n, IEEE802.11g, IEEE802.11b
 
-- Data Rate：
+- Data Rate:
 
   - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
 

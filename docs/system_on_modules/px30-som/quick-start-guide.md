@@ -15,7 +15,7 @@ The Linux Software Developer’s Kit (SDK) is an embedded hardware and software 
 ## 2 Basic Information  
 
 - Processor: PX30  
--  Core：ARM Cortex-A35 quad-core
+-  Core: ARM Cortex-A35 quad-core
 - Main frequency: 1.3GHz*4.  
 -  Memory: 1GB/2GB DDR3/DDR4, with 1GB DDR3 as standard.  
 -  Flash: support 4GB/8GB/16GB/32GB/64GB emmc optional, 8GB emmc standard.  
@@ -58,7 +58,7 @@ This section describes how to connect the gateway into your host computer and ne
 
 1. Connect one end of the network cable to the network port on the laptop or desktop  
 2. Connect the other end of network cable to the network port on the gateway. 
-3. SSH login gateway ip address，username is root passwd is root.  
+3. SSH login gateway ip address, username is root passwd is root.  
 
 ## 4. Compile the Environment to Build  
 

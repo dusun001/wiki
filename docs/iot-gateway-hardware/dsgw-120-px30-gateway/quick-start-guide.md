@@ -31,9 +31,9 @@ The firmware will be generated to location: rockdev/Image-PX30_Android11//update
 
 ### 5.1 Upgrade Tool
 
-Upgrade tool：AndroidTool_Release_v2.69
+Upgrade tool: AndroidTool_Release_v2.69
 
-Upgrade driver：DriverAssitant_v4.91
+Upgrade driver: DriverAssitant_v4.91
 
 Use the upgrade tool, must first exe DriverInstall.exe in DriverAssitant_v4.91
 
@@ -130,7 +130,7 @@ Open total control after system startup (be sure to open after system startup, o
 
 4. LTE
 
- Plugin Sim Card，LTE will autodial
+ Plugin Sim Card, LTE will autodial
 
 5. Bluetooth
 
