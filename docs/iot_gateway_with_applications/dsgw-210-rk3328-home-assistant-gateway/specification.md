@@ -119,7 +119,7 @@ Home Assistant Supervised is no longer pre-installed on the DSGW-210-F-1-HA. The
 
 ### 2.2 Interface and Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210HA/inter.jpg)
+![DSGW-210 Interface and Mechanical Dimensions](/img/diagrams/dsgw-210-interface-dimension.svg)
 
 
 
