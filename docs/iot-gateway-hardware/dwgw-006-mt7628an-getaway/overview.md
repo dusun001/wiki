@@ -58,8 +58,8 @@ In a word,  CDGW-006 is designed with a professional focus on industrial applica
 
 | Core Development | Resources |
 |-----|-----|
-| MT7628AN Firmware Image | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| OpenWrt SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| MT7628AN Firmware Image | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| OpenWrt SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 
 | Available Third-party Software | Resources |
 |-----|-----|

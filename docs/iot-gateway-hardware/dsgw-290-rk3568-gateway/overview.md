@@ -60,7 +60,7 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 
 | Firmware | Resources |
 |-----|-----|
-| RK3568 Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| RK3568 Firmware Packaging | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1lmIFIYppSJ8uiRqA888cGk-qe9TmoZ2E/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1JiRo2E_f69qSJYt5pVg2wmm3R0pCgBEp/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |
@@ -74,8 +74,8 @@ DSGW-290 is a home-use host controller with IoT gateway capabilities. It is equi
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Docker | [Download](https://drive.google.com/file/d/1mGEHJ3N1FglVTqszyc9VMidxtmaXthoS/view) |
-| BLE2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| Zigbee2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| BLE2MQTT | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| Zigbee2MQTT | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Z-Wave JS | [Download](https://drive.google.com/file/d/159EgS0lq78NnbQwnS400cyCKoQrofbGk/view) |
 | OpenZWave | [Download](https://drive.google.com/file/d/1qD8t4uYPQ3-wVSHexO_gPP2ym0ecmEgU/view) |
 | Matter | [Download](https://drive.google.com/file/d/16uOJNLMCvWY36V27KdKxZgQW8jWwG0l4/view?usp=share_link) |

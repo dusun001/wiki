@@ -52,7 +52,7 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 
 | Core Development | Resources |
 |-----|-----|
-| SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | MTK7628 Firmware Packaging | [Download](https://drive.google.com/file/d/1QbYy6reE1C7dzPz662tafKFmW3n31FTj/view) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1LBzxiZGn5fgwcTvYcb3Lhq0w15NebqGp/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
@@ -62,9 +62,9 @@ DSGW-090 MTK7628 Gateway is a ceiling-mountable gateway hub designed for applica
 |-----|-----|
 | Node-RED | [Download](https://drive.google.com/file/d/1Hb4lVlJ9k5jm-WhZIMHAsRS7bBKGI4P6/view) |
 | Blufi BLE Beacon | [Download](https://drive.google.com/file/d/1hsI4kKU-JlkuX17M8tJWvgcb-M8j_ECv/view) |
-| BLE2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| Zigbee2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| Z-Wave2MQTT | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |  
+| BLE2MQTT | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| Zigbee2MQTT | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| Z-Wave2MQTT | [Request via FAE](https://www.dusuniot.com/contact-us/) |  
 
 ### Technical Support and Product Discussion
 

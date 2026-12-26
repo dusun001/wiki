@@ -64,8 +64,8 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 
 | Firmware | Resources |
 |-----|-----|
-| Debian SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| Debian Image Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Debian SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| Debian Image Firmware Packaging | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | ZigbeeMG21 Module Firmware | [Download](https://drive.google.com/file/d/1ILfY9-T2ubq8tUuaUBZ-G97LNknIR-d3/view?usp=sharing) |
 | ZigbeeMG1B Module Firmware | [Download](https://drive.google.com/file/d/1R0qGpKQHA_lWcEGCmuiCaP4qXywnf-M1/view?usp=sharing) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view?usp=share_link) |
@@ -75,7 +75,7 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 | Programming Languages | Resources |
 |-----|-----|
 | Language C Zigbee Development Guide | [Download](https://drive.google.com/file/d/1zoA-XMBNtyrPgrqu516UV4bnngIj1RfA/view) |
-| Language C Zigbee Sample Code | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Language C Zigbee Sample Code | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Language Python Development Guide | [Download](https://drive.google.com/file/d/1FjuhaTfs8qOTWSqeaXqzF6YtT21cEovB/view) |
 | Language Python Sample Code | [Download](https://drive.google.com/file/d/1d5V87Bz1_4saBzKZ8ioEfX7qgRoEW3IK/view) |
 
@@ -90,8 +90,8 @@ DSGW-210 RK3328 Gateway Hub stands as Dusun IoT's most popular gateway hub produ
 | Ubuntu OS Development | Resources |
 |-----|-----|
 | Quick Start Guide | [Download](https://drive.google.com/file/d/1Vh_KMz24UfC93CNsCdVUoOhZd3UFcR1V/view) |
-| Ubuntu SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| Ubuntu Image Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Ubuntu SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| Ubuntu Image Firmware Packaging | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1zMin7xmcUo4SV_qivZtZWKSDh2iUFrRu/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |

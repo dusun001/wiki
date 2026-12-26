@@ -33,8 +33,8 @@ tags:
 
 | Core Development | Resources |
 |-----|-----|
-| SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| RK3308 Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| RK3308 Firmware Packaging | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1YFGbySkt5w2zO-OeXImsmlc0yeIfWEZo/view?usp=share_link) |
 
 ### Technical Support and Product Discussion

@@ -1,7 +1,7 @@
 # FAQs of DSGW-210 RK3328 Gateway Hardware Development
 ## BSP Support
 Q: How you are supporting the device kernel development (like the BSP = Board Support Packages) for DSGW-210?  
-A: It is included in the [Request SDK via FAE](https://www.dusuniot.com/contact-us/) we shared.
+A: It is included in the [Request via FAE](https://www.dusuniot.com/contact-us/) we shared.
 
 ## OpenThread Related
 Q: Does the DSGW-210-X-9 support openThread and its API?  
@@ -37,7 +37,7 @@ A: Yes, the BG96 module in the DSGW-210 does support LTE Cat M1 and GPS. However
 
 ## Resource Download
 Q: Where can we download DSGW-210 SDK file?  
-A: The DSGW-210 SDK file can be downloaded [Request SDK via FAE](https://www.dusuniot.com/contact-us/).  
+A: The DSGW-210 SDK file can be downloaded [Request via FAE](https://www.dusuniot.com/contact-us/).  
 
 ## ODM
 Q: Can the DSGW-210 gateway be customized to support a second SIM card for a secondary cellular connection as a fallback option?  

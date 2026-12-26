@@ -59,8 +59,8 @@ DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and c
 
 | Firmware | Resources |
 |-----|-----|
-| Debian SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
-| Home Assistant Firmware Packaging | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Debian SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
+| Home Assistant Firmware Packaging | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Zigbee Module Firmware | [Download](https://drive.google.com/file/d/1lmIFIYppSJ8uiRqA888cGk-qe9TmoZ2E/view) |
 | BLE Module Firmware | [Download](https://drive.google.com/file/d/1JiRo2E_f69qSJYt5pVg2wmm3R0pCgBEp/view) |
 | Z-Wave Module Firmware | [Download](https://drive.google.com/file/d/1pgRD1HGzs7i4HddnRKersce7xTfSrBY_/view) |

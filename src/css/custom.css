@@ -417,7 +417,7 @@ code {
   border-radius: 7px;
 }
 
-/* Subtle pill styling for Request SDK via FAE links inside resource tables */
+/* Muted gray pill styling for temporarily unavailable (404) links -> Request via FAE */
 .markdown td a[href="https://www.dusuniot.com/contact-us/"] {
   display: inline-flex;
   align-items: center;
@@ -425,25 +425,31 @@ code {
   padding: 4px 11px;
   border-radius: 6px;
   font-size: 12.5px;
-  font-weight: 600;
-  color: #D85E00;
-  background: rgba(237, 108, 0, 0.08);
-  border: 1px solid rgba(237, 108, 0, 0.35);
+  font-weight: 500;
+  color: #6B7280;
+  background: #F3F4F6;
+  border: 1px solid #D1D5DB;
   text-decoration: none;
   white-space: nowrap;
   transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 [data-theme='dark'] .markdown td a[href="https://www.dusuniot.com/contact-us/"] {
-  color: #FFA11B;
-  background: rgba(246, 148, 11, 0.12);
-  border-color: rgba(246, 148, 11, 0.45);
+  color: #9CA3AF;
+  background: rgba(156, 163, 175, 0.12);
+  border-color: rgba(156, 163, 175, 0.3);
 }
 
 .markdown td a[href="https://www.dusuniot.com/contact-us/"]:hover {
-  background: #ED6C00;
-  color: #ffffff;
-  border-color: #ED6C00;
+  background: #E5E7EB;
+  color: #374151;
+  border-color: #9CA3AF;
+}
+
+[data-theme='dark'] .markdown td a[href="https://www.dusuniot.com/contact-us/"]:hover {
+  background: rgba(156, 163, 175, 0.22);
+  color: #E5E7EB;
+  border-color: #6B7280;
 }
 
 @media (max-width: 640px) {

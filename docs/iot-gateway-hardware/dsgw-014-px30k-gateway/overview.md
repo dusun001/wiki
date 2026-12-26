@@ -62,7 +62,7 @@ DSGW-014 PX30K Gateway is a versatile outdoor LoRaWAN gateway based on the PX30K
 
 | Core Development | Resources |
 |-----|-----|
-| Debian Firmware | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| Debian Firmware | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 
 
 | Flash Tools | Resources |

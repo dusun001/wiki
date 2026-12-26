@@ -178,7 +178,7 @@ Here we enter 2, 2: Load system code then write to Flash via TFTP.
 
 You can download fw.bin from here for testing
 
-[Request SDK via FAE](https://www.dusuniot.com/contact-us/)
+[Request via FAE](https://www.dusuniot.com/contact-us/)
 
  ![image-20240108194735559](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20240108194735559.png)
 

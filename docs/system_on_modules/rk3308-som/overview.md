@@ -45,7 +45,7 @@ DSOM-050R ARM SoM adopts Rockchip RK3308B processor, integrated with high-perfor
 | Coreboard Development | Resources |
 |-----|-----|
 | Hardware Quick Start | [Download](https://drive.google.com/file/d/1SxiOy6jL0bmfSRW_432yw9lgS24d-bjZ/view) |
-| RK3308 SDK | [Request SDK via FAE](https://www.dusuniot.com/contact-us/) |
+| RK3308 SDK | [Request via FAE](https://www.dusuniot.com/contact-us/) |
 | Firmware Image | [Download](https://drive.google.com/file/d/1fGU6gR1CyaV-7oLvkb-U5YsRx4QHVg1m/view) |
 
 | Carrier Board Development | Resources |
