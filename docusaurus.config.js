@@ -26,6 +26,19 @@ const config = {
 
   clientModules: [require.resolve('./src/clientModules/imageZoom.js')],
 
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        indexBlog: false,
+        docsRouteBasePath: '/',
+        language: ['en', 'zh'],
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
+
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
   // to replace "en" with "zh-Hans".
@@ -184,14 +197,6 @@ const config = {
       prism: {
         theme: lightCodeTheme,
         darkTheme: darkCodeTheme,
-      },
-      algolia: {
-        appId: 'ANUSD2X02Y',
-        apiKey: '47b490fe9a55f1c8d34d2dec4aea653d',
-        indexName: 'dusuniot',
-        contextualSearch: false,
-        searchParameters: {},
-        searchPagePath: 'search',
       },
       docs: {
         sidebar: {
