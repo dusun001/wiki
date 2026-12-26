@@ -12,73 +12,59 @@ tags:
 
 
 ## IoT Gateway with Applications
-At Dusun IoT, we understand that not everyone is enthusiastic about **[programmable gateways](https://www.dusuniot.com/landing-pages/iot-programmable-gateway/)**.** That's why we offer a hassle-free solution with our **[smart gateways](https://www.dusuniot.com/landing-pages/smart-gateways/)**, which come with pre-installed user-friendly applications and certified cloud platform software. With this convenient setup, you can easily add devices to your smart automation system without the need for any programming knowledge.  
+At Dusun IoT, we understand that not everyone is enthusiastic about **[programmable gateways](https://www.dusuniot.com/landing-pages/iot-programmable-gateway/)**. That's why we offer a hassle-free solution with our **[smart gateways](https://www.dusuniot.com/landing-pages/smart-gateways/)**, which come with pre-installed user-friendly applications and certified cloud platform software. With this convenient setup, you can easily add devices to your smart automation system without the need for any programming knowledge.  
 
 ![iot gateway hardware with software](https://www.dusuniot.com/wp-content/uploads/2023/10/iot-gateway-hardware-with-software.jpg)  
 
 ### Enjoy Plug & Play Convenience with Pre-installed Software/Applications
 With Dusun IoT, setting up your smart home automation system is a breeze. Our smart gateways come equipped with pre-installed software like Home Assistant and OpenHAB, enabling you to automate your home without the complexities of configuration or programming. Simply plug in your devices and experience the convenience of a smart experience at your fingertips.  
 
-<div class="iot-list">
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSGW-210-F-1.jpg.webp" alt="DSGW-210 HA Home Assistant Hub & Controller" style={{maxWidth:'280px'}}/>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/DSGW-210-F-1.jpg.webp" alt="DSGW-210 HA Home Assistant Hub & Controller" />
+  <div className="dusun-product-body">
+    <h4>DSGW-210 HA Home Assistant Hub &amp; Controller</h4>
+    <p>Pre-installed Home Assistant hub for zero-code smart home automation setup in minutes, empowering local control of smart devices without cloud dependency.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210-home-assistant-zigbee-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-210-rk3328-home-assistant-gateway/overview">Get Started</a>
     </div>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSGW-210 HA Home Assistant Hub & Controller</h4>
-        <p>DSGW-210 Home Assistant Hubs & Controllers is pre-installed Home Assistant and could help users set up a smart home automation system just in few minutes, with zero code. It provides an easy-to-use interface and empowers the local control of smart home devices without anything in the cloud.</p>
-    </div>
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210-home-assistant-zigbee-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-210-rk3328-home-assistant-gateway/overview">Get Started</a>
+  </div>
 </div>
 
-***
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSGW-211 EnOcean OpenHAB Gateway</h4>
-        <p>DSGW-211 EnOcean OpenHAB Gateway is a gateway specially designed for energy-efficient building automation system. It integrates energy-harvesting EnOcean technology and pre-install OpenHAB to offer an out-of-the-box solution for managing a wide range of EnOcean devices in smart buildings.</p>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-210b-pic.jpg.webp" alt="DSGW-211 EnOcean OpenHAB Gateway" />
+  <div className="dusun-product-body">
+    <h4>DSGW-211 EnOcean OpenHAB Gateway</h4>
+    <p>Purpose-built for energy-efficient smart building automation, combining energy-harvesting EnOcean technology with pre-installed OpenHAB out of the box.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210e-enocean-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/overview">Get Started</a>
     </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/dsgw-210b-pic.jpg.webp" alt="DSGW-211 EnOcean OpenHAB Gateway" style={{maxWidth:'280px'}}/>
-    </div> 
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-210e-enocean-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-211-px30-enocean-openhab-gateway/overview">Get Started</a>
+  </div>
 </div>
 
-***  
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-040-behind.png.webp" alt="DSGW-040 Router Gateway" style={{maxWidth:'280px'}}/>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsgw-040-behind.png.webp" alt="DSGW-040 Router Gateway" />
+  <div className="dusun-product-body">
+    <h4>DSGW-040 Router Gateway</h4>
+    <p>All-in-one MT7620 network router gateway supporting LAN, Wi-Fi, and 4G LTE routing alongside integrated BLE and Zigbee IoT connectivity.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-040-bluetooth-cellular-lte-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-040-mt7620-router-gateway/overview">Get Started</a>
     </div>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSGW-040 Router Gateway</h4>
-        <p>DSGW-040 MT7620 Router Gateway is widely used as a multi-in-one network router for connecting various electronic products, as well as wireless IoT devices. It supports multi-mode router including LAN / Wi-Fi / 4G LTE, and has BLE and Zigbee function.</p>
-    </div>
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-040-bluetooth-cellular-lte-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-040-mt7620-router-gateway/overview">Get Started</a>
+  </div>
 </div>
 
-*** 
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSGW-021 Router Gateway </h4>
-        <p>DSGW-021 4G LTE Wi-Fi Router Gateway offers a dual-mode route, seamlessly switching between Wi-Fi and 4G networks, tailored to serve entry-level smart building, medium-size smart homes and smart healthcare facilities with increasing demand for high-speed Wi-Fi.</p>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/DSGW-021.jpg.webp" alt="DSGW-021 Router Gateway" />
+  <div className="dusun-product-body">
+    <h4>DSGW-021 Router Gateway</h4>
+    <p>Dual-mode 4G LTE Wi-Fi router gateway with seamless failover, tailored for smart buildings, medium-sized smart homes, and smart healthcare facilities.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-021-4g-lte-wifi-router-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-021-mt7628an-router-gateway/overview">Get Started</a>
     </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2023/05/DSGW-021.jpg.webp" alt="DSGW-021 Router Gateway" style={{maxWidth:'280px'}}/>
-    </div> 
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsgw-021-4g-lte-wifi-router-gateway/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/iot_gateway_with_applications/dsgw-021-mt7628an-router-gateway/overview">Get Started</a>
+  </div>
 </div>
 
 ***

@@ -20,82 +20,64 @@ Dusun IoT's SoM (System on Modules) leverages high-performance processors based 
 ### Choose Your SoMs for Development
 Our SoM features a ready-to-use, plug-and-play platform that empowers developers to concentrate on their core applications. With this streamlined approach, they can drive innovation and accelerate time-to-market for their groundbreaking products. By eliminating the complexities of hardware development, our SoM enables developers to focus on their areas of expertise and deliver cutting-edge solutions faster than ever before. Start exploring now!  
 
-<div class="iot-list">
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-010R.jpg.webp" alt="DSOM-010R Rockchip RK3328 SoM" style={{maxWidth:'280px'}}/>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-010R.jpg.webp" alt="DSOM-010R Rockchip RK3328 SoM" />
+  <div className="dusun-product-body">
+    <h4>DSOM-010R Rockchip RK3328 SoM</h4>
+    <p>High-performance Android/Linux SoM with Mali-450MP2 GPU supporting 4K video encoding and H.264 hardware decoding, ideal for HMI and industrial automation.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-010r-rk3328-som/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/rk3328-som/overview">Get Started</a>
     </div>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSOM-010R Rockchip RK3328 SoM</h4>
-        <p>DSOM-010R Rockchip RK3328 SoM is a high-performance board running on Android/Linux OS and supporting rich interfaces. It is equipped with a Mali-450MP2 GPU that supports 4K video encoding and H.264 hardware decoding, making it an ideal option for human-computer interaction and industrial automation projects.</p>
-    </div>
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-010r-rk3328-som/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/rk3328-som/overview">Get Started</a>
+  </div>
 </div>
 
-***
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSOM-050R Rockchip RK3308 SoM</h4>
-        <p>DSOM-050R RK3308 SoM comes with an integrated high-performance Codec, the hardware VAD (Voice Activation Detection), and a wide range of standard interfaces including I2C and GPIOs. It is highly adaptable to a variety of operating system, speech system and services.</p>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-050-RK3308.png.webp" alt="DSOM-050R Rockchip RK3308 SoM" />
+  <div className="dusun-product-body">
+    <h4>DSOM-050R Rockchip RK3308 SoM</h4>
+    <p>Voice-optimized SoM with integrated high-performance audio Codec, hardware VAD (Voice Activation Detection), I2C, and rich GPIOs for speech and IoT devices.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-050r-rk3308-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/rk3308-som/overview">Get Started</a>
     </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/DSOM-050-RK3308.png.webp" alt="DSOM-050R Rockchip RK3308 SoM" style={{maxWidth:'280px'}}/>
-    </div> 
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-050r-rk3308-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/rk3308-som/overview">Get Started</a>
+  </div>
 </div>
 
-***  
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsom-020r-front.png.webp" alt="DSOM-020R PX30K SoM" style={{maxWidth:'280px'}}/>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2022/07/dsom-020r-front.png.webp" alt="DSOM-020R PX30K SoM" />
+  <div className="dusun-product-body">
+    <h4>DSOM-020R PX30K SoM</h4>
+    <p>64-bit industrial-grade power-efficient SoM with 8-way digital microphone array input, rich I/O (I2C/UART/SPI/USB/RMII/I2S), and HDMI/LVDS/DSI/RGB display outputs.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-020r-rockchip-px30k-industrial-com/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/px30-som/overview">Get Started</a>
     </div>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSOM-020R PX30K SoM</h4>
-        <p>DSOM-020R PX30K SoM is a 64-bit industrial-grade power-efficient board with powerful hardware decoding capability and rich interfaces (I2C, UART, SPI, SPIO 3.0, USB2.0, PWN, RMII, and I2S). It is compact, supports 8-way digital microphone array input and various display interfaces, including HDMI, LVDS, DSI, and Parallel RGB.</p>
-    </div>
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-020r-rockchip-px30k-industrial-com/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/px30-som/overview">Get Started</a>
+  </div>
 </div>
 
-*** 
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSOM-090M MT7621A SoM </h4>
-        <p>DSOM-090M MT7621 SoM is a fully-featured system on module well-suited for industrial and embedded applications. It is highly versatile and can be employed for software development or for manufacturing small to medium-sized products in large volumes. The carrier board features standard interfaces and popular industrial interfaces such as PCM, UART, and SPI.</p>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsom-090m-1.jpg.webp" alt="DSOM-090M MT7621A SoM" />
+  <div className="dusun-product-body">
+    <h4>DSOM-090M MT7621A SoM</h4>
+    <p>Versatile industrial networking SoM with PCM, UART, SPI, and high-throughput routing interfaces for rapid embedded development and volume production.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-090m-mediatek-mt7621-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/mt7621-som/overview">Get Started</a>
     </div>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsom-090m-1.jpg.webp" alt="DSOM-090M MT7621A SoM" style={{maxWidth:'280px'}}/>
-    </div> 
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-090m-mediatek-mt7621-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/mt7621-som/overview">Get Started</a>
+  </div>
 </div>
 
-***
-
-<div style={{display: 'flex',justifyContent: 'space-between',alignItems: 'center',marginBottom: '20px'}}>
-    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%'}}>
-        <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsom-080m.jpg.webp" alt="DSOM-080M MT7628AN SoM" style={{maxWidth:'280px'}}/>
+<div className="dusun-product-card">
+  <img src="https://www.dusuniot.com/wp-content/uploads/2023/07/dsom-080m.jpg.webp" alt="DSOM-080M MT7628AN SoM" />
+  <div className="dusun-product-body">
+    <h4>DSOM-080M MT7628AN SoM</h4>
+    <p>Cost-effective, energy-efficient Wi-Fi SoM (300 Mbps) with rich peripheral interfaces, widely deployed in smart IoT devices and cloud-connected products.</p>
+    <div className="dusun-cta-row">
+      <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-080m-mediatek-mt7628-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+      <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/mt7628-som/overview">Get Started</a>
     </div>
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', flexBasis: '50%', padding: '2%' }}>
-        <h4>DSOM-080M MT7628AN SoM</h4>
-        <p>DSOM-080M MT7628AN SoM is a cost-effective and energy-efficient SoM, comes with rich interfaces and high-speed (300 Mbps) wireless rate, widely used in smart devices and could service applications. It can also be used for custom software development or for producing small to medium-sized products in large volumes.</p>
-    </div>
-</div>
-<div className="dusun-cta-row">
-  <a className="dusun-cta-primary" href="https://www.dusuniot.com/product/dsom-080m-mediatek-mt7628-system-on-module/" target="_blank" rel="noopener noreferrer">Buy Now</a>
-  <a className="dusun-cta-outline" href="https://wiki.dusuniot.com/system_on_modules/mt7628-som/overview">Get Started</a>
+  </div>
 </div>
 
 
