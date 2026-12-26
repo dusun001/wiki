@@ -104,122 +104,79 @@ With its modular architecture, the DSGW-230 allows for extensive customization o
 
 ### 3.2 Communication Performance
 
-#### 3.2 1 Wi-Fi Performance
+#### 3.2.1 Wi-Fi Performance
 
-- IEEE Wireless LAN standard: IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b
+| Parameter | Specification |
+| :--- | :--- |
+| **IEEE Wireless LAN standard** | IEEE802.11ac, IEEE802.11n, IEEE802.11g, IEEE802.11b |
+| **Data Rate** | IEEE 802.11b Standard Mode:1,2,5.5,11Mbps<br />IEEE 802.11g Standard Mode:6,9,12,18,24,36,48,54 Mbps<br />IEEE 802.11n: MCS0~MCS7 @ HT20/ 2.4GHz band<br />​                         MCS0~MCS7 @ HT40/ 2.4GHz band<br />​                         MCS0~MCS9 @ HT40/ 5GHz band<br />IEEE 802.11ac: MCS0~MCS9 @ VHT80/ 5GHz band |
+| **Sensitivity** | VHT80 MCS9: -60dBm@10% PER(MCS9) /5GHz band<br />HT40 MCS9: -63dBm@10% PER(MCS9) /5GHz band<br />HT40 MCS7: -70dBm@10% PER(MCS7) /2.4GHz band<br />HT20 MCS7 : -71dBm@10% PER(MCS7) /2.4GHz band<br />●    **Transmit Power:**<br />IEEE 802.11ac: 13dBm @HT80 MCS9 /5GHz band<br />IEEE 802.11ac: 16dBm @HT80 MCS0 /5GHz band<br />IEEE 802.11n: 14dBm @HT20/40 MCS7 /5GHz band<br />IEEE 802.11n: 16dBm @HT20/40 MCS0 /5GHz band<br />IEEE 802.11n: 16dBm @HT20/40 MCS7 /2.4GHz band<br />IEEE 802.11g: 16dBm @54MHz<br />IEEE 802.11b: 18dBm @11MHz<br />●    Wireless Security: WPA/WPA2, WEP, TKIP, and AES<br />●    Working mode: Bridge, AP Client<br />●    Range: 50 meters maximum, open field<br />●    Transmit Power:17dBm<br />●    Highest Transmission Rate: 300Mbps<br />●    Frequency offset: +/- 50KHZ<br />●    Frequency Range (MHz): 2412.0~2483.5<br />●    Low Frequency (MHz):2400<br />●    High Frequency (MHz):2483.5<br />●    E.i.r.p (Equivalent Isotopically Radiated power) (mW)<100mW<br />●    Bandwidth (MHz):20MHz/40MHz<br />Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM |
 
-- Data Rate:
+#### 3.2.2 Bluetooth Performance
 
-  - IEEE 802.11b Standard Mode:1,2,5.5,11Mbps
+| Parameter | Specification |
+| :--- | :--- |
+| **TX Power** | 19.5dBm |
+| **Range** | 100 meters minimum, open field |
+| **Receiving Sensitivity** | -92dBm@0.1%BER, 1Mbps |
+| **Frequency offset** | +/-20KHZ |
+| **Frequency Range (MHz)** | 2401.0~2483.5 |
+| **Low Frequency (MHz)** | 2400 |
+| **High Frequency (MHz)** | 2483.5 |
+| **E.i.r.p (Equivalent Isotopically Radiated power) (mW)** | < 10mW |
+| **Bandwidth (MHz)** | 2MHz |
+| **Modulation** | GFSK |
 
-  - IEEE 802.11g Standard Mode:6,9,12,18,24,36,48,54 Mbps 
+#### 3.2.3 Zigbee Performance
 
-  - IEEE 802.11n: MCS0~MCS7 @ HT20/ 2.4GHz band
+| Parameter | Specification |
+| :--- | :--- |
+| **TX Power** | 17.5dBm |
+| **Range** | 100 meters maximum, open field |
+| **Receiving Sensitivity** | -94dBm |
+| **Frequency offset** | +/-20KHZ |
+| **Frequency Range (MHz)** | 2400.0~2483.5 |
+| **Low Frequency (MHz)** | 2400 |
+| **High Frequency (MHz)** | 2483.5 |
+| **E.i.r.p (Equivalent Isotopically Radiated power) (mW)** | <100mW |
+| **Bandwidth (MHz)** | 5MHz |
+| **Modulation** | OQPSK |
 
-    ​                         MCS0~MCS7 @ HT40/ 2.4GHz band 
+#### 3.2.4 Z-Wave Performance
 
-    ​                         MCS0~MCS9 @ HT40/ 5GHz band
+| Parameter | Specification |
+| :--- | :--- |
+| **TX Power** | up to13dBm(20mW) |
+| **RX sensitivity** | @100kbps-97.5dBm |
+| **Range** | 100 meters maximum, open field |
+| **Default Frequency** | 916MHz(Different country with different frequency) |
 
-  - IEEE 802.11ac: MCS0~MCS9 @ VHT80/ 5GHz band
+#### 3.2.5 LoRaWAN Performance
 
-* Sensitivity:
-  - VHT80 MCS9: -60dBm@10% PER(MCS9) /5GHz band 
-  - HT40 MCS9: -63dBm@10% PER(MCS9) /5GHz band
-  - HT40 MCS7: -70dBm@10% PER(MCS7) /2.4GHz band 
-  - HT20 MCS7 : -71dBm@10% PER(MCS7) /2.4GHz band
+| Parameter | Specification |
+| :--- | :--- |
+| **Frequency band support** | RU864, IN865, EU868, US915, AU915, KR920, AS923, CN470 |
+| **TX Power** | up to 27dBm, RX sensitivity down to -139dBm @SF12, BW125kHz |
+| **Range** | 10KM maximum, open field |
+| **Protocol** | V1.0 Class A/Class C and V1.0.2 Class A/Class C |
+| **LoRa Antenna gain** | 3/5dBi optional |
+| **LoRa Antenna Type** | Omnidirectional |
+| **LoRa working mode** | Full/half-duplex (optional) |
 
-●    **Transmit Power:**
+#### 3.2.6 LTE Cat1
 
-IEEE 802.11ac: 13dBm @HT80 MCS9 /5GHz band 
+| Parameter | Specification |
+| :--- | :--- |
+| **LTE FDD** | B2/B4/B5/B12/B13 |
+| **WCDMA** | B2/B4/B5 |
+| **LTE FDD Data rate** | 10(DL)/5(DL) |
 
-IEEE 802.11ac: 16dBm @HT80 MCS0 /5GHz band 
+#### 3.2.7 WAN/LAN
 
-IEEE 802.11n: 14dBm @HT20/40 MCS7 /5GHz band 
+| Parameter | Specification |
+| :--- | :--- |
+| **Specification** | 100/1000Mbps |
 
-IEEE 802.11n: 16dBm @HT20/40 MCS0 /5GHz band 
-
-IEEE 802.11n: 16dBm @HT20/40 MCS7 /2.4GHz band 
-
-IEEE 802.11g: 16dBm @54MHz
-
-IEEE 802.11b: 18dBm @11MHz
-
-●    Wireless Security: WPA/WPA2, WEP, TKIP, and AES
-
-●    Working mode: Bridge, AP Client
-
-●    Range: 50 meters maximum, open field
-
-●    Transmit Power:17dBm
-
-●    Highest Transmission Rate: 300Mbps
-
-●    Frequency offset: +/- 50KHZ
-
-●    Frequency Range (MHz): 2412.0~2483.5
-
-●    Low Frequency (MHz):2400
-
-●    High Frequency (MHz):2483.5
-
-●    E.i.r.p (Equivalent Isotopically Radiated power) (mW)<100mW
-
-●    Bandwidth (MHz):20MHz/40MHz
-
-Modulation: BPSK/QPSK, FHSSCCK/DSSS, 64QAM/OFDM
-
-#### 3.2 2 Bluetooth Performance
-
-- TX Power: 19.5dBm
-- Range: 100 meters minimum, open filed
-- Receiving Sensibility: -92dBm@0.1%BER, 1Mbps
-- Frequency offset: +/-20KHZ
-- Frequency Range (MHz):2401.0~2483.5
-- Low Frequency (MHz):2400
-- High Frequency (MHz):2483.5
-- E.i.r.p (Equivalent Isotopically Radiated power) (mW) < 10mW
-- Bandwidth (MHz):2MHz 
-- Modulation: GFSK
-
-#### 3.2 3 ZigBee Performance
-
-- TX Power: 17.5dBm
-- Range: 100 meters maximum, open filed
-- Receiving Sensibility: -94dBm
-- Frequency offset: +/-20KHZ
-- Frequency Range (MHz):2400.0~2483.5
-- Low Frequency (MHz):2400
-- High Frequency (MHz):2483.5
-- E.i.r.p (Equivalent Isotopically Radiated power) (mW)<100mW
-- Bandwidth (MHz):5MHz
-- Modulation: OQPSK
-
-#### 3.2 4 Z-Wave Performance
-
-- TX power up to13dBm(20mW)
-- RX sensitivity: @100kbps-97.5dBm
-- Range: 100 meters maximum, open filed
-- Default Frequency: 916MHz(Different country with different frequency)
-
-#### 3.2 5 LoRaWAN Performance
-
-* Frequency band support: RU864, IN865, EU868, US915, AU915, KR920, AS923, CN470
-* TX power up to 27dBm, RX sensitivity down to -139dBm @SF12, BW125kHz
-* Range: 10KM maximum, open field
-* Protocol: V1.0 Class A/Class C and V1.0.2 Class A/Class C
-* LoRa Antenna gain: 3/5dBi optional
-* LoRa Antenna Type: Omnidirectional
-* LoRa working mode: Full/half-duplex (optional)
-
-#### 3.2 6 Lte Cat1
-
-- LTE FDD: B2/B4/B5/B12/B13
-- WCDMA:B2/B4/B5
-- LTE FDD Data rate:10(DL)/5(DL)
-
-#### 3.2 7 WAN/LAN
-
-- 100/1000Mbps
 
 ## 4. QA Requirement
 
