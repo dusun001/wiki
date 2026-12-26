@@ -84,14 +84,17 @@
   line-height: 1.72;
 }
 
-/* Datasheet-grade Markdown Tables */
+/* Datasheet-grade Markdown Tables (safe horizontal scroll for wide SKU matrices + full-width 2-col specs) */
 .markdown table {
-  display: table;
+  display: block;
   width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   border-collapse: collapse;
-  font-size: 14px;
-  line-height: 1.55;
-  margin: 1.1rem 0 1.4rem;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 1rem 0 1.4rem;
 }
 
 .markdown table thead tr {
@@ -105,30 +108,60 @@
 }
 
 .markdown table th {
-  text-align: left;
-  font-size: 13.5px;
+  font-size: 12.5px;
   font-weight: 700;
-  padding: 0.6rem 0.9rem;
+  padding: 0.5rem 0.65rem;
   white-space: nowrap;
 }
 
 .markdown table td {
+  vertical-align: middle;
+  padding: 0.45rem 0.65rem;
+}
+
+/* Pin the first column (Model Name) when scrolling wide 9~14 column Model List tables */
+.markdown table th:first-child,
+.markdown table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  white-space: nowrap;
+  font-weight: 600;
+  background-color: var(--ifm-background-color);
+  box-shadow: 1px 0 0 var(--ifm-toc-border-color);
+}
+
+.markdown table thead th:first-child {
+  background-color: #f4f5f8;
+  z-index: 2;
+}
+
+[data-theme='dark'] .markdown table thead th:first-child {
+  background-color: #1f2128;
+}
+
+/* 2-column Technical Specification tables: full-width clean Datasheet layout */
+.markdown table:has(> thead > tr > th:nth-child(2):last-child) {
+  display: table;
+  width: 100%;
+  font-size: 14px;
+}
+
+.markdown table:has(> thead > tr > th:nth-child(2):last-child) th,
+.markdown table:has(> thead > tr > th:nth-child(2):last-child) td {
   text-align: left;
   vertical-align: top;
   padding: 0.55rem 0.9rem;
 }
 
-.markdown table th:first-child,
-.markdown table td:first-child {
+.markdown table:has(> thead > tr > th:nth-child(2):last-child) th:first-child,
+.markdown table:has(> thead > tr > th:nth-child(2):last-child) td:first-child {
+  position: static;
+  width: 220px;
   min-width: 175px;
-  font-weight: 500;
-}
-
-@media (max-width: 768px) {
-  .markdown table {
-    display: block;
-    overflow-x: auto;
-  }
+  white-space: normal;
+  box-shadow: none;
+  background-color: transparent;
 }
 
 /* Crisp Inline Code & Collapsible Logs */
