@@ -115,9 +115,9 @@ The DSGW-210 IoT gateway offers versatile connectivity options and edge computin
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/drawing2.png)
 
-### 2.1 Interface and Dimension
+### 2.2 Interface and Dimension
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/Inter%2BDimen.jpg)
+![DSGW-210 Interface and Mechanical Dimensions](/img/diagrams/dsgw-210-interface-dimension.svg)
 
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-210/Inter%2BDimen2.png)
 

@@ -227,8 +227,9 @@ code {
   margin: 0 !important;
 }
 
-/* Vector Dusun Hardware Block Diagrams: full crisp width, no dark-mode dimming */
-.markdown img[src*="/img/block-diagrams/"] {
+/* Vector Dusun Hardware Block Diagrams & CAD Drawings: full crisp width, no dark-mode dimming */
+.markdown img[src*="/img/block-diagrams/"],
+.markdown img[src*="/img/diagrams/"] {
   display: block;
   max-width: min(100%, 740px) !important;
   max-height: 440px !important;
