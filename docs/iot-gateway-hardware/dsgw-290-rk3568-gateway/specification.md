@@ -57,18 +57,7 @@ Otherwise, DSGW-290 supports rich video and audio interfaces, HMDI output and MI
 
 ### 2.1 Interface and Dimension
 
-![image-20231026104042334](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20231026104042334.png)
-
-
-![image-20231026104104054](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20231026104104054.png)
-
-
-
-![image-20231026104125747](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20231026104125747.png)
-
-
-
-![image-20231026104139761](https://dusunprj.oss-us-west-1.aliyuncs.com/image-20231026104139761.png)
+![DSGW-290 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-290-interface-dimension.svg)
 
 
 

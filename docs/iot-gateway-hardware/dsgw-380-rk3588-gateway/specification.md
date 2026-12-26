@@ -38,8 +38,8 @@ The rugged design with aluminum alloy structure, active fan cooling, rich I/O in
 ### 2.1 Drawing and Dimension
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403070936749.png)
 
-### 2.2 Interface
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403070941479.png)
+### 2.2 Interface and Dimensions
+![DSGW-380 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-380-interface-dimension.svg)
 
 ## 3. Specification
 

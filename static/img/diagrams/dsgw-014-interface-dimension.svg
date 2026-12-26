@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="DSGW-014 PX30K IP66 Outdoor LoRaWAN Gateway Interface and Mechanical Dimensions (180 x 175 x 75 mm)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <marker id="dimArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#F6940B"/>
+    </marker>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-thin { fill: none; stroke: #94A3B8; stroke-width: 1.1; }
+      .cad-port { fill: #0F1117; stroke: #E2E8F0; stroke-width: 1.3; }
+      .cad-ant { fill: #252A36; stroke: #F6940B; stroke-width: 1.3; }
+      .callout-line { stroke: #F6940B; stroke-width: 1.25; fill: none; }
+      .callout-dot { fill: #F6940B; }
+      .callout-text { fill: #F3F4F6; font-size: 12px; font-weight: 700; }
+      .callout-sub { fill: #9CA3AF; font-size: 10px; font-weight: 500; }
+      .dim-line { stroke: #F6940B; stroke-width: 1.2; fill: none; }
+      .dim-tick { stroke: #64748B; stroke-width: 1; }
+      .dim-text { fill: #FFA11B; font-size: 12px; font-weight: 700; text-anchor: middle; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-014</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Interface Layout &amp; Mechanical Dimensions (IP66 Outdoor LoRaWAN)</text>
+  <rect x="758" y="12" width="180" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="848" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">180 × 175 × 75 mm</text>
+
+  <!-- ==================== TOP PANEL: TOP VIEW & WATERPROOF CONNECTORS ==================== -->
+  <rect x="24" y="60" width="912" height="252" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">TOP VIEW — IP66 ENCLOSURE &amp; WATERPROOF ANTENNA / POE PORTS</text>
+
+  <g transform="translate(362, 108)">
+    <!-- Mounting Lugs -->
+    <rect x="28" y="-14" width="22" height="14" rx="3" class="cad-port"/>
+    <rect x="160" y="-14" width="22" height="14" rx="3" class="cad-port"/>
+    <rect x="28" y="136" width="22" height="14" rx="3" class="cad-port"/>
+    <rect x="160" y="136" width="22" height="14" rx="3" class="cad-port"/>
+
+    <!-- Ribbed IP66 Body -->
+    <rect x="0" y="0" width="210" height="136" rx="22" class="cad-body"/>
+    <rect x="10" y="8" width="190" height="120" rx="16" class="cad-thin"/>
+    <g stroke="#475569" stroke-width="1.3">
+      <line x1="34" y1="10" x2="34" y2="126"/>
+      <line x1="56" y1="10" x2="56" y2="126"/>
+      <line x1="154" y1="10" x2="154" y2="126"/>
+      <line x1="176" y1="10" x2="176" y2="126"/>
+    </g>
+    <!-- 3 RGB Status LEDs -->
+    <circle cx="88" cy="30" r="4" fill="#22C55E"/>
+    <circle cx="105" cy="30" r="4" fill="#38BDF8"/>
+    <circle cx="122" cy="30" r="4" fill="#F6940B"/>
+    <!-- Center Plate -->
+    <rect x="68" y="50" width="74" height="36" rx="4" fill="#151820" stroke="#94A3B8" stroke-width="1.2"/>
+    <text x="105" y="72" class="font-mono" fill="#CBD5E1" font-size="11" font-weight="700" text-anchor="middle">DUSUN</text>
+
+    <!-- Left Ports: LTE, GPS, POE -->
+    <rect x="-46" y="20" width="46" height="18" rx="3" class="cad-ant"/>
+    <rect x="-46" y="59" width="46" height="18" rx="3" class="cad-ant"/>
+    <rect x="-58" y="98" width="58" height="18" rx="4" class="cad-port"/>
+
+    <!-- Right Ports: LoRa, Wi-Fi 2.4G, LTE -->
+    <rect x="210" y="20" width="118" height="18" rx="3" class="cad-ant"/>
+    <rect x="210" y="59" width="52" height="18" rx="3" class="cad-ant"/>
+    <rect x="210" y="98" width="142" height="18" rx="3" class="cad-ant"/>
+
+    <!-- Width Dimension: 180 mm (18 cm) -->
+    <line x1="0" y1="158" x2="0" y2="172" class="dim-tick"/>
+    <line x1="210" y1="158" x2="210" y2="172" class="dim-tick"/>
+    <line x1="4" y1="165" x2="206" y2="165" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="105" y="185" class="font-mono dim-text">180 mm (18 cm)</text>
+  </g>
+
+  <!-- Left Port Labels -->
+  <line x1="316" y1="137" x2="246" y2="137" class="callout-line"/>
+  <text x="238" y="141" class="font-sans callout-text" text-anchor="end">LTE Antenna (1)</text>
+
+  <line x1="316" y1="176" x2="246" y2="176" class="callout-line"/>
+  <text x="238" y="180" class="font-sans callout-text" text-anchor="end">GPS Antenna</text>
+
+  <line x1="304" y1="215" x2="246" y2="215" class="callout-line"/>
+  <text x="238" y="219" class="font-sans callout-text" text-anchor="end">PoE Ethernet (IP66)</text>
+
+  <!-- Right Port Labels -->
+  <line x1="690" y1="137" x2="754" y2="137" class="callout-line"/>
+  <text x="762" y="141" class="font-sans callout-text" text-anchor="start">LoRa Antenna</text>
+
+  <line x1="624" y1="176" x2="754" y2="176" class="callout-line"/>
+  <text x="762" y="180" class="font-sans callout-text" text-anchor="start">Wi-Fi 2.4G Antenna</text>
+
+  <line x1="714" y1="215" x2="754" y2="215" class="callout-line"/>
+  <text x="762" y="219" class="font-sans callout-text" text-anchor="start">LTE Antenna (2)</text>
+
+  <!-- ==================== BOTTOM PANEL: END ELEVATIONS ==================== -->
+  <rect x="24" y="328" width="912" height="212" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="350" class="font-mono sec-label">SIDE / END ELEVATION PROFILES (UNIT: mm)</text>
+
+  <!-- Right-End Profile (LTE / 2.4G / LoRa) -->
+  <g transform="translate(132, 384)">
+    <rect x="0" y="22" width="190" height="72" rx="10" class="cad-body"/>
+    <rect x="-18" y="50" width="226" height="12" rx="3" fill="#252A36" stroke="#94A3B8" stroke-width="1.2"/>
+    <circle cx="38" cy="70" r="16" class="cad-ant"/>
+    <circle cx="95" cy="70" r="16" class="cad-ant"/>
+    <circle cx="152" cy="70" r="16" class="cad-ant"/>
+    <text x="38" y="114" class="font-mono callout-text" text-anchor="middle">LTE</text>
+    <text x="95" y="114" class="font-mono callout-text" text-anchor="middle">2.4G</text>
+    <text x="152" y="114" class="font-mono callout-text" text-anchor="middle">LoRa</text>
+    <text x="95" y="10" class="font-mono callout-sub" text-anchor="middle">RF ANTENNA END</text>
+  </g>
+
+  <!-- Left-End Profile (LTE / GPS / PoE RJ45) -->
+  <g transform="translate(566, 384)">
+    <rect x="0" y="22" width="190" height="72" rx="10" class="cad-body"/>
+    <rect x="-18" y="50" width="226" height="12" rx="3" fill="#252A36" stroke="#94A3B8" stroke-width="1.2"/>
+    <circle cx="38" cy="70" r="16" class="cad-ant"/>
+    <circle cx="95" cy="70" r="16" class="cad-ant"/>
+    <!-- Waterproof PoE RJ45 -->
+    <circle cx="152" cy="70" r="16" class="cad-port"/>
+    <rect x="144" y="63" width="16" height="14" rx="1.5" fill="#17191F" stroke="#F6940B" stroke-width="1.2"/>
+
+    <text x="38" y="114" class="font-mono callout-text" text-anchor="middle">LTE</text>
+    <text x="95" y="114" class="font-mono callout-text" text-anchor="middle">GPS</text>
+    <text x="152" y="114" class="font-mono callout-text" text-anchor="middle">POE</text>
+    <text x="95" y="10" class="font-mono callout-sub" text-anchor="middle">POE &amp; GPS END</text>
+
+    <!-- Height: 75 mm (7.5 cm) -->
+    <line x1="-42" y1="22" x2="-26" y2="22" class="dim-tick"/>
+    <line x1="-42" y1="94" x2="-26" y2="94" class="dim-tick"/>
+    <line x1="-34" y1="26" x2="-34" y2="90" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="-76" y="62" class="font-mono dim-text">75 mm</text>
+
+    <!-- Width: 175 mm (17.5 cm) -->
+    <line x1="-18" y1="126" x2="-18" y2="140" class="dim-tick"/>
+    <line x1="208" y1="126" x2="208" y2="140" class="dim-tick"/>
+    <line x1="-14" y1="133" x2="204" y2="133" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="95" y="150" class="font-mono dim-text">175 mm (17.5 cm)</text>
+  </g>
+</svg>

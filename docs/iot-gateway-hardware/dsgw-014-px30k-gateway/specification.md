@@ -33,7 +33,7 @@ Besides, the DSGW-014 offers local deployment with public LoRaWAN Network Servic
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-014/drawing.png)
 
 ### 2.2 Interface And Dimension
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202403061906171.png)
+![DSGW-014 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-014-interface-dimension.svg)
 
 ## 3. Specification
 

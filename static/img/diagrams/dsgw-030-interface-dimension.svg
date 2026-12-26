@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="DSGW-030 MTK7688 Smart Gateway Interface and Mechanical Dimensions (70 x 70 x 25 mm)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <marker id="dimArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#F6940B"/>
+    </marker>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-thin { fill: none; stroke: #94A3B8; stroke-width: 1.1; }
+      .cad-port { fill: #0F1117; stroke: #E2E8F0; stroke-width: 1.3; }
+      .callout-line { stroke: #F6940B; stroke-width: 1.25; fill: none; }
+      .callout-dot { fill: #F6940B; }
+      .callout-text { fill: #F3F4F6; font-size: 12.5px; font-weight: 700; }
+      .callout-sub { fill: #9CA3AF; font-size: 10px; font-weight: 500; }
+      .dim-line { stroke: #F6940B; stroke-width: 1.2; fill: none; }
+      .dim-tick { stroke: #64748B; stroke-width: 1; }
+      .dim-text { fill: #FFA11B; font-size: 12px; font-weight: 700; text-anchor: middle; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="520" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-030</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Interface Layout &amp; Mechanical Dimensions (Compact MTK7688)</text>
+  <rect x="788" y="12" width="150" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="863" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">70 × 70 × 25 mm</text>
+
+  <!-- ==================== TOP PANEL: INTERFACES & INDICATORS ==================== -->
+  <rect x="24" y="60" width="912" height="218" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">TOP CONTROLS &amp; SIDE I/O INTERFACE PANEL</text>
+
+  <!-- Top Controls Mini View (Left) -->
+  <g transform="translate(154, 108)">
+    <rect x="0" y="0" width="136" height="136" rx="18" class="cad-body"/>
+    <rect x="6" y="6" width="124" height="124" rx="14" class="cad-thin"/>
+    <line x1="6" y1="44" x2="130" y2="44" class="cad-thin"/>
+    <!-- Wi-Fi On/Off Button -->
+    <circle cx="68" cy="25" r="11" class="cad-port"/>
+    <text x="68" y="76" class="font-mono" fill="#CBD5E1" font-size="11.5" font-weight="700" text-anchor="middle">DUSUN</text>
+    <!-- 3 Status LEDs -->
+    <circle cx="44" cy="102" r="4.5" fill="#38BDF8"/>
+    <circle cx="68" cy="102" r="4.5" fill="#F6940B"/>
+    <circle cx="92" cy="102" r="4.5" fill="#22C55E"/>
+  </g>
+
+  <!-- Top Controls Callouts -->
+  <path d="M 211 133 L 122 133 L 122 114" class="callout-line"/>
+  <circle cx="211" cy="133" r="3" class="callout-dot"/>
+  <text x="122" y="106" class="font-sans callout-text" text-anchor="middle">Wi-Fi On/Off</text>
+
+  <path d="M 198 214 L 198 256 L 122 256" class="callout-line"/>
+  <circle cx="198" cy="214" r="3" class="callout-dot"/>
+  <text x="114" y="260" class="font-sans callout-text" text-anchor="end">Network LED</text>
+
+  <line x1="222" y1="214" x2="222" y2="256" class="callout-line"/>
+  <circle cx="222" cy="214" r="3" class="callout-dot"/>
+  <text x="222" y="270" class="font-sans callout-text" text-anchor="middle">Signal LED</text>
+
+  <path d="M 246 214 L 246 256 L 316 256" class="callout-line"/>
+  <circle cx="246" cy="214" r="3" class="callout-dot"/>
+  <text x="322" y="260" class="font-sans callout-text" text-anchor="start">Power LED</text>
+
+  <!-- Side I/O Panel (Right) -->
+  <g transform="translate(500, 134)">
+    <path d="M 10 0 L 340 0 L 348 8 L 2 8 Z" class="cad-body"/>
+    <rect x="2" y="8" width="346" height="74" rx="4" class="cad-body"/>
+
+    <!-- 1. Ethernet RJ45 -->
+    <rect x="44" y="22" width="68" height="48" rx="3" class="cad-port"/>
+    <rect x="52" y="29" width="52" height="32" rx="2" fill="#17191F" stroke="#94A3B8"/>
+
+    <!-- 2. Power Port (Micro-USB / 5V) -->
+    <rect x="166" y="38" width="44" height="16" rx="5" class="cad-port"/>
+    <rect x="174" y="44" width="28" height="4" rx="1.5" fill="#F6940B"/>
+
+    <!-- 3. Reset Hole -->
+    <circle cx="272" cy="46" r="5" class="cad-port"/>
+    <circle cx="272" cy="46" r="2" fill="#64748B"/>
+  </g>
+
+  <!-- Side I/O Callouts -->
+  <line x1="578" y1="204" x2="578" y2="250" class="callout-line"/>
+  <circle cx="578" cy="204" r="3" class="callout-dot"/>
+  <text x="578" y="266" class="font-sans callout-text" text-anchor="middle">Ethernet Port (RJ45)</text>
+
+  <line x1="688" y1="188" x2="688" y2="250" class="callout-line"/>
+  <circle cx="688" cy="188" r="3" class="callout-dot"/>
+  <text x="688" y="266" class="font-sans callout-text" text-anchor="middle">Power Port (5V)</text>
+
+  <line x1="772" y1="175" x2="772" y2="114" class="callout-line"/>
+  <circle cx="772" cy="175" r="3" class="callout-dot"/>
+  <text x="772" y="106" class="font-sans callout-text" text-anchor="middle">Reset Hole</text>
+
+  <!-- ==================== BOTTOM PANEL: MECHANICAL DIMENSIONS ==================== -->
+  <rect x="24" y="294" width="912" height="206" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="316" class="font-mono sec-label">MECHANICAL DIMENSIONS (UNIT: mm)</text>
+
+  <!-- Top View (70 x 70 mm) -->
+  <g transform="translate(174, 344)">
+    <rect x="0" y="0" width="110" height="110" rx="16" class="cad-body"/>
+    <rect x="5" y="5" width="100" height="100" rx="13" class="cad-thin"/>
+    <text x="55" y="48" class="font-mono" fill="#CBD5E1" font-size="11.5" font-weight="700" text-anchor="middle">DUSUN</text>
+    <circle cx="55" cy="82" r="11" class="cad-port"/>
+
+    <line x1="0" y1="118" x2="0" y2="132" class="dim-tick"/>
+    <line x1="110" y1="118" x2="110" y2="132" class="dim-tick"/>
+    <line x1="4" y1="125" x2="106" y2="125" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="55" y="144" class="font-mono dim-text">70 mm</text>
+
+    <line x1="118" y1="0" x2="132" y2="0" class="dim-tick"/>
+    <line x1="118" y1="110" x2="132" y2="110" class="dim-tick"/>
+    <line x1="125" y1="4" x2="125" y2="106" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="158" y="59" class="font-mono dim-text">70 mm</text>
+    <text x="55" y="-10" class="font-mono callout-sub" text-anchor="middle">TOP VIEW</text>
+  </g>
+
+  <!-- Side Profile (70 x 25 mm) -->
+  <g transform="translate(546, 378)">
+    <path d="M 8 0 L 182 0 L 190 7 L 0 7 Z" class="cad-body"/>
+    <rect x="0" y="7" width="190" height="58" rx="3" class="cad-body"/>
+    <text x="95" y="-12" class="font-mono callout-sub" text-anchor="middle">SIDE PROFILE</text>
+
+    <line x1="198" y1="0" x2="212" y2="0" class="dim-tick"/>
+    <line x1="198" y1="65" x2="212" y2="65" class="dim-tick"/>
+    <line x1="205" y1="4" x2="205" y2="61" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="238" y="37" class="font-mono dim-text">25 mm</text>
+  </g>
+</svg>

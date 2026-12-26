@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="DSGW-081 NXP i.MX6ULL Industrial Edge Gateway Interface and Mechanical Dimensions (236 x 30 mm)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17191F"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+    <marker id="dimArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#F6940B"/>
+    </marker>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+      .font-mono { font-family: "JetBrains Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .cad-body { fill: #1D2028; stroke: #CBD5E1; stroke-width: 1.7; }
+      .cad-thin { fill: none; stroke: #94A3B8; stroke-width: 1.1; }
+      .cad-port { fill: #0F1117; stroke: #E2E8F0; stroke-width: 1.3; }
+      .cad-term { fill: #14532D; stroke: #4ADE80; stroke-width: 1.2; }
+      .cad-sma { fill: #334155; stroke: #F6940B; stroke-width: 1.2; }
+      .callout-line { stroke: #F6940B; stroke-width: 1.2; fill: none; }
+      .callout-dot { fill: #F6940B; }
+      .callout-text { fill: #F3F4F6; font-size: 11px; font-weight: 700; }
+      .callout-sub { fill: #9CA3AF; font-size: 9.5px; font-weight: 500; }
+      .dim-line { stroke: #F6940B; stroke-width: 1.2; fill: none; }
+      .dim-tick { stroke: #64748B; stroke-width: 1; }
+      .dim-text { fill: #FFA11B; font-size: 12px; font-weight: 700; text-anchor: middle; }
+      .sec-label { fill: #8B93A7; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="url(#bgGrad)" stroke="#2A2E39" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="960" height="44" rx="14" fill="#1C1F27"/>
+  <rect x="0" y="30" width="960" height="14" fill="#1C1F27"/>
+  <line x1="0" y1="44" x2="960" y2="44" stroke="#2A2E39" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ED6C00"/>
+  <text x="38" y="26" class="font-mono" fill="#F3F4F6" font-size="12.5" font-weight="700">DUSUN IOT · DSGW-081</text>
+  <text x="225" y="26" class="font-sans" fill="#8B93A7" font-size="12">Interface Layout &amp; Mechanical Dimensions (i.MX6ULL Industrial Edge)</text>
+  <rect x="768" y="12" width="170" height="20" rx="10" fill="rgba(237,108,0,0.16)" stroke="#ED6C00" stroke-width="0.8"/>
+  <text x="853" y="25.5" class="font-mono" fill="#F6940B" font-size="10" font-weight="700" text-anchor="middle">236 mm (W) × 30 mm (H)</text>
+
+  <!-- ==================== TOP PANEL: FRONT INDUSTRIAL I/O PANEL ==================== -->
+  <rect x="24" y="60" width="912" height="244" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="82" class="font-mono sec-label">FRONT INDUSTRIAL I/O INTERFACE PANEL (ENLARGED VIEW)</text>
+
+  <g transform="translate(52, 134)">
+    <!-- Mounting Flanges -->
+    <rect x="-14" y="62" width="18" height="10" rx="2" class="cad-body"/>
+    <rect x="852" y="62" width="18" height="10" rx="2" class="cad-body"/>
+
+    <!-- Main Aluminum Chassis Front -->
+    <rect x="0" y="0" width="856" height="72" rx="4" class="cad-body"/>
+
+    <!-- 1. DCIN Barrel Jack -->
+    <rect x="22" y="24" width="28" height="28" rx="3" class="cad-port"/>
+    <circle cx="36" cy="38" r="8" fill="#17191F" stroke="#F6940B" stroke-width="1.3"/>
+    <circle cx="36" cy="38" r="2.5" fill="#F6940B"/>
+
+    <!-- 2. 3-Pin DC Power Terminal (DC+, GND, DC-) -->
+    <rect x="64" y="26" width="54" height="24" rx="2" class="cad-term"/>
+    <rect x="70" y="31" width="10" height="14" fill="#0F1117" stroke="#86EFAC"/>
+    <rect x="86" y="31" width="10" height="14" fill="#0F1117" stroke="#86EFAC"/>
+    <rect x="102" y="31" width="10" height="14" fill="#0F1117" stroke="#86EFAC"/>
+
+    <!-- 3. Ethernet RJ45 -->
+    <rect x="134" y="18" width="54" height="38" rx="2" class="cad-port"/>
+    <rect x="141" y="24" width="40" height="26" rx="1.5" fill="#17191F" stroke="#94A3B8"/>
+
+    <!-- 4. DO (6-Pin Green Terminal) -->
+    <rect x="206" y="26" width="110" height="24" rx="2" class="cad-term"/>
+    <g fill="#0F1117" stroke="#86EFAC" stroke-width="0.9">
+      <rect x="212" y="31" width="12" height="14"/>
+      <rect x="229" y="31" width="12" height="14"/>
+      <rect x="246" y="31" width="12" height="14"/>
+      <rect x="263" y="31" width="12" height="14"/>
+      <rect x="280" y="31" width="12" height="14"/>
+      <rect x="297" y="31" width="12" height="14"/>
+    </g>
+
+    <!-- 5. Passive_DI (4-Pin) -->
+    <rect x="334" y="26" width="74" height="24" rx="2" class="cad-term"/>
+    <g fill="#0F1117" stroke="#86EFAC" stroke-width="0.9">
+      <rect x="340" y="31" width="12" height="14"/>
+      <rect x="357" y="31" width="12" height="14"/>
+      <rect x="374" y="31" width="12" height="14"/>
+      <rect x="391" y="31" width="12" height="14"/>
+    </g>
+
+    <!-- 6. Active_DI (4-Pin) -->
+    <rect x="414" y="26" width="74" height="24" rx="2" class="cad-term"/>
+    <g fill="#0F1117" stroke="#86EFAC" stroke-width="0.9">
+      <rect x="420" y="31" width="12" height="14"/>
+      <rect x="437" y="31" width="12" height="14"/>
+      <rect x="454" y="31" width="12" height="14"/>
+      <rect x="471" y="31" width="12" height="14"/>
+    </g>
+
+    <!-- 7. AI (4-Pin) -->
+    <rect x="494" y="26" width="74" height="24" rx="2" class="cad-term"/>
+    <g fill="#0F1117" stroke="#86EFAC" stroke-width="0.9">
+      <rect x="500" y="31" width="12" height="14"/>
+      <rect x="517" y="31" width="12" height="14"/>
+      <rect x="534" y="31" width="12" height="14"/>
+      <rect x="551" y="31" width="12" height="14"/>
+    </g>
+
+    <!-- 8. RS485 (2-Pin: B, A) -->
+    <rect x="574" y="26" width="38" height="24" rx="2" class="cad-term"/>
+    <rect x="580" y="31" width="11" height="14" fill="#0F1117" stroke="#86EFAC"/>
+    <rect x="596" y="31" width="11" height="14" fill="#0F1117" stroke="#86EFAC"/>
+
+    <!-- 9. RS232 (3-Pin: RXD, TXD, GND) -->
+    <rect x="618" y="26" width="54" height="24" rx="2" class="cad-term"/>
+    <rect x="624" y="31" width="10" height="14" fill="#0F1117" stroke="#86EFAC"/>
+    <rect x="640" y="31" width="10" height="14" fill="#0F1117" stroke="#86EFAC"/>
+    <rect x="656" y="31" width="10" height="14" fill="#0F1117" stroke="#86EFAC"/>
+
+    <!-- 10. CAN (2-Pin) -->
+    <rect x="678" y="26" width="38" height="24" rx="2" class="cad-term"/>
+    <rect x="684" y="31" width="11" height="14" fill="#0F1117" stroke="#86EFAC"/>
+    <rect x="700" y="31" width="11" height="14" fill="#0F1117" stroke="#86EFAC"/>
+
+    <!-- 11. Reset & User Pinholes -->
+    <circle cx="764" cy="36" r="4" class="cad-port"/>
+    <circle cx="806" cy="36" r="4" class="cad-port"/>
+  </g>
+
+  <!-- Staggered Top & Bottom Callouts (Zero Overlap) -->
+  <!-- Top row -->
+  <line x1="143" y1="160" x2="143" y2="112" class="callout-line"/>
+  <circle cx="143" cy="160" r="2.5" class="callout-dot"/>
+  <text x="143" y="105" class="font-sans callout-text" text-anchor="middle">DC+/GND/DC-</text>
+
+  <line x1="423" y1="160" x2="423" y2="112" class="callout-line"/>
+  <circle cx="423" cy="160" r="2.5" class="callout-dot"/>
+  <text x="423" y="105" class="font-sans callout-text" text-anchor="middle">Passive DI (2-ch)</text>
+
+  <line x1="583" y1="160" x2="583" y2="112" class="callout-line"/>
+  <circle cx="583" cy="160" r="2.5" class="callout-dot"/>
+  <text x="583" y="105" class="font-sans callout-text" text-anchor="middle">AI (2-ch)</text>
+
+  <line x1="697" y1="160" x2="697" y2="112" class="callout-line"/>
+  <circle cx="697" cy="160" r="2.5" class="callout-dot"/>
+  <text x="697" y="105" class="font-sans callout-text" text-anchor="middle">RS232 (RX/TX/G)</text>
+
+  <line x1="816" y1="166" x2="816" y2="112" class="callout-line"/>
+  <circle cx="816" cy="166" r="2.5" class="callout-dot"/>
+  <text x="816" y="105" class="font-sans callout-text" text-anchor="middle">Reset</text>
+
+  <line x1="858" y1="166" x2="876" y2="112" class="callout-line"/>
+  <circle cx="858" cy="166" r="2.5" class="callout-dot"/>
+  <text x="880" y="105" class="font-sans callout-text" text-anchor="middle">User</text>
+
+  <!-- Bottom row -->
+  <line x1="88" y1="186" x2="88" y2="256" class="callout-line"/>
+  <circle cx="88" cy="186" r="2.5" class="callout-dot"/>
+  <text x="88" y="272" class="font-sans callout-text" text-anchor="middle">DC IN</text>
+  <text x="88" y="286" class="font-mono callout-sub" text-anchor="middle">12V/2A</text>
+
+  <line x1="213" y1="190" x2="213" y2="256" class="callout-line"/>
+  <circle cx="213" cy="190" r="2.5" class="callout-dot"/>
+  <text x="213" y="272" class="font-sans callout-text" text-anchor="middle">Ethernet</text>
+  <text x="213" y="286" class="font-mono callout-sub" text-anchor="middle">10/100M</text>
+
+  <line x1="313" y1="184" x2="313" y2="256" class="callout-line"/>
+  <circle cx="313" cy="184" r="2.5" class="callout-dot"/>
+  <text x="313" y="272" class="font-sans callout-text" text-anchor="middle">DO (2-ch)</text>
+  <text x="313" y="286" class="font-mono callout-sub" text-anchor="middle">NC/COM/NO</text>
+
+  <line x1="503" y1="184" x2="503" y2="256" class="callout-line"/>
+  <circle cx="503" cy="184" r="2.5" class="callout-dot"/>
+  <text x="503" y="272" class="font-sans callout-text" text-anchor="middle">Active DI</text>
+  <text x="503" y="286" class="font-mono callout-sub" text-anchor="middle">2-ch</text>
+
+  <line x1="645" y1="184" x2="645" y2="256" class="callout-line"/>
+  <circle cx="645" cy="184" r="2.5" class="callout-dot"/>
+  <text x="645" y="272" class="font-sans callout-text" text-anchor="middle">RS485</text>
+  <text x="645" y="286" class="font-mono callout-sub" text-anchor="middle">B / A</text>
+
+  <line x1="749" y1="184" x2="749" y2="256" class="callout-line"/>
+  <circle cx="749" cy="184" r="2.5" class="callout-dot"/>
+  <text x="749" y="272" class="font-sans callout-text" text-anchor="middle">CAN</text>
+
+  <!-- ==================== BOTTOM PANEL: MECHANICAL DIMENSIONS ==================== -->
+  <rect x="24" y="320" width="912" height="220" rx="10" fill="rgba(255,255,255,0.015)" stroke="#2A2E39" stroke-width="1"/>
+  <text x="42" y="342" class="font-mono sec-label">MECHANICAL DIMENSIONS (UNIT: mm)</text>
+
+  <!-- Top View (236 mm Width + 4x SMA Rear) -->
+  <g transform="translate(106, 376)">
+    <!-- 4 Rear SMA Stubs -->
+    <rect x="34" y="-12" width="12" height="12" rx="2" class="cad-sma"/>
+    <rect x="88" y="-12" width="12" height="12" rx="2" class="cad-sma"/>
+    <rect x="142" y="-12" width="12" height="12" rx="2" class="cad-sma"/>
+    <rect x="196" y="-12" width="12" height="12" rx="2" class="cad-sma"/>
+
+    <rect x="0" y="0" width="246" height="114" rx="6" class="cad-body"/>
+    <rect x="14" y="8" width="218" height="98" rx="3" class="cad-thin"/>
+    <!-- 4 Mounting Holes -->
+    <circle cx="7" cy="24" r="2.5" fill="#64748B"/>
+    <circle cx="7" cy="90" r="2.5" fill="#64748B"/>
+    <circle cx="239" cy="24" r="2.5" fill="#64748B"/>
+    <circle cx="239" cy="90" r="2.5" fill="#64748B"/>
+    <!-- 5 Top-Right Status LEDs -->
+    <g fill="#F6940B">
+      <circle cx="172" cy="18" r="2.5"/>
+      <circle cx="182" cy="18" r="2.5"/>
+      <circle cx="192" cy="18" r="2.5"/>
+      <circle cx="202" cy="18" r="2.5"/>
+      <circle cx="212" cy="18" r="2.5"/>
+    </g>
+    <text x="123" y="56" class="font-mono" fill="#F6940B" font-size="14" font-weight="700" text-anchor="middle">DUSUN</text>
+    <text x="123" y="74" class="font-sans" fill="#9CA3AF" font-size="9.5" text-anchor="middle">Industry Edge Computer Gateway</text>
+
+    <!-- Width: 236 mm -->
+    <line x1="0" y1="122" x2="0" y2="136" class="dim-tick"/>
+    <line x1="246" y1="122" x2="246" y2="136" class="dim-tick"/>
+    <line x1="4" y1="129" x2="242" y2="129" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="123" y="148" class="font-mono dim-text">236 mm</text>
+    <text x="123" y="-18" class="font-mono callout-sub" text-anchor="middle">TOP VIEW (4× SMA: 1× LTE + 3× 2.4GHz)</text>
+  </g>
+
+  <!-- Front Profile (30 mm Height) -->
+  <g transform="translate(500, 412)">
+    <rect x="-10" y="42" width="14" height="6" rx="1.5" class="cad-body"/>
+    <rect x="296" y="42" width="14" height="6" rx="1.5" class="cad-body"/>
+    <rect x="0" y="0" width="300" height="48" rx="4" class="cad-body"/>
+    <rect x="12" y="16" width="12" height="14" rx="1.5" class="cad-port"/>
+    <rect x="30" y="18" width="22" height="12" rx="1.5" class="cad-term"/>
+    <rect x="58" y="14" width="22" height="18" rx="1.5" class="cad-port"/>
+    <rect x="88" y="18" width="44" height="12" rx="1.5" class="cad-term"/>
+    <rect x="138" y="18" width="118" height="12" rx="1.5" class="cad-term"/>
+    <circle cx="272" cy="24" r="2.5" class="cad-port"/>
+    <circle cx="284" cy="24" r="2.5" class="cad-port"/>
+    <text x="150" y="-12" class="font-mono callout-sub" text-anchor="middle">FRONT PROFILE (DIN-RAIL / FLAT MOUNT)</text>
+
+    <!-- Right Height: 30 mm -->
+    <line x1="318" y1="0" x2="332" y2="0" class="dim-tick"/>
+    <line x1="318" y1="48" x2="332" y2="48" class="dim-tick"/>
+    <line x1="325" y1="4" x2="325" y2="44" class="dim-line" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    <text x="362" y="28" class="font-mono dim-text">30 mm</text>
+  </g>
+</svg>

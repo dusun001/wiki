@@ -59,8 +59,8 @@ Moreover, the DSGW-081 is designed to support multiple wireless protocols, such 
 ### 2.1 Drawing
 ![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-081/draw.jpg)
 
-### 2.2 Dimension
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/DSGW%EF%BC%88Spec%EF%BC%89/DSGW-081/dimen.png)
+### 2.2 Interface and Dimension
+![DSGW-081 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-081-interface-dimension.svg)
 
 ## 3. Specification
 

@@ -56,9 +56,7 @@ Serving various industries such as smart homes, intelligent security, and pensio
 
 ### 2.2 Interface and Dimensions
 
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211648831.png)
-
-![](https://dusunprj.oss-us-west-1.aliyuncs.com/202311211649366.png)
+![DSGW-030 Interface Layout and Mechanical Dimensions](/img/diagrams/dsgw-030-interface-dimension.svg)
 
 ## 3. Specification
 
